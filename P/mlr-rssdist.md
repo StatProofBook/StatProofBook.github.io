@@ -85,10 +85,16 @@ $$ \label{eq:y-tilde-dist}
 \tilde{y} \sim \mathcal{N}(\tilde{X} \beta, \sigma^2 I_n) \; .
 $$
 
-With that, we have obtained a [linear regression model](/D/mlr) with independent observations. [Cochran's theorem for multivariate normal variables](/P/mvn-cochran) states that, for an $n$-dimensional [normal random vector](/D/mvn) whose [covariance matrix](/D/covmat) is a scalar multiple of the identity matrix, a specific squared form will follow a [non-central chi-squared distribution](/D/ncchi2) where the degrees of freedom and the non-centrality paramter depend on the matrix in the quadratic form:
+For a fixed real $n\times n$ matrix $A$, [Cochran's theorem for a normal quadratic form](/P/mvn-cochran) gives the noncentral chi-squared law
 
 $$ \label{eq:mvn-cochran}
-x \sim \mathcal{N}(\mu, \sigma^2 I_n) \quad \Rightarrow \quad y = x^\mathrm{T} A x /\sigma^2 \sim \chi^2\left( \mathrm{rk}(A), \mu^\mathrm{T} A \mu \right) \; .
+\begin{gathered}
+x\sim\mathcal{N}(\mu,\sigma^2 I_n),\quad \sigma>0,\\
+A^\mathrm{T}=A,\quad A^2=A,\quad r=\mathrm{rk}(A)>0
+\end{gathered}
+\quad\Rightarrow\quad
+\frac{x^\mathrm{T} A x}{\sigma^2}\sim
+\chi^2\!\left(r,\frac{\mu^\mathrm{T} A\mu}{\sigma^2}\right).
 $$
 
 First, we [formulate the residuals](/P/mlr-mat) in terms of transformed measurements $\tilde{y}$:
@@ -119,21 +125,15 @@ $$ \label{eq:R-rk-tr}
 \mathrm{rk}(\tilde{R}) = \mathrm{tr}(\tilde{R}) \; .
 $$
 
-With that, we can apply Cochran's theorem given by \eqref{eq:mvn-cochran} which yields
+For a design of full column rank, $\tilde R$ projects onto the orthogonal complement of the $p$-dimensional column space of $\tilde X$. Thus $\mathrm{rk}(\tilde R)=n-p$ and $\tilde R\tilde X=0$. When $n>p$, applying \eqref{eq:mvn-cochran} with mean $\tilde X\beta$ gives
 
 $$ \label{eq:rss-dist}
-\begin{split}
-      \frac{\hat{\varepsilon}^\mathrm{T} \hat{\varepsilon}}{\sigma^2}
-&\sim \chi^2\left( \mathrm{rk}(\tilde{R}), \, \beta^\mathrm{T} \tilde{X}^\mathrm{T} \tilde{R} \tilde{X} \beta \right) \\
-&\sim \chi^2\left( \mathrm{tr}(I_n - \tilde{P}), \, \beta^\mathrm{T} \tilde{X}^\mathrm{T} (I_n - \tilde{P}) \tilde{X} \beta \right) \\
-&\sim \chi^2\left( \mathrm{tr}(I_n) - \mathrm{tr}( \tilde{X} (\tilde{X}^\mathrm{T} \tilde{X})^{-1} \tilde{X}^\mathrm{T} ), \, \beta^\mathrm{T} (\tilde{X}^\mathrm{T} \tilde{X} - \tilde{X}^\mathrm{T} \tilde{X} (\tilde{X}^\mathrm{T} \tilde{X})^{-1} \tilde{X}^\mathrm{T} \tilde{X}) \beta \right) \\
-&\sim \chi^2\left( \mathrm{tr}(I_n) - \mathrm{tr}( \tilde{X}^\mathrm{T} \tilde{X} (\tilde{X}^\mathrm{T} \tilde{X})^{-1} ), \, \beta^\mathrm{T} (\tilde{X}^\mathrm{T} \tilde{X} - \tilde{X}^\mathrm{T} \tilde{X}) \beta \right) \\
-&\sim \chi^2\left( \mathrm{tr}(I_n) - \mathrm{tr}(I_p), \, \beta^\mathrm{T} 0_{pp} \beta \right) \\
-&\sim \chi^2\left( n - p, \, 0 \right) \; .
-\end{split}
+\frac{\hat{\varepsilon}^\mathrm{T}\hat{\varepsilon}}{\sigma^2}
+\sim \chi^2\!\left(n-p,\frac{(\tilde X\beta)^\mathrm{T}\tilde R(\tilde X\beta)}{\sigma^2}\right)
+= \chi^2(n-p,0).
 $$
 
-Because a [non-central chi-squared distribution with non-centrality parameter of zero reduces to the central chi-squared distribution](/P/ncchi2-chi2), we obtain our final result:
+For $n=p$ the full-rank design gives $\tilde R=0$ and zero residuals. For $n>p$ the noncentrality is zero, so the law is central and
 
 $$ \label{eq:rss-dist-qed}
 \frac{\hat{\varepsilon}^\mathrm{T} \hat{\varepsilon}}{\sigma^2} \sim \chi^2(n-p) \; .
