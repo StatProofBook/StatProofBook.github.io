@@ -350,6 +350,7 @@ title: "Table of Contents"
    &emsp;&ensp; 4.1.6. *[Likelihood ratio](/D/lr)* <br>
    &emsp;&ensp; 4.1.7. *[Log-likelihood ratio](/D/llr)* <br>
    &emsp;&ensp; 4.1.8. *[Method of moments](/D/mome)* <br>
+   &emsp;&ensp; 4.1.9. **[Wilks' theorem](/P/llr-wilks)** <br>
    
    <p id="Statistical hypotheses"></p>
    4.2. Statistical hypotheses <br>

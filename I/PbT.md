@@ -639,3 +639,4 @@ title: "Proof by Topic"
 - [Weighted least squares for simple linear regression](/P/slr-wls)
 - [Weighted least squares for simple linear regression](/P/slr-wls2)
 - [Weighted least squares for the general linear model](/P/glm-wls)
+- [Wilks' theorem for nested regular models](/P/llr-wilks)

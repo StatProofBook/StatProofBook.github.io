@@ -282,6 +282,7 @@ Templates: **[Proof](/P/-temp-)** – *[Definition](/D/-temp-)*
 - *[Likelihood ratio](/D/lr)*
 - *[Log-likelihood ratio](/D/llr)*
 - *[Method of moments](/D/mome)*
+- **[Wilks' theorem](/P/llr-wilks)**
 ### Statistical hypotheses
 - *[Statistical hypothesis](/D/hyp)*
 - *[Simple vs. composite](/D/hyp-simp)*
