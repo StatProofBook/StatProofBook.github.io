@@ -103,6 +103,7 @@ Templates: **[Proof](/P/-temp-)** – *[Definition](/D/-temp-)*
 - **[Moment-generating function of arbitrary function](/P/mgf-fct)**
 - **[Moment-generating function of linear transformation](/P/mgf-ltt)**
 - **[Moment-generating function of linear combination](/P/mgf-lincomb)**
+- **[Uniqueness of the moment-generating function](/P/mgf-uniq)**
 ### Probability-generating function
 - *[Definition](/D/pgf)*
 - **[Probability-generating function in terms of expected value](/P/pgf-mean)**

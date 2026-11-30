@@ -126,6 +126,7 @@ title: "Table of Contents"
    &emsp;&ensp; 1.9.3. **[Moment-generating function of arbitrary function](/P/mgf-fct)** <br>
    &emsp;&ensp; 1.9.4. **[Moment-generating function of linear transformation](/P/mgf-ltt)** <br>
    &emsp;&ensp; 1.9.5. **[Moment-generating function of linear combination](/P/mgf-lincomb)** <br>
+   &emsp;&ensp; 1.9.6. **[Uniqueness of the moment-generating function](/P/mgf-uniq)** <br>
    
    <p id="Probability-generating function"></p>
    1.10. Probability-generating function <br>
