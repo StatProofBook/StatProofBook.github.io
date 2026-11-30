@@ -34,7 +34,14 @@ $$
 
 For the [entropy in bits](/P/bin-ent), divide the expression by $\log 2$. At $p=1/2$ the term of order $1/n$ vanishes. At $p=0$ or $p=1$ the entropy is zero.
 
-**Proof:** Write $Y=X/n$ and let $f_n(k)$ be the [binomial probability mass](/P/bin-pmf) at $k$. We will compute the expectation of $-\log f_n(X)$. Choose $\delta=\min(p,q)/2$ and put $A=\lbrace\lvert Y-p\rvert\le\delta\rbrace$. For $k$ in this central range, $y=k/n$ and $1-y$ both stay bounded away from zero. Stirling's formula for the three factorials in $f_n(k)$ gives, uniformly on this interval,
+**Proof:** Write $Y=X/n$ and let $f_n(k)$ be the [binomial probability mass](/P/bin-pmf) at $k$. We will compute the expectation of $-\log f_n(X)$. Choose $\delta=\min(p,q)/2$ and put $A=\lbrace\lvert Y-p\rvert\le\delta\rbrace$. For $k$ in this central range, $y=k/n$ and $1-y$ both stay bounded away from zero. Apply Stirling's formula in logarithmic form,
+
+$$ \label{eq:bin-ent-logfactorial}
+\log(s!)=\left(s+\tfrac12\right)\log s-s+\tfrac12\log(2\pi)
++\frac{1}{12s}+O(s^{-3}).
+$$
+
+Insert $s=n,k,n-k$ in $\log f_n(k)=\log(n!)-\log(k!)-\log((n-k)!)+k\log p+(n-k)\log q$. On $A$, all three factorial arguments grow at least proportionally to $n$. Collecting the terms of orders $n$, $\log n$ and $1/n$ gives
 
 $$ \label{eq:bin-ent-stirling}
 -\log f_n(k)=nD(y)+\frac12\log(2\pi n)+\frac12g(y)+\frac{r(y)}{12n}+O(n^{-3}),
@@ -42,14 +49,14 @@ $$
 
 where
 
-$$
+$$ \label{eq:bin-ent-approx-functions}
 D(y)=y\log\frac{y}{p}+(1-y)\log\frac{1-y}{q},\qquad
 g(y)=\log(y(1-y)),\qquad r(y)=\frac1y+\frac1{1-y}-1 .
 $$
 
 Hoeffding's inequality for the average of $n$ independent Bernoulli variables gives $\Pr(A^c)\le 2\exp(-2n\delta^2)$. Since $f_n(k)\ge\min(p,q)^n$ for every $k$, the contribution to entropy from $A^c$ is at most $2n\log(1/\min(p,q))\exp(-2n\delta^2)$.
 
-Let $U=Y-p$. Expanding powers of the sum of independent centered Bernoulli variables gives
+Let $U=Y-p$. Write $U=n^{-1}\sum_{i=1}^n (B_i-p)$, where the independent Bernoulli variables $B_i$ count the individual successes. Each centered summand has mean zero, second moment $v$ and third moment $p(1-p)^3+(1-p)(-p)^3=v(1-2p)$. Terms containing an index only once have expectation zero by independence. Expanding the powers therefore gives
 
 $$ \label{eq:bin-ent-moments}
 \mathrm E[U]=0,\qquad \mathrm E[U^2]=\frac{v}{n},\qquad

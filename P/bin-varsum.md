@@ -28,7 +28,7 @@ username: "apolmig"
 
 **Theorem:** Let $X_1,\ldots,X_m$ be [independent](/D/ind) [binomial](/D/bin) random variables with $X_i\sim\mathrm{Bin}(n_i,p_i)$. Write $S=\sum_{i=1}^m X_i$ and assume that the total number of trials $N=\sum_{i=1}^m n_i$ is positive. Let $Y\sim\mathrm{Bin}(N,\bar p)$ have the trial-weighted success probability
 
-$$
+$$ \label{eq:bin-varsum-weighted-probability}
 \bar p=\frac{1}{N}\sum_{i=1}^m n_i p_i.
 $$
 
@@ -42,14 +42,14 @@ Equality holds exactly when all groups with at least one trial have the same suc
 
 **Proof:** The [binomial mean](/P/bin-mean) gives $\mathrm{E}(S)=\sum_{i=1}^m n_i p_i=N\bar p=\mathrm{E}(Y)$. By [additivity of variance under independence](/P/var-add) and the [binomial variance formula](/P/bin-var),
 
-$$
+$$ \label{eq:bin-varsum-variances}
 \mathrm{Var}(S)=\sum_{i=1}^m n_i p_i(1-p_i),\qquad
 \mathrm{Var}(Y)=N\bar p(1-\bar p).
 $$
 
 Subtracting cancels the terms linear in the probabilities. The remaining difference is $\sum_{i=1}^m n_i p_i^2-N\bar p^2$. Expanding the squares on the right-hand side of \eqref{eq:bin-varsum} gives the same expression,
 
-$$
+$$ \label{eq:bin-varsum-squares}
 \sum_{i=1}^m n_i(p_i-\bar p)^2
 =\sum_{i=1}^m n_i p_i^2-2\bar p\sum_{i=1}^m n_i p_i+\bar p^2\sum_{i=1}^m n_i
 =\sum_{i=1}^m n_i p_i^2-N\bar p^2 .
