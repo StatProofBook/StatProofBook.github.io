@@ -43,9 +43,9 @@ $$
 
 Here $k$ is fixed, the true parameter is interior, and the fitted maximum is interior and consistent. The model has common support and finite, nonsingular Fisher information. Assume that the expected log-likelihoods below are finite, derivatives may pass under the density integral, and the local likelihood expansions hold at the fitted maximum. The proof states the moment bounds on their remainders.
 
-**Proof:** Let $q(\theta)=\mathrm{E}_{\theta_0}[\log f_\theta(X_1)]$. Conditional on the training data, $\hat\theta$ is fixed and each $Y_i$ is a fresh draw, so $\mathrm{E}[\ell_Y(\hat\theta)\mid X]=nq(\hat\theta)$. Moreover, $q(\theta_0)-q(\theta)$ is the [Kullback-Leibler divergence](/D/kl) from $f_{\theta_0}$ to $f_\theta$. This identifies the predictive target in \eqref{eq:aic-der}.
+**Proof:** Let $q(\theta)=\mathrm{E}[\log f_\theta(X_1)]$, taking the expectation under the true parameter $\theta_0$. Conditional on the training data, $\hat\theta$ is fixed and each $Y_i$ is a fresh draw, so $\mathrm{E}[\ell_Y(\hat\theta)\mid X]=nq(\hat\theta)$. Moreover, $q(\theta_0)-q(\theta)$ is the [Kullback-Leibler divergence](/D/kl) from $f_{\theta_0}$ to $f_\theta$. This identifies the predictive target in \eqref{eq:aic-der}.
 
-Write $s(x)=\nabla_\theta\log f_\theta(x)$ evaluated at $\theta_0$. Differentiating $\int f_\theta(x)\,\mathrm{d}x=1$ once gives $\mathrm{E}[s(X_1)]=0$. Differentiating twice and using $\nabla^2 f=f\{\nabla^2\log f+(\nabla\log f)(\nabla\log f)^\top\}$ gives the per-observation information identity
+Write $s(x)=\nabla_\theta\log f_\theta(x)$ evaluated at $\theta_0$. Differentiating $\int f_\theta(x)\,\mathrm{d}x=1$ once gives $\mathrm{E}[s(X_1)]=0$. Differentiating twice and using $\nabla^2 f=f\bigl(\nabla^2\log f+(\nabla\log f)(\nabla\log f)^\top\bigr)$ gives the per-observation information identity
 
 $$ \label{eq:aic-information}
 I=\mathrm{E}[s(X_1)s(X_1)^\top]=-\nabla^2 q(\theta_0).
