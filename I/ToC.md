@@ -1041,6 +1041,11 @@ title: "Table of Contents"
    &emsp;&ensp; 3.6.5. **[Posterior predictive distribution](/P/poissexp-postpred)** <br>
    &emsp;&ensp; 3.6.6. **[Log model evidence](/P/poissexp-lme)** <br>
 
+   <p id="Other data sets"></p>
+   3.7. Other data sets <br>
+   &emsp;&ensp; 3.7.1. **[Birthday problem](/P/bday-prob)** <br>
+   &emsp;&ensp; 3.7.2. **[Coupon collector's problem](/P/coupon-mean)** <br>
+
 4. <p id="Frequency data">Frequency data</p>
    
    <p id="Beta-distributed data"></p>

@@ -578,3 +578,5 @@ title: "Proof by Number"
 | P570 | mvt-cov | [Mean and covariance of the multivariate t-distribution](/P/mvt-cov) | leecrossley | 2026-11-21 |
 | P571 | arcsin-dent | [Differential entropy of the arcsine distribution](/P/arcsin-dent) | Emptybiu | 2026-11-21 |
 | P572 | cv-loo | [Leave-one-out posterior predictive density is harmonic mean of the likelihood](/P/cv-loo) | aloctavodia | 2026-11-24 |
+| P581 | bday-prob | [Probability of a shared birthday](/P/bday-prob) | apolmig | 2026-11-30 |
+| P582 | coupon-mean | [Expected number of draws to collect every coupon type](/P/coupon-mean) | apolmig | 2026-11-30 |
