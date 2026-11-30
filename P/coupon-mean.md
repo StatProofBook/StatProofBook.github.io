@@ -39,7 +39,7 @@ $$ \label{eq:coupon-tail}
 \Pr(W_j>0)=1, \qquad \Pr(W_j>r)=(j/m)^r \quad (r=1,2,\ldots).
 $$
 
-Since $j/m<1$, this tail tends to zero and the stage ends almost surely. For a positive integer waiting time, counting one for each $r=0,\ldots,W_j-1$ gives $W_j=\sum_{r=0}^{\infty}\mathbf{1}_{\{W_j>r\}}$. The terms are nonnegative, so taking expectations term by term and summing the geometric series gives
+Since $j/m<1$, this tail tends to zero and the stage ends almost surely. For a positive integer waiting time, counting one for each $r=0,\ldots,W_j-1$ gives $W_j=\sum_{r=0}^{\infty}\mathbf{1}_{\lbrace W_j>r\rbrace}$. The terms are nonnegative, so taking expectations term by term and summing the geometric series gives
 
 $$ \label{eq:coupon-stage-mean}
 \mathrm{E}[W_j]
