@@ -339,6 +339,8 @@ Templates: **[Proof](/P/-temp-)** – *[Definition](/D/-temp-)*
 - *[Variational Bayes](/D/vb)*
 - **[Decomposition of the free energy](/P/fren-dec)**
 - **[Free energy is lower bound on log model evidence](/P/fren-lme)**
+- *[Mean-field approximation](/D/mfa)*
+- **[Optimal mean-field coordinate update](/P/vb-mfa)**
 ## Machine learning
 ### Scoring rules
 - *[Scoring rule](/D/sr)*
