@@ -603,8 +603,9 @@ title: "Proof by Author"
 
 - [Cumulative distribution function of the arcsine distribution](/P/arcsin-cdf)
 
-### theyounganimation-rgb (2 proofs)
+### theyounganimation-rgb (3 proofs)
 
+- [Differential entropy of the t-distribution](/P/t-dent)
 - [Frisch-Waugh-Lovell theorem for multiple linear regression](/P/mlr-fwl)
 - [Gauss-Markov theorem for ordinary least squares](/P/mlr-blue)
 

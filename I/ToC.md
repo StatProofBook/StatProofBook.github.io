@@ -570,6 +570,7 @@ title: "Table of Contents"
    &emsp;&ensp; 3.3.3. *[Non-standardized t-distribution](/D/nst)* <br>
    &emsp;&ensp; 3.3.4. **[Relationship to non-standardized t-distribution](/P/nst-t)** <br>
    &emsp;&ensp; 3.3.5. **[Probability density function](/P/t-pdf)** <br>
+   &emsp;&ensp; 3.3.6. **[Differential entropy](/P/t-dent)** <br>
    
    <p id="Gamma distribution"></p>
    3.4. Gamma distribution <br>
@@ -718,10 +719,10 @@ title: "Table of Contents"
    <p id="Multivariate t-distribution"></p>
    4.3. Multivariate t-distribution <br>
    &emsp;&ensp; 4.3.1. *[Definition](/D/mvt)* <br>
-   &emsp;&ensp; 4.3.2. **[Probability density function](/P/mvt-pdf)** <br>
-   &emsp;&ensp; 4.3.3. **[Linear transformation](/P/mvt-ltt)** <br>
+   &emsp;&ensp; 4.3.2. **[Relationship to F-distribution](/P/mvt-f)** <br>
+   &emsp;&ensp; 4.3.3. **[Probability density function](/P/mvt-pdf)** <br>
    &emsp;&ensp; 4.3.4. **[Mean and covariance](/P/mvt-cov)** <br>
-   &emsp;&ensp; 4.3.5. **[Relationship to F-distribution](/P/mvt-f)** <br>
+   &emsp;&ensp; 4.3.5. **[Linear transformation](/P/mvt-ltt)** <br>
    &emsp;&ensp; 4.3.6. **[Marginal distributions](/P/mvt-marg)** <br>
    
    <p id="Normal-gamma distribution"></p>

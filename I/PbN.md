@@ -580,3 +580,4 @@ title: "Proof by Number"
 | P572 | cv-loo | [Leave-one-out posterior predictive density is harmonic mean of the likelihood](/P/cv-loo) | aloctavodia | 2026-11-24 |
 | P573 | mlr-fwl | [Frisch-Waugh-Lovell theorem for multiple linear regression](/P/mlr-fwl) | theyounganimation-rgb | 2026-11-24 |
 | P574 | mlr-blue | [Gauss-Markov theorem for ordinary least squares](/P/mlr-blue) | theyounganimation-rgb | 2026-11-24 |
+| P575 | t-dent | [Differential entropy of the t-distribution](/P/t-dent) | theyounganimation-rgb | 2026-11-24 |

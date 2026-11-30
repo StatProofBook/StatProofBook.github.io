@@ -580,10 +580,10 @@ Templates: **[Proof](/P/-temp-)** – *[Definition](/D/-temp-)*
 - **[Linear combination](/P/bvn-lincomb)**
 ### Multivariate t-distribution
 - *[Definition](/D/mvt)*
-- **[Probability density function](/P/mvt-pdf)**
-- **[Linear transformation](/P/mvt-ltt)**
-- **[Mean and covariance](/P/mvt-cov)**
 - **[Relationship to F-distribution](/P/mvt-f)**
+- **[Probability density function](/P/mvt-pdf)**
+- **[Mean and covariance](/P/mvt-cov)**
+- **[Linear transformation](/P/mvt-ltt)**
 - **[Marginal distributions](/P/mvt-marg)**
 ### Normal-gamma distribution
 - *[Definition](/D/ng)*
