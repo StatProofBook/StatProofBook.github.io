@@ -34,6 +34,7 @@ Templates: **[Proof](/P/-temp-)** – *[Definition](/D/-temp-)*
 - *[Joint probability](/D/prob-joint)*
 - *[Marginal probability](/D/prob-marg)*
 - *[Conditional probability](/D/prob-cond)*
+- **[Sharp lower bound on conditional probability](/P/prob-cond-lb)**
 - *[Exceedance probability](/D/prob-exc)*
 - *[Statistical independence](/D/ind)*
 - *[Conditional independence](/D/ind-cond)*
@@ -431,6 +432,7 @@ Templates: **[Proof](/P/-temp-)** – *[Definition](/D/-temp-)*
 - **[Relationship to standard normal distribution](/P/norm-snorm2)** (2) 
 - **[Relationship to standard normal distribution](/P/norm-snorm3)** (3) 
 - **[Relationship to chi-squared distribution](/P/norm-chi2)**
+- **[Gamma distribution of the sample variance](/P/norm-vargam)**
 - **[Relationship to t-distribution](/P/norm-t)**
 - **[Gaussian integral](/P/norm-gi)**
 - **[Probability density function](/P/norm-pdf)**
@@ -448,7 +450,8 @@ Templates: **[Proof](/P/-temp-)** – *[Definition](/D/-temp-)*
 - **[Inflection points](/P/norm-infl)**
 - **[Differential entropy](/P/norm-dent)**
 - **[Kullback-Leibler divergence](/P/norm-kl)**
-- **[Maximum entropy distribution](/P/norm-maxent)**
+- **[Maximum entropy distribution](/P/norm-maxent)** (1)
+- **[Maximum entropy distribution](/P/norm-maxent2)** (2)
 - **[Linear combination of independent normals](/P/norm-lincomb)**
 - **[Normal and uncorrelated does not imply independent](/P/norm-corrind)**
 - **[Marginally normal does not imply jointly normal](/P/norm-margjoint)**
@@ -489,6 +492,9 @@ Templates: **[Proof](/P/-temp-)** – *[Definition](/D/-temp-)*
 - **[Mode](/P/exp-mode)**
 - **[Variance](/P/exp-var)**
 - **[Skewness](/P/exp-skew)**
+### Erlang distribution
+- *[Definition](/D/erlang)*
+- **[Special case of gamma distribution](/P/erlang-gam)**
 ### Log-normal distribution
 - *[Definition](/D/lognorm)*
 - **[Probability density function](/P/lognorm-pdf)**
@@ -744,6 +750,8 @@ Templates: **[Proof](/P/-temp-)** – *[Definition](/D/-temp-)*
 - **[Corrected Akaike information criterion](/P/mlr-aicc)**
 ### Linear mixed model
 - *[Definition](/D/lmm)*
+### Deming regression
+- **[Maximum likelihood estimation](/P/deming-mle)**
 ### Bayesian linear regression
 - **[Conjugate prior distribution](/P/blr-prior)**
 - **[Posterior distribution](/P/blr-post)**
@@ -841,6 +849,7 @@ Templates: **[Proof](/P/-temp-)** – *[Definition](/D/-temp-)*
 - **[Log model evidence](/P/poiss-lme)**
 ### Poisson distribution with exposure values
 - *[Definition](/D/poissexp)*
+- **[Correlation with a Poisson exposure](/P/poissexp-corr)**
 - **[Maximum likelihood estimation](/P/poissexp-mle)**
 - **[Conjugate prior distribution](/P/poissexp-prior)**
 - **[Posterior distribution](/P/poissexp-post)**
