@@ -19,6 +19,7 @@ sources:
 
 proof_id: "P573"
 shortcut: "par-exp"
+username: "916daigo"
 ---
 
 **Theorem:** Let $m>0$ and $a>0$. A positive random variable $X$ has the Type I Pareto distribution with lower endpoint $m$ and shape $a$ if and only if $Y=\log(X/m)$ has the [exponential distribution](/D/exp) with rate $a$. In particular, the inverse transformation is $X=m\exp(Y)$.
