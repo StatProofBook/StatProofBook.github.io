@@ -35,7 +35,7 @@ $$
 
 Set $u=\lambda t$. Differentiating the finite sum in \eqref{eq:erlang-survival} gives the same sum with the last term removed. Thus
 
-$$
+$$ \label{eq:erlang-gam-derivative}
 \frac{\mathrm d}{\mathrm du}\left(e^{-u}\sum_{j=0}^{k-1}\frac{u^j}{j!}\right)
 =e^{-u}\left(\sum_{j=0}^{k-2}\frac{u^j}{j!}-\sum_{j=0}^{k-1}\frac{u^j}{j!}\right)
 =-e^{-u}\frac{u^{k-1}}{(k-1)!},
@@ -43,7 +43,7 @@ $$
 
 where the first sum is empty if $k=1$. By the chain rule, the negative derivative of the survival probability with respect to $t$ is
 
-$$
+$$ \label{eq:erlang-gam-density}
 f_{T_k}(t)=\frac{\lambda^k}{(k-1)!}\,t^{k-1}e^{-\lambda t},\qquad t>0 .
 $$
 

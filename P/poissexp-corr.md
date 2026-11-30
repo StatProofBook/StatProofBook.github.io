@@ -27,7 +27,7 @@ username: "apolmig"
 
 **Theorem:** Let $X\sim\mathrm{Poiss}(\mu)$ be a random exposure with $\mu>0$. Suppose that, given $X=x$, the count $Y$ follows a [Poisson distribution with exposure](/D/poissexp),
 
-$$
+$$ \label{eq:poissexp-corr-conditional-law}
 Y\mid X=x\sim\mathrm{Poiss}(\lambda x),\qquad \lambda>0,
 $$
 
@@ -41,7 +41,7 @@ $$
 
 Using $Y=\lambda X+R$, we obtain
 
-$$
+$$ \label{eq:poissexp-corr-moments}
 \mathrm{Cov}(X,Y)=\lambda v,\qquad
 \mathrm{Var}(Y)=\lambda^2 v+\lambda m .
 $$

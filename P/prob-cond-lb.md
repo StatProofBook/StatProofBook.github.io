@@ -37,7 +37,7 @@ For every pair of marginal probabilities $0\leq a\leq 1$ and $0<b\leq 1$, some p
 
 To show sharpness, take $U$ [uniform on the unit interval](/D/cuni). Let $A$ be the event $U\leq a$ and $B$ the event $U\geq 1-b$. These events have probabilities $a$ and $b$. Their intersection has probability equal to the length of the overlap,
 
-$$
+$$ \label{eq:prob-cond-lb-overlap}
 \Pr(A\cap B)=\max\lbrace 0,a-(1-b)\rbrace=\max\lbrace 0,a+b-1\rbrace .
 $$
 
