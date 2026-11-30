@@ -448,7 +448,8 @@ Templates: **[Proof](/P/-temp-)** – *[Definition](/D/-temp-)*
 - **[Inflection points](/P/norm-infl)**
 - **[Differential entropy](/P/norm-dent)**
 - **[Kullback-Leibler divergence](/P/norm-kl)**
-- **[Maximum entropy distribution](/P/norm-maxent)**
+- **[Maximum entropy distribution](/P/norm-maxent)** (1)
+- **[Maximum entropy distribution](/P/norm-maxent2)** (2)
 - **[Linear combination of independent normals](/P/norm-lincomb)**
 - **[Normal and uncorrelated does not imply independent](/P/norm-corrind)**
 - **[Marginally normal does not imply jointly normal](/P/norm-margjoint)**
@@ -744,6 +745,8 @@ Templates: **[Proof](/P/-temp-)** – *[Definition](/D/-temp-)*
 - **[Corrected Akaike information criterion](/P/mlr-aicc)**
 ### Linear mixed model
 - *[Definition](/D/lmm)*
+### Deming regression
+- **[Maximum likelihood estimation](/P/deming-mle)**
 ### Bayesian linear regression
 - **[Conjugate prior distribution](/P/blr-prior)**
 - **[Posterior distribution](/P/blr-post)**
