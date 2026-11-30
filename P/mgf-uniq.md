@@ -49,7 +49,7 @@ $$ \label{eq:mgf-uniq-bound}
 \leq \int (e^{ax}+e^{-ax})\,\mathrm{d}\rho(x)<\infty .
 $$
 
-Define $F_\rho(z)=\int e^{zx}\,\mathrm{d}\rho(x)$ on the complex strip $\lvert\mathrm{Re}\,z\rvert\lt a$. On each smaller closed strip $\lvert\mathrm{Re}\,z\rvert\leq b\lt a$, the derivative of the integrand is bounded in absolute value by $\lvert x\rverte^{b\lvert x\rvert}\leq C_b e^{a\lvert x\rvert}$ for some finite $C_b$. By \eqref{eq:mgf-uniq-bound}, differentiation under the integral gives a holomorphic function. The two functions $F_\mu$ and $F_\lambda$ agree on the real interval $(-a,a)$. The identity theorem makes them equal throughout the strip. On the imaginary axis this gives equality of the [characteristic functions](/D/cf),
+Define $F_\rho(z)=\int e^{zx}\,\mathrm{d}\rho(x)$ on the complex strip $\lvert\mathrm{Re}\,z\rvert\lt a$. On each smaller closed strip $\lvert\mathrm{Re}\,z\rvert\leq b\lt a$, the derivative of the integrand is bounded in absolute value by $\lvert x\rvert e^{b\lvert x\rvert}\leq C_b e^{a\lvert x\rvert}$. Here $C_b=1/[e(a-b)]$ is the maximum of $u e^{-(a-b)u}$ over $u\geq0$. By \eqref{eq:mgf-uniq-bound}, this bound permits complex differentiation under the integral. Thus $F_\rho$ is holomorphic (complex differentiable) throughout the strip. The two functions $F_\mu$ and $F_\lambda$ agree on the real interval $(-a,a)$. The identity theorem for holomorphic functions says that agreement on a set with an accumulation point inside a connected domain gives agreement on that entire domain. Here the real interval has zero as an accumulation point and the strip is connected. On the imaginary axis this gives equality of the [characteristic functions](/D/cf),
 
 $$ \label{eq:mgf-uniq-fourier}
 \int e^{itx}\,\mathrm{d}\mu(x)=\int e^{itx}\,\mathrm{d}\lambda(x)
@@ -64,7 +64,14 @@ $$ \label{eq:mgf-uniq-smooth}
   \left(\int e^{itx}\,\mathrm{d}\rho(x)\right)\mathrm{d}t .
 $$
 
-The integrals can be exchanged because $e^{-\sigma^2t^2/2}$ is integrable and $\rho$ is a probability measure. By \eqref{eq:mgf-uniq-fourier}, the two smoothed densities agree for every $\sigma>0$. Let $Z$ be standard normal and independent of $(X,Y)$. For each continuous compactly supported $h$, this equality gives $\mathrm{E}[h(X+\sigma Z)]=\mathrm{E}[h(Y+\sigma Z)]$. Bounded convergence as $\sigma$ decreases to zero gives $\int h\,\mathrm{d}\mu=\int h\,\mathrm{d}\lambda$. Such functions determine finite Borel measures on the real line, so $\mu=\lambda$.
+The integrals can be exchanged because $e^{-\sigma^2t^2/2}$ is integrable and $\rho$ is a probability measure. By \eqref{eq:mgf-uniq-fourier}, the two smoothed densities agree for every $\sigma>0$. Let $Z$ be standard normal and independent of $(X,Y)$. The variables $X+\sigma Z$ and $Y+\sigma Z$ have the two smoothed densities. Their probabilities of lying below a threshold $c$ therefore agree. At a continuity point $c$ of both distribution functions, neither variable $X$ nor $Y$ equals $c$ with positive probability. As $\sigma$ decreases to zero, the indicators of the smoothed variables lying below or at $c$ converge almost surely to the corresponding unsmoothed indicators. Bounded convergence gives
+
+$$ \label{eq:mgf-uniq-cdf}
+\Pr(X\leq c)=\lim_{\sigma\downarrow0}\Pr(X+\sigma Z\leq c)
+=\lim_{\sigma\downarrow0}\Pr(Y+\sigma Z\leq c)=\Pr(Y\leq c).
+$$
+
+A distribution function has at most countably many discontinuities. For any other threshold choose common continuity points decreasing to it. Right continuity then gives equality at every threshold, which proves the two laws agree.
 
 The finiteness hypothesis also explains why matching every integer moment alone can leave the law undetermined. For a standard normal $Z$, let $f$ be the density of $e^Z$. For $\lvert\varepsilon\rvert\lt 1$, set $f_\varepsilon(x)=f(x)[1+\varepsilon\sin(2\pi\log x)]$ on $x>0$. For every nonnegative integer $k$, the change in its $k$th moment is zero because
 
