@@ -33,15 +33,17 @@ username: "apolmig"
 ---
 
 
-**Theorem:** Let $X$ and $Y$ be independent samples of $n$ independent observations from the same density $f_{\theta_0}$ in a model with $k$ free parameters. Write $\ell_X(\theta)=\sum_{i=1}^n\log f_\theta(X_i)$ for the [log-likelihood](/D/llf), and let $\hat\theta$ be its [maximum likelihood estimator](/D/mle), fitted using $X$. Under the regularity assumptions below, the relation between the expected [Akaike information criterion](/D/aic) and the expected [deviance](/D/dev) on the fresh sample $Y$ is
+**Theorem:** Let $X$ and $Y$ be independent samples of $n$ independent observations from the same density $f_{\theta_0}$ in a model with $k$ free parameters. Write $\ell_X(\theta)=\sum_{i=1}^n\log f_\theta(X_i)$ for the [log-likelihood](/D/llf), and let $\hat\theta$ be its [maximum likelihood estimator](/D/mle), fitted using $X$.
+
+Assume $k$ is fixed, the true parameter is interior, and the fitted maximum is interior and consistent. The model has common support and finite, nonsingular Fisher information. Assume the expected log-likelihoods below are finite and derivatives may pass under the density integral. At the fitted maximum assume the normalized score expansion in $\eqref{eq:aic-score}$ has a remainder tending to zero in mean square, and the two log-likelihood expansions in $\eqref{eq:aic-quadratic}$ have remainders tending to zero in absolute mean.
+
+Then the expected [Akaike information criterion](/D/aic) estimates the expected [deviance](/D/dev) on the fresh sample $Y$ as $n$ increases,
 
 $$ \label{eq:aic-der}
 \mathrm{E}_X\!\left[-2\ell_X(\hat\theta)+2k\right]
 =\mathrm{E}_{X,Y}\!\left[-2\ell_Y(\hat\theta)\right]+o(1)
 \quad\text{as } n\to\infty.
 $$
-
-Here $k$ is fixed, the true parameter is interior, and the fitted maximum is interior and consistent. The model has common support and finite, nonsingular Fisher information. Assume that the expected log-likelihoods below are finite, derivatives may pass under the density integral, and the local likelihood expansions hold at the fitted maximum. The proof states the moment bounds on their remainders.
 
 **Proof:** Let $q(\theta)=\mathrm{E}[\log f_\theta(X_1)]$, taking the expectation under the true parameter $\theta_0$. Conditional on the training data, $\hat\theta$ is fixed and each $Y_i$ is a fresh draw, so $\mathrm{E}[\ell_Y(\hat\theta)\mid X]=nq(\hat\theta)$. Moreover, $q(\theta_0)-q(\theta)$ is the [Kullback-Leibler divergence](/D/kl) from $f_{\theta_0}$ to $f_\theta$. This identifies the predictive target in \eqref{eq:aic-der}.
 
@@ -57,7 +59,7 @@ $$ \label{eq:aic-score}
 0=n^{-1/2}\nabla\ell_X(\hat\theta)=Z-Ih+r_s.
 $$
 
-Assume $\mathrm{E}\lVert r_s\rVert^2\to0$. Then $h=I^{-1}Z+I^{-1}r_s$. Since $\mathrm{E}\lVert Z\rVert^2=\operatorname{tr}(I)$ is finite, the Cauchy-Schwarz inequality gives $\mathrm{E}[Z^\top I^{-1}r_s]=o(1)$.
+The score remainder satisfies $\mathrm{E}\lVert r_s\rVert^2\to0$ by assumption. Then $h=I^{-1}Z+I^{-1}r_s$. Since $\mathrm{E}\lVert Z\rVert^2=\operatorname{tr}(I)$ is finite, the Cauchy-Schwarz inequality gives $\mathrm{E}[Z^\top I^{-1}r_s]=o(1)$.
 
 Next expand the training log-likelihood and the mean fresh-sample log-likelihood about $\theta_0$. The training score contributes the linear term $Z^\top h$. The fresh-sample linear term vanishes because $\nabla q(\theta_0)=0$. Using \eqref{eq:aic-information} for the common quadratic term gives
 
@@ -70,7 +72,7 @@ nq(\hat\theta)-nq(\theta_0)
 \end{split}
 $$
 
-Assume $\mathrm{E}\lvert r_X\rvert+\mathrm{E}\lvert r_q\rvert\to0$. Subtract the second line of \eqref{eq:aic-quadratic} from the first and use $\mathrm{E}[\ell_X(\theta_0)]=nq(\theta_0)$. By \eqref{eq:aic-score}, the expected advantage of evaluating the fitted model on its training sample is
+The likelihood remainder assumption gives $\mathrm{E}\lvert r_X\rvert+\mathrm{E}\lvert r_q\rvert\to0$. Subtract the second line of \eqref{eq:aic-quadratic} from the first and use $\mathrm{E}[\ell_X(\theta_0)]=nq(\theta_0)$. By \eqref{eq:aic-score}, the expected advantage of evaluating the fitted model on its training sample is
 
 $$ \label{eq:aic-optimism}
 \begin{split}
