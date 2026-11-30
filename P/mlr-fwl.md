@@ -34,35 +34,36 @@ sources:
     url: "https://repec.wesleyan.edu/pdf/mlovell/2005012_lovell.pdf"
     doi: "10.3200/JECE.39.1.88-91"
 
-proof_id: "P571"
+proof_id: "P573"
 shortcut: "mlr-fwl"
 username: "theyounganimation-rgb"
 ---
 
 
-**Theorem:** Let $y \in \mathbb{R}^n$ and let $X=[A \; B]$ have full column rank, with $A \in \mathbb{R}^{n \times p}$ and $B \in \mathbb{R}^{n \times q}$. Write $\hat a$ and $\hat b$ for the two coefficient vectors obtained by [ordinary least squares](/P/mlr-ols) in the joint regression of $y$ on $A$ and $B$. Define the residuals of the response and of each column of $B$ using the [residual-forming matrix](/D/rfmat) for $A$,
+**Theorem:** Let $y \in \mathbb{R}^n$ and let $X = [A, \; B]$ have full column rank, with $A \in \mathbb{R}^{n \times p}$ and $B \in \mathbb{R}^{n \times q}$. Write $\hat{a}$ and $\hat{b}$ for the two coefficient vectors obtained by [ordinary least squares](/P/mlr-ols) in the joint regression of $y$ on $A$ and $B$. Define the [residuals](/D/rss) of the measured signal and the residuals of the columns of $B$ using the [residual-forming matrix](/D/rfmat) for $A$,
 
 $$ \label{eq:fwl-project}
-R_A = I_n - A(A^\mathrm{T}A)^{-1}A^\mathrm{T}, \qquad
-\tilde y = R_A y, \qquad \tilde B = R_A B .
+R_A = I_n - A(A^\mathrm{T}A)^{-1}A^\mathrm{T}, \quad
+\tilde{y} = R_A y, \quad
+\tilde{B} = R_A B \; .
 $$
 
-Regressing $\tilde y$ on $\tilde B$ without adding an intercept gives the same coefficient vector for $B$ and the same residual vector as the joint regression. In symbols,
+Regressing $\tilde{y}$ on $\tilde{B}$ without adding an intercept gives the same coefficient vector for $B$ and the same residual vector as the joint regression:
 
 $$ \label{eq:fwl-result}
-\hat b = (\tilde B^\mathrm{T}\tilde B)^{-1}\tilde B^\mathrm{T}\tilde y,
-\qquad
-\tilde y-\tilde B\hat b = y-A\hat a-B\hat b .
+\hat{b} = (\tilde{B}^\mathrm{T}\tilde{B})^{-1} \tilde{B}^\mathrm{T}\tilde{y}, \quad
+\tilde{y} - \tilde{B}\hat{b} = y - A\hat{a} - B\hat{b} .
 $$
 
-If an intercept is among the controls, its column of ones belongs in $A$ when forming both $\tilde y$ and $\tilde B$.
+If an intercept is among the predictors, its column of ones belongs in $A$ when forming both $\tilde{y}$ and $\tilde{B}$.
 
 
-**Proof:** Fix a candidate $b$. Minimizing the [residual sum of squares](/D/rss) over $a$ amounts to regressing $y-Bb$ on $A$. The minimizing coefficient $a(b)$ and the residual at that minimum are
+**Proof:** Fix a candidate $b$. Minimizing the [residual sum of squares](/D/rss) over $a$ amounts to regressing $y-Bb$ on $A$. The minimizing coefficients $a(b)$ and the residual at that minimum are
 
 $$ \label{eq:fwl-fixed}
-a(b)=(A^\mathrm{T}A)^{-1}A^\mathrm{T}(y-Bb), \qquad
-y-Aa(b)-Bb=R_A(y-Bb)=\tilde y-\tilde B b .
+a(b) = (A^\mathrm{T}A)^{-1} A^\mathrm{T}(y-Bb)
+\quad \text{and} \quad
+y - Aa(b) - Bb = R_A(y-Bb) = \tilde{y} - \tilde{B} b .
 $$
 
-It follows that minimizing over both coefficient vectors reduces to minimizing $\|\tilde y-\tilde B b\|^2$ over $b$. This last regression has a unique solution. Indeed, if $\tilde B v=0$, then $Bv$ lies in the column space of $A$, so $Bv=Au$ for some $u$. The full column rank of $[A \; B]$ forces $u=0$ and $v=0$. Thus $\tilde B$ has full column rank, and its least squares formula gives the first equality in \eqref{eq:fwl-result}. Substituting $b=\hat b$ and $a(\hat b)=\hat a$ in \eqref{eq:fwl-fixed} gives the residual equality.
+It follows that minimizing over both coefficient vectors reduces to minimizing $\lvert \tilde{y}-\tilde{B} b \rvert^2$ over $b$. This last regression has a unique solution. Indeed, if $\tilde{B} v=0$, then $Bv$ lies in the column space of $A$, so $Bv=Au$ for some $u$. The full column rank of $[A, \; B]$ forces $u=0$ and $v=0$. Thus, $\tilde{B}$ has full column rank, and its [least squares formula](/P/mlr-ols) gives the first equality in \eqref{eq:fwl-result}. Substituting $b=\hat{b}$ and $a(\hat{b})=\hat{a}$ in \eqref{eq:fwl-fixed} gives the residual equality.

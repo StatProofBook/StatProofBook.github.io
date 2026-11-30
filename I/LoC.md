@@ -726,6 +726,8 @@ Templates: **[Proof](/P/-temp-)** – *[Definition](/D/-temp-)*
 - **[Distribution of OLS estimates, signal and residuals](/P/mlr-olsdist)**
 - **[Distribution of WLS estimates, signal and residuals](/P/mlr-wlsdist)**
 - **[Distribution of residual sum of squares](/P/mlr-rssdist)**
+- **[Best linear unbiased estimator](/P/mlr-blue)**
+- **[Frisch-Waugh-Lovell theorem](/P/mlr-fwl)**
 - **[Weighted least squares](/P/mlr-wls)** (1) 
 - **[Weighted least squares](/P/mlr-wls2)** (2) 
 - **[Maximum likelihood estimation](/P/mlr-mle)**
@@ -742,8 +744,6 @@ Templates: **[Proof](/P/-temp-)** – *[Definition](/D/-temp-)*
 - **[Akaike information criterion](/P/mlr-aic)**
 - **[Bayesian information criterion](/P/mlr-bic)**
 - **[Corrected Akaike information criterion](/P/mlr-aicc)**
-- **[Frisch-Waugh-Lovell theorem](/P/mlr-fwl)**
-- **[Gauss-Markov theorem](/P/mlr-blue)**
 ### Linear mixed model
 - *[Definition](/D/lmm)*
 ### Bayesian linear regression

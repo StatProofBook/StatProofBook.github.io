@@ -186,12 +186,14 @@ title: "Proof by Topic"
 - [F-test for main effect in one-way analysis of variance](/P/anova1-f)
 - [F-test for main effect in two-way analysis of variance](/P/anova2-fme)
 - [F-test for multiple linear regression using contrast-based inference](/P/mlr-f)
+- [Frisch-Waugh-Lovell theorem for multiple linear regression](/P/mlr-fwl)
 - [Full width at half maximum for the normal distribution](/P/norm-fwhm)
 - [Full width at half maximum for the von Mises distribution](/P/vm-fwhm)
 
 ### G
 
 - [Gamma distribution is a special case of Wishart distribution](/P/gam-wish)
+- [Gauss-Markov theorem for ordinary least squares](/P/mlr-blue)
 - [Gaussian integral](/P/norm-gi)
 - [Gibbs' inequality](/P/gibbs-ineq)
 

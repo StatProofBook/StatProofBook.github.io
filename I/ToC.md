@@ -890,22 +890,24 @@ title: "Table of Contents"
    &emsp;&ensp; 1.5.18. **[Distribution of OLS estimates, signal and residuals](/P/mlr-olsdist)** <br>
    &emsp;&ensp; 1.5.19. **[Distribution of WLS estimates, signal and residuals](/P/mlr-wlsdist)** <br>
    &emsp;&ensp; 1.5.20. **[Distribution of residual sum of squares](/P/mlr-rssdist)** <br>
-   &emsp;&ensp; 1.5.21. **[Weighted least squares](/P/mlr-wls)** (1) <br>
-   &emsp;&ensp; 1.5.22. **[Weighted least squares](/P/mlr-wls2)** (2) <br>
-   &emsp;&ensp; 1.5.23. **[Maximum likelihood estimation](/P/mlr-mle)** <br>
-   &emsp;&ensp; 1.5.24. **[Maximum log-likelihood](/P/mlr-mll)** <br>
-   &emsp;&ensp; 1.5.25. **[Log-likelihood ratio](/P/mlr-llr)** <br>
-   &emsp;&ensp; 1.5.26. *[t-contrast](/D/tcon)* <br>
-   &emsp;&ensp; 1.5.27. *[F-contrast](/D/fcon)* <br>
-   &emsp;&ensp; 1.5.28. **[Contrast-based t-test](/P/mlr-t)** <br>
-   &emsp;&ensp; 1.5.29. **[Contrast-based F-test](/P/mlr-f)** <br>
-   &emsp;&ensp; 1.5.30. **[t-test with null parameter](/P/mlr-t0)** <br>
-   &emsp;&ensp; 1.5.31. **[t-test for single regressor](/P/mlr-tsingle)** <br>
-   &emsp;&ensp; 1.5.32. **[F-test for multiple regressors](/P/mlr-fomnibus)** <br>
-   &emsp;&ensp; 1.5.33. **[Deviance function](/P/mlr-dev)** <br>
-   &emsp;&ensp; 1.5.34. **[Akaike information criterion](/P/mlr-aic)** <br>
-   &emsp;&ensp; 1.5.35. **[Bayesian information criterion](/P/mlr-bic)** <br>
-   &emsp;&ensp; 1.5.36. **[Corrected Akaike information criterion](/P/mlr-aicc)** <br>
+   &emsp;&ensp; 1.5.21. **[Best linear unbiased estimator](/P/mlr-blue)** <br>
+   &emsp;&ensp; 1.5.22. **[Frisch-Waugh-Lovell theorem](/P/mlr-fwl)** <br>
+   &emsp;&ensp; 1.5.23. **[Weighted least squares](/P/mlr-wls)** (1) <br>
+   &emsp;&ensp; 1.5.24. **[Weighted least squares](/P/mlr-wls2)** (2) <br>
+   &emsp;&ensp; 1.5.25. **[Maximum likelihood estimation](/P/mlr-mle)** <br>
+   &emsp;&ensp; 1.5.26. **[Maximum log-likelihood](/P/mlr-mll)** <br>
+   &emsp;&ensp; 1.5.27. **[Log-likelihood ratio](/P/mlr-llr)** <br>
+   &emsp;&ensp; 1.5.28. *[t-contrast](/D/tcon)* <br>
+   &emsp;&ensp; 1.5.29. *[F-contrast](/D/fcon)* <br>
+   &emsp;&ensp; 1.5.30. **[Contrast-based t-test](/P/mlr-t)** <br>
+   &emsp;&ensp; 1.5.31. **[Contrast-based F-test](/P/mlr-f)** <br>
+   &emsp;&ensp; 1.5.32. **[t-test with null parameter](/P/mlr-t0)** <br>
+   &emsp;&ensp; 1.5.33. **[t-test for single regressor](/P/mlr-tsingle)** <br>
+   &emsp;&ensp; 1.5.34. **[F-test for multiple regressors](/P/mlr-fomnibus)** <br>
+   &emsp;&ensp; 1.5.35. **[Deviance function](/P/mlr-dev)** <br>
+   &emsp;&ensp; 1.5.36. **[Akaike information criterion](/P/mlr-aic)** <br>
+   &emsp;&ensp; 1.5.37. **[Bayesian information criterion](/P/mlr-bic)** <br>
+   &emsp;&ensp; 1.5.38. **[Corrected Akaike information criterion](/P/mlr-aicc)** <br>
    
    <p id="Linear mixed model"></p>
    1.6. Linear mixed model <br>

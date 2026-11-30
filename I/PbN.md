@@ -578,3 +578,5 @@ title: "Proof by Number"
 | P570 | mvt-cov | [Mean and covariance of the multivariate t-distribution](/P/mvt-cov) | leecrossley | 2026-11-21 |
 | P571 | arcsin-dent | [Differential entropy of the arcsine distribution](/P/arcsin-dent) | Emptybiu | 2026-11-21 |
 | P572 | cv-loo | [Leave-one-out posterior predictive density is harmonic mean of the likelihood](/P/cv-loo) | aloctavodia | 2026-11-24 |
+| P573 | mlr-fwl | [Frisch-Waugh-Lovell theorem for multiple linear regression](/P/mlr-fwl) | theyounganimation-rgb | 2026-11-24 |
+| P574 | mlr-blue | [Gauss-Markov theorem for ordinary least squares](/P/mlr-blue) | theyounganimation-rgb | 2026-11-24 |
