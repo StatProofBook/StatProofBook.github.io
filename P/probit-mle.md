@@ -58,6 +58,16 @@ $$
 
 For every nonzero $v$, full column rank ensures that some $z_i^\top v$ is nonzero. The Hessian quadratic form is then strictly negative. This proves strict concavity and the score characterization of the unique finite maximum whenever it exists.
 
-To determine whether it exists, suppose first that a nonzero $d$ satisfies $z_i^\top d\geq 0$ for every $i$. At least one inequality is strict by full column rank. Moving from any $\beta$ in direction $d$ strictly increases $\ell$, so no finite point attains the supremum. Conversely, assume there is no such $d$. For any sequence $\|\beta_k\|\to\infty$, pass to a subsequence on which $\beta_k/\|\beta_k\|$ converges to a unit vector $d$. Some $z_i^\top d<0$, hence along that subsequence $z_i^\top\beta_k\to-\infty$. Its log-likelihood term tends to $-\infty$; all other terms are nonpositive. Applying this argument to any allegedly unbounded upper level set gives a contradiction. The nonempty upper level set $\{\beta:\ell(\beta)\geq\ell(0)\}$ is therefore closed and bounded, and continuity gives a finite maximum there. $\square$
+It remains to show when the log-likelihood attains its maximum. First suppose that some nonzero $d$ satisfies $z_i^\top d\geq 0$ for all $i$. At least one of these products is positive by full column rank. On the ray $\beta+t d$, every term $\log\Phi(z_i^\top\beta+t z_i^\top d)$ is nondecreasing in $t$, and the term with positive product is strictly increasing. Thus every finite candidate can be improved.
+
+Conversely, assume every nonzero direction has a negative product with at least one $z_i$. Write $K=\{\beta:\ell(\beta)\geq\ell(0)\}$. If $K$ were unbounded, we could choose $\beta_k\in K$ with $\|\beta_k\|\to\infty$. The unit sphere is compact, so along a subsequence the directions $\beta_k/\|\beta_k\|$ converge to some unit vector $d$. Choose an index $i$ for which $z_i^\top d<0$ and set $c=-z_i^\top d/2>0$. For all sufficiently large $k$ in that subsequence,
+
+$$
+z_i^\top\beta_k\leq -c\|\beta_k\|\longrightarrow -\infty .
+$$
+
+The corresponding term $\log\Phi(z_i^\top\beta_k)$ tends to $-\infty$. All other terms are nonpositive, so $\ell(\beta_k)$ eventually falls below $\ell(0)$, contradicting $\beta_k\in K$.
+
+The set $K$ is therefore bounded. It contains $0$ and is closed by continuity of $\ell$. Hence $\ell$ attains a maximum on $K$. Its value is at least $\ell(0)$, and every point outside $K$ has smaller value. This gives a global maximum, unique by strict concavity. $\square$
 
 For computation with a full-rank design, let $Z$ have rows $z_i^\top$, $r_i=\lambda(z_i^\top\beta)$, and $W=\mathrm{diag}\{w(z_i^\top\beta)\}$. A Newton direction solves $(Z^\top WZ)\Delta=Z^\top r$ and updates $\beta$ along $\Delta$. For an intercept alone with $0<\bar y<1$, the score reduces to $\Phi(\widehat\beta)=\bar y$. When $\bar y$ is zero or one, the separation criterion above explains why there is no finite estimate.
