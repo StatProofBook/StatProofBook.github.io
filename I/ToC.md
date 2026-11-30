@@ -836,6 +836,7 @@ title: "Table of Contents"
    &emsp;&ensp; 1.3.14. **[F-test for interaction in two-way ANOVA](/P/anova2-fia)** <br>
    &emsp;&ensp; 1.3.15. **[F-test for grand mean in two-way ANOVA](/P/anova2-fgm)** <br>
    &emsp;&ensp; 1.3.16. **[F-statistics in terms of OLS estimates](/P/anova2-fols)** <br>
+   &emsp;&ensp; 1.3.17. **[Cochran's theorem](/P/snorm-cochran)** <br>
    
    <p id="Simple linear regression"></p>
    1.4. Simple linear regression <br>
@@ -867,6 +868,7 @@ title: "Table of Contents"
    &emsp;&ensp; 1.4.26. **[Correlation coefficient in terms of slope estimate](/P/slr-corr)** <br>
    &emsp;&ensp; 1.4.27. **[Coefficient of determination in terms of correlation coefficient](/P/slr-rsq)** <br>
    &emsp;&ensp; 1.4.28. **[Conditional expectation and variance under Berkson error model](/P/slrbem-meanvar)** <br>
+   &emsp;&ensp; 1.4.29. **[Prediction interval for a new response](/P/slr-predint)** <br>
    
    <p id="Multiple linear regression"></p>
    1.5. Multiple linear regression <br>

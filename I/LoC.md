@@ -676,6 +676,7 @@ Templates: **[Proof](/P/-temp-)** – *[Definition](/D/-temp-)*
 - **[F-test for interaction in two-way ANOVA](/P/anova2-fia)**
 - **[F-test for grand mean in two-way ANOVA](/P/anova2-fgm)**
 - **[F-statistics in terms of OLS estimates](/P/anova2-fols)**
+- **[Cochran's theorem](/P/snorm-cochran)**
 ### Simple linear regression
 - *[Definition](/D/slr)*
 - **[Special case of multiple linear regression](/P/slr-mlr)**
@@ -705,6 +706,7 @@ Templates: **[Proof](/P/-temp-)** – *[Definition](/D/-temp-)*
 - **[Correlation coefficient in terms of slope estimate](/P/slr-corr)**
 - **[Coefficient of determination in terms of correlation coefficient](/P/slr-rsq)**
 - **[Conditional expectation and variance under Berkson error model](/P/slrbem-meanvar)**
+- **[Prediction interval for a new response](/P/slr-predint)**
 ### Multiple linear regression
 - *[Definition](/D/mlr)*
 - **[Special case of general linear model](/P/mlr-glm)**
