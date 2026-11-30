@@ -18,11 +18,6 @@ title: "Proof by Author"
 - [Leave-one-out posterior predictive density is harmonic mean of the likelihood](/P/cv-loo)
 - [Posterior predictive distribution is a marginal distribution of the joint likelihood](/P/postpred-jl)
 
-### apolmig (2 proofs)
-
-- [Expected number of draws to collect every coupon type](/P/coupon-mean)
-- [Probability of a shared birthday](/P/bday-prob)
-
 ### Emptybiu (1 proof)
 
 - [Differential entropy of the arcsine distribution](/P/arcsin-dent)
