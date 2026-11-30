@@ -381,6 +381,7 @@ Templates: **[Proof](/P/-temp-)** – *[Definition](/D/-temp-)*
 - **[Variance](/P/bin-var)**
 - **[Range of variance](/P/bin-varrange)**
 - **[Shannon entropy](/P/bin-ent)**
+- **[Approximate Shannon entropy](/P/bin-ent-approx)**
 - **[Kullback-Leibler divergence](/P/bin-kl)**
 - **[Conditional binomial](/P/bin-margcond)**
 ### Beta-binomial distribution
