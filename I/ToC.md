@@ -266,6 +266,10 @@ title: "Table of Contents"
    &emsp;&ensp; 1.21.11. **[Second standardized moment is one](/P/momstand-2nd)** <br>
    &emsp;&ensp; 1.21.12. **[Third standardized moment is skewness](/P/momstand-3rd)** <br>
 
+   <p id="Exponential family"></p>
+   1.22. Exponential family <br>
+   &emsp;&ensp; 1.22.1. **[Existence of a conjugate prior](/P/expfam-prior)** <br>
+
 2. <p id="Information theory">Information theory</p>
    
    <p id="Shannon entropy"></p>
