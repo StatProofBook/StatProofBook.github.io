@@ -108,6 +108,7 @@ title: "Definition by Topic"
 - [General contingency table](/D/ct)
 - [General linear model](/D/glm)
 - [Generative model](/D/gm)
+- [Gibbs sampling](/D/gibbs-samp)
 - [Group Bayes factor](/D/gbf)
 - [Group log Bayes factor](/D/glbf)
 
@@ -156,6 +157,7 @@ title: "Definition by Topic"
 
 - [Marginal likelihood](/D/ml)
 - [Marginal probability distribution](/D/dist-marg)
+- [Markov chain Monte Carlo](/D/mcmc)
 - [Matrix-normal distribution](/D/matn)
 - [Maximum](/D/max)
 - [Maximum entropy prior distribution](/D/prior-maxent)
