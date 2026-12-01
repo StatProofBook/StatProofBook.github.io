@@ -141,6 +141,7 @@ title: "Table of Contents"
    &emsp;&ensp; 1.11.3. *[Characteristic function](/D/cf)* <br>
    &emsp;&ensp; 1.11.4. **[Characteristic function of arbitrary function](/P/cf-fct)** <br>
    &emsp;&ensp; 1.11.5. *[Cumulant-generating function](/D/cgf)* <br>
+   &emsp;&ensp; 1.11.6. **[Law of total cumulance](/P/cum-tot)** <br>
    
    <p id="Expected value"></p>
    1.12. Expected value <br>
@@ -910,30 +911,34 @@ title: "Table of Contents"
    &emsp;&ensp; 1.5.37. **[Bayesian information criterion](/P/mlr-bic)** <br>
    &emsp;&ensp; 1.5.38. **[Corrected Akaike information criterion](/P/mlr-aicc)** <br>
    
-   <p id="Linear mixed model"></p>
-   1.6. Linear mixed model <br>
-   &emsp;&ensp; 1.6.1. *[Definition](/D/lmm)* <br>
-   
    <p id="Bayesian linear regression"></p>
-   1.7. Bayesian linear regression <br>
-   &emsp;&ensp; 1.7.1. **[Conjugate prior distribution](/P/blr-prior)** <br>
-   &emsp;&ensp; 1.7.2. **[Posterior distribution](/P/blr-post)** <br>
-   &emsp;&ensp; 1.7.3. **[Log model evidence](/P/blr-lme)** <br>
-   &emsp;&ensp; 1.7.4. **[Accuracy and complexity](/P/blr-anc)** <br>
-   &emsp;&ensp; 1.7.5. **[Deviance information criterion](/P/blr-dic)** <br>
-   &emsp;&ensp; 1.7.6. **[Maximum-a-posteriori estimation](/P/blr-map)** <br>
-   &emsp;&ensp; 1.7.7. **[Expression of posterior parameters using error terms](/P/blr-posterr)** <br>
-   &emsp;&ensp; 1.7.8. **[Posterior probability of alternative hypothesis](/P/blr-pp)** <br>
-   &emsp;&ensp; 1.7.9. **[Posterior credibility region excluding null hypothesis](/P/blr-pcr)** <br>
-   &emsp;&ensp; 1.7.10. **[Combined posterior distribution from independent data sets](/P/blr-postind)** <br>
-   &emsp;&ensp; 1.7.11. **[Log Bayes factor for comparison of two regression models](/P/blr-lbf)** <br>
+   1.6. Bayesian linear regression <br>
+   &emsp;&ensp; 1.6.1. **[Conjugate prior distribution](/P/blr-prior)** <br>
+   &emsp;&ensp; 1.6.2. **[Posterior distribution](/P/blr-post)** <br>
+   &emsp;&ensp; 1.6.3. **[Log model evidence](/P/blr-lme)** <br>
+   &emsp;&ensp; 1.6.4. **[Accuracy and complexity](/P/blr-anc)** <br>
+   &emsp;&ensp; 1.6.5. **[Deviance information criterion](/P/blr-dic)** <br>
+   &emsp;&ensp; 1.6.6. **[Maximum-a-posteriori estimation](/P/blr-map)** <br>
+   &emsp;&ensp; 1.6.7. **[Expression of posterior parameters using error terms](/P/blr-posterr)** <br>
+   &emsp;&ensp; 1.6.8. **[Posterior probability of alternative hypothesis](/P/blr-pp)** <br>
+   &emsp;&ensp; 1.6.9. **[Posterior credibility region excluding null hypothesis](/P/blr-pcr)** <br>
+   &emsp;&ensp; 1.6.10. **[Combined posterior distribution from independent data sets](/P/blr-postind)** <br>
+   &emsp;&ensp; 1.6.11. **[Log Bayes factor for comparison of two regression models](/P/blr-lbf)** <br>
    
    <p id="Bayesian linear regression with known covariance"></p>
-   1.8. Bayesian linear regression with known covariance <br>
-   &emsp;&ensp; 1.8.1. **[Conjugate prior distribution](/P/blrkc-prior)** <br>
-   &emsp;&ensp; 1.8.2. **[Posterior distribution](/P/blrkc-post)** <br>
-   &emsp;&ensp; 1.8.3. **[Log model evidence](/P/blrkc-lme)** <br>
-   &emsp;&ensp; 1.8.4. **[Accuracy and complexity](/P/blrkc-anc)** <br>
+   1.7. Bayesian linear regression with known covariance <br>
+   &emsp;&ensp; 1.7.1. **[Conjugate prior distribution](/P/blrkc-prior)** <br>
+   &emsp;&ensp; 1.7.2. **[Posterior distribution](/P/blrkc-post)** <br>
+   &emsp;&ensp; 1.7.3. **[Log model evidence](/P/blrkc-lme)** <br>
+   &emsp;&ensp; 1.7.4. **[Accuracy and complexity](/P/blrkc-anc)** <br>
+   
+   <p id="Ridge regression"></p>
+   1.8. Ridge regression <br>
+   &emsp;&ensp; 1.8.1. **[Tikhonov regularization](/P/ridge-tikreg)** <br>
+   
+   <p id="Linear mixed model"></p>
+   1.9. Linear mixed model <br>
+   &emsp;&ensp; 1.9.1. *[Definition](/D/lmm)* <br>
 
 2. <p id="Multivariate normal data">Multivariate normal data</p>
    
@@ -985,16 +990,17 @@ title: "Table of Contents"
    &emsp;&ensp; 3.1.2. **[Binomial test](/P/bin-test)** <br>
    &emsp;&ensp; 3.1.3. **[Maximum likelihood estimation](/P/bin-mle)** <br>
    &emsp;&ensp; 3.1.4. **[Maximum likelihood estimation (n)](/P/bin-mlen)** <br>
-   &emsp;&ensp; 3.1.5. **[Maximum log-likelihood](/P/bin-mll)** <br>
-   &emsp;&ensp; 3.1.6. **[Maximum-a-posteriori estimation](/P/bin-map)** <br>
-   &emsp;&ensp; 3.1.7. **[Conjugate prior distribution](/P/bin-prior)** <br>
-   &emsp;&ensp; 3.1.8. **[Posterior distribution](/P/bin-post)** <br>
-   &emsp;&ensp; 3.1.9. **[Posterior predictive correlation](/P/bin-postpredcorr)** <br>
-   &emsp;&ensp; 3.1.10. **[Log model evidence](/P/bin-lme)** <br>
-   &emsp;&ensp; 3.1.11. **[Log Bayes factor](/P/bin-lbf)** <br>
-   &emsp;&ensp; 3.1.12. **[Posterior probability](/P/bin-pp)** <br>
-   &emsp;&ensp; 3.1.13. **[Cross-validated log model evidence](/P/bin-cvlme)** <br>
-   &emsp;&ensp; 3.1.14. **[Cross-validated log Bayes factor](/P/bin-cvlbf)** <br>
+   &emsp;&ensp; 3.1.5. **[Exact confidence interval](/P/bin-ci)** <br>
+   &emsp;&ensp; 3.1.6. **[Maximum log-likelihood](/P/bin-mll)** <br>
+   &emsp;&ensp; 3.1.7. **[Maximum-a-posteriori estimation](/P/bin-map)** <br>
+   &emsp;&ensp; 3.1.8. **[Conjugate prior distribution](/P/bin-prior)** <br>
+   &emsp;&ensp; 3.1.9. **[Posterior distribution](/P/bin-post)** <br>
+   &emsp;&ensp; 3.1.10. **[Posterior predictive correlation](/P/bin-postpredcorr)** <br>
+   &emsp;&ensp; 3.1.11. **[Log model evidence](/P/bin-lme)** <br>
+   &emsp;&ensp; 3.1.12. **[Log Bayes factor](/P/bin-lbf)** <br>
+   &emsp;&ensp; 3.1.13. **[Posterior probability](/P/bin-pp)** <br>
+   &emsp;&ensp; 3.1.14. **[Cross-validated log model evidence](/P/bin-cvlme)** <br>
+   &emsp;&ensp; 3.1.15. **[Cross-validated log Bayes factor](/P/bin-cvlbf)** <br>
    
    <p id="Multinomial observations"></p>
    3.2. Multinomial observations <br>

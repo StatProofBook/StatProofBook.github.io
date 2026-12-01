@@ -114,6 +114,7 @@ Templates: **[Proof](/P/-temp-)** – *[Definition](/D/-temp-)*
 - *[Characteristic function](/D/cf)*
 - **[Characteristic function of arbitrary function](/P/cf-fct)**
 - *[Cumulant-generating function](/D/cgf)*
+- **[Law of total cumulance](/P/cum-tot)**
 ### Expected value
 - *[Definition](/D/mean)*
 - **[Non-negative random variable](/P/mean-nnrvar)**
@@ -745,8 +746,6 @@ Templates: **[Proof](/P/-temp-)** – *[Definition](/D/-temp-)*
 - **[Akaike information criterion](/P/mlr-aic)**
 - **[Bayesian information criterion](/P/mlr-bic)**
 - **[Corrected Akaike information criterion](/P/mlr-aicc)**
-### Linear mixed model
-- *[Definition](/D/lmm)*
 ### Bayesian linear regression
 - **[Conjugate prior distribution](/P/blr-prior)**
 - **[Posterior distribution](/P/blr-post)**
@@ -764,6 +763,10 @@ Templates: **[Proof](/P/-temp-)** – *[Definition](/D/-temp-)*
 - **[Posterior distribution](/P/blrkc-post)**
 - **[Log model evidence](/P/blrkc-lme)**
 - **[Accuracy and complexity](/P/blrkc-anc)**
+### Ridge regression
+- **[Tikhonov regularization](/P/ridge-tikreg)**
+### Linear mixed model
+- *[Definition](/D/lmm)*
 ## Multivariate normal data
 ### Multivariate Gaussian
 - *[Bivariate normally distributed data](/D/bvn-data)*
@@ -801,6 +804,7 @@ Templates: **[Proof](/P/-temp-)** – *[Definition](/D/-temp-)*
 - **[Binomial test](/P/bin-test)**
 - **[Maximum likelihood estimation](/P/bin-mle)**
 - **[Maximum likelihood estimation (n)](/P/bin-mlen)**
+- **[Exact confidence interval](/P/bin-ci)**
 - **[Maximum log-likelihood](/P/bin-mll)**
 - **[Maximum-a-posteriori estimation](/P/bin-map)**
 - **[Conjugate prior distribution](/P/bin-prior)**

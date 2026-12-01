@@ -18,13 +18,13 @@ sources:
     year: 2022
     title: "Entropy of a Student t distribution"
     in: "John D. Cook Consulting"
-    pages: "November 15"
+    pages: "November 15, 2022"
     url: "https://www.johndcook.com/blog/2022/11/15/t-entropy/"
   - authors: "Askey, R. A. and Roy, R."
     year: 2010
     title: "Gamma Function"
     in: "NIST Digital Library of Mathematical Functions"
-    pages: "equations 5.2.2, 5.12.1 and 5.12.3"
+    pages: "eqs. 5.2.2, 5.12.1, 5.12.3"
     url: "https://dlmf.nist.gov/5.12"
 
 proof_id: "P575"

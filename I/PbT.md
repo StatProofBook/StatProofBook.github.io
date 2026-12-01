@@ -155,6 +155,7 @@ title: "Proof by Topic"
 - [Equivalence of matrix-normal distribution and multivariate normal distribution](/P/matn-mvn)
 - [Equivalence of operations for model evidence and log model evidence](/P/lme-mean)
 - [Equivalence of parameter estimates from the transformed general linear model](/P/tglm-para)
+- [Exact confidence interval for the success probability of binomial observations](/P/bin-ci)
 - [Exceedance probabilities for the Dirichlet distribution](/P/dir-probexc)
 - [Exceedance probability for a random variable in terms of cumulative distribution function](/P/cdf-probexc)
 - [Existence of a corresponding forward model](/P/cfm-exist)
@@ -238,6 +239,7 @@ title: "Proof by Topic"
 
 - [Law of the unconscious statistician](/P/mean-lotus)
 - [Law of total covariance](/P/cov-tot)
+- [Law of total cumulance](/P/cum-tot)
 - [Law of total expectation](/P/mean-tot)
 - [Law of total probability](/P/prob-tot)
 - [Law of total variance](/P/var-tot)
@@ -604,6 +606,7 @@ title: "Proof by Topic"
 - [The sum of residuals is zero in simple linear regression](/P/slr-ressum)
 - [The third standardized moment equals the skewness](/P/momstand-3rd)
 - [The variational free energy is a lower bound on the log model evidence](/P/fren-lme)
+- [Tikhonov regularization for ridge regression](/P/ridge-tikreg)
 - [Transformation matrices for ordinary least squares](/P/mlr-mat)
 - [Transformation matrices for simple linear regression](/P/slr-mat)
 - [Transitivity of Bayes Factors](/P/bf-trans)

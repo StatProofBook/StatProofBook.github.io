@@ -575,6 +575,12 @@ title: "Proof by Author"
 - [Mean and covariance of the multivariate t-distribution](/P/mvt-cov)
 - [Mean of the Wishart distribution](/P/wish-mean)
 
+### Ljx000888 (3 proofs)
+
+- [Exact confidence interval for the success probability of binomial observations](/P/bin-ci)
+- [Law of total cumulance](/P/cum-tot)
+- [Tikhonov regularization for ridge regression](/P/ridge-tikreg)
+
 ### majapavlo (8 proofs)
 
 - [Cumulative distribution function of the log-normal distribution](/P/lognorm-cdf)
