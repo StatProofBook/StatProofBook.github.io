@@ -581,3 +581,4 @@ title: "Proof by Number"
 | P573 | mlr-fwl | [Frisch-Waugh-Lovell theorem for multiple linear regression](/P/mlr-fwl) | theyounganimation-rgb | 2026-11-24 |
 | P574 | mlr-blue | [Gauss-Markov theorem for ordinary least squares](/P/mlr-blue) | theyounganimation-rgb | 2026-11-24 |
 | P575 | t-dent | [Differential entropy of the t-distribution](/P/t-dent) | theyounganimation-rgb | 2026-11-24 |
+| P605 | mvt-mvn | [Normal scale mixture representation of the multivariate t-distribution](/P/mvt-mvn) | jgabel27 | 2026-11-30 |

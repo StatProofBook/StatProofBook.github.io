@@ -582,6 +582,7 @@ Templates: **[Proof](/P/-temp-)** – *[Definition](/D/-temp-)*
 - *[Definition](/D/mvt)*
 - **[Relationship to F-distribution](/P/mvt-f)**
 - **[Probability density function](/P/mvt-pdf)**
+- **[Normal scale mixture representation](/P/mvt-mvn)**
 - **[Mean and covariance](/P/mvt-cov)**
 - **[Linear transformation](/P/mvt-ltt)**
 - **[Marginal distributions](/P/mvt-marg)**

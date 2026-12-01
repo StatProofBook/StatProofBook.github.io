@@ -26,6 +26,10 @@ title: "Proof by Author"
 
 - [Maximum likelihood estimation of number of trials from binomial observations](/P/bin-mlen)
 
+### jgabel27 (1 proof)
+
+- [Normal scale mixture representation of the multivariate t-distribution](/P/mvt-mvn)
+
 ### JoramSoch (517 proofs)
 
 - [Accuracy and complexity for Bayesian linear regression](/P/blr-anc)

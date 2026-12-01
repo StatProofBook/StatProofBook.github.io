@@ -721,9 +721,10 @@ title: "Table of Contents"
    &emsp;&ensp; 4.3.1. *[Definition](/D/mvt)* <br>
    &emsp;&ensp; 4.3.2. **[Relationship to F-distribution](/P/mvt-f)** <br>
    &emsp;&ensp; 4.3.3. **[Probability density function](/P/mvt-pdf)** <br>
-   &emsp;&ensp; 4.3.4. **[Mean and covariance](/P/mvt-cov)** <br>
-   &emsp;&ensp; 4.3.5. **[Linear transformation](/P/mvt-ltt)** <br>
-   &emsp;&ensp; 4.3.6. **[Marginal distributions](/P/mvt-marg)** <br>
+   &emsp;&ensp; 4.3.4. **[Normal scale mixture representation](/P/mvt-mvn)** <br>
+   &emsp;&ensp; 4.3.5. **[Mean and covariance](/P/mvt-cov)** <br>
+   &emsp;&ensp; 4.3.6. **[Linear transformation](/P/mvt-ltt)** <br>
+   &emsp;&ensp; 4.3.7. **[Marginal distributions](/P/mvt-marg)** <br>
    
    <p id="Normal-gamma distribution"></p>
    4.4. Normal-gamma distribution <br>
