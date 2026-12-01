@@ -2,7 +2,7 @@
 layout: proof
 mathjax: true
 
-author: "LyrikCo (AI-assisted)"
+author: "LyrikCo"
 affiliation: "LyrikCo"
 e_mail: ""
 date: 2026-12-01 14:38:02
