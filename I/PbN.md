@@ -584,3 +584,5 @@ title: "Proof by Number"
 | P576 | bin-ci | [Exact confidence interval for the success probability of binomial observations](/P/bin-ci) | Ljx000888 | 2026-11-24 |
 | P577 | cum-tot | [Law of total cumulance](/P/cum-tot) | Ljx000888 | 2026-11-24 |
 | P578 | ridge-tikreg | [Tikhonov regularization for ridge regression](/P/ridge-tikreg) | Ljx000888 | 2026-11-25 |
+| P579 | beta-mle | [Maximum likelihood estimation for beta-distributed data](/P/beta-mle) | AtticKnight | 2026-11-23 |
+| P580 | bin-normapprox | [Normal approximation to the binomial distribution](/P/bin-normapprox) | AtticKnight | 2026-11-23 |

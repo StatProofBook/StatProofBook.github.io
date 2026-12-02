@@ -18,6 +18,11 @@ title: "Proof by Author"
 - [Leave-one-out posterior predictive density is harmonic mean of the likelihood](/P/cv-loo)
 - [Posterior predictive distribution is a marginal distribution of the joint likelihood](/P/postpred-jl)
 
+### AtticKnight (2 proofs)
+
+- [Maximum likelihood estimation for beta-distributed data](/P/beta-mle)
+- [Normal approximation to the binomial distribution](/P/bin-normapprox)
+
 ### Emptybiu (1 proof)
 
 - [Differential entropy of the arcsine distribution](/P/arcsin-dent)
