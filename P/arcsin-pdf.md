@@ -38,22 +38,18 @@ $$
 
 In particular, the standard density is $1/(\pi\sqrt{x(1-x)})$ for $0<x<1$.
 
-**Proof:** Let $\Theta$ be uniform on $(0,\pi)$ and set $V=(1-\cos\Theta)/2$. The map from angle to $v$ increases strictly from $0$ to $1$. Its derivative at the angle corresponding to $v$ is
+**Proof:** By the [definition](/D/arcsin), we can write $X=a+(b-a)U$ in distribution, where $U$ has the standard arcsine distribution. For $a<x<b$, set $v=(x-a)/(b-a)$. Since $b-a>0$, the event $a+(b-a)U\le x$ is exactly the event $U\le v$. The [standard arcsine distribution function](/P/arcsin-cdf) therefore gives
 
-$$ \label{eq:arcsin-jacobian}
-\frac{\sin\Theta}{2}
-= \frac{\sqrt{1-(1-2v)^2}}{2}
-= \sqrt{v(1-v)}.
+$$ \label{eq:arcsin-scaled-cdf}
+F_X(x)=F_U(v)=\frac{2}{\pi}\arcsin\sqrt{v}.
 $$
 
-Changing variables in the uniform probability element $\mathrm{d}\theta/\pi$ therefore gives $V$ the density $1/(\pi\sqrt{v(1-v)})$ on $(0,1)$. This integrates to one because it is the image of the full uniform probability measure. It has the same kernel as the [beta density](/P/beta-pdf) with shape parameters $1/2,1/2$, so the two normalized densities agree. Thus $V$ has the standard arcsine distribution.
-
-Now $X$ has the same distribution as $a+(b-a)V$. For $a<x<b$ put $v=(x-a)/(b-a)$. Since $b-a>0$, the density becomes
+Differentiate on the open interval. The derivative of $\arcsin z$ is $1/\sqrt{1-z^2}$ and $\mathrm{d}v/\mathrm{d}x=1/(b-a)$. Applying the chain rule to each of the three functions gives
 
 $$ \label{eq:arcsin-scale}
-\frac{f_V(v)}{b-a}
-=\frac{1}{\pi(b-a)\sqrt{\dfrac{x-a}{b-a}\dfrac{b-x}{b-a}}}
+\frac{\mathrm{d}F_X}{\mathrm{d}x}
+=\frac{2}{\pi}\frac{1}{\sqrt{1-v}}\frac{1}{2\sqrt{v}}\frac{1}{b-a}
 =\frac{1}{\pi\sqrt{(x-a)(b-x)}}.
 $$
 
-There is no mass outside the interval or at either endpoint: hitting an endpoint would require one particular angle, which has probability zero. Assigning the density value zero at both endpoints gives \eqref{eq:arcsin-pdf}.
+For the last equality, use $(b-a)^2 v(1-v)=(x-a)(b-x)$. The distribution function is constant outside $[a,b]$. Its interior limits are $0$ at $a$ and $1$ at $b$, so there is no jump, and hence no point mass, at either endpoint. Integrating the displayed derivative over interior subintervals and taking the endpoint limits recovers the entire distribution function. The density can therefore be set to zero at the two endpoints, as in \eqref{eq:arcsin-pdf}.
