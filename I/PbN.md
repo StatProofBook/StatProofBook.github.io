@@ -574,7 +574,15 @@ title: "Proof by Number"
 | P566 | cv-iw | [Importance weights for cross-validation](/P/cv-iw) | aloctavodia | 2026-11-21 |
 | P567 | wish-mean | [Mean of the Wishart distribution](/P/wish-mean) | leecrossley | 2026-11-21 |
 | P568 | wish-logdetmean | [Expected log-determinant of a Wishart random matrix](/P/wish-logdetmean) | leecrossley | 2026-11-21 |
-| P569 | mvt-ltt | [Linear transformation of a multivariate t-distributed random vector](/P/mvt-ltt) | leecrossley | 2026-11-21 |
+| P569 | mvt-ltt | [Linear transformation theorem for the multivariate t-distribution](/P/mvt-ltt) | leecrossley | 2026-11-21 |
 | P570 | mvt-cov | [Mean and covariance of the multivariate t-distribution](/P/mvt-cov) | leecrossley | 2026-11-21 |
-| P577 | beta-mle | [Maximum likelihood estimation for beta-distributed data](/P/beta-mle) | AtticKnight | 2026-11-23 |
-| P578 | bin-normapprox | [Normal approximation to the binomial distribution](/P/bin-normapprox) | AtticKnight | 2026-11-23 |
+| P571 | arcsin-dent | [Differential entropy of the arcsine distribution](/P/arcsin-dent) | Emptybiu | 2026-11-21 |
+| P572 | cv-loo | [Leave-one-out posterior predictive density is harmonic mean of the likelihood](/P/cv-loo) | aloctavodia | 2026-11-24 |
+| P573 | mlr-fwl | [Frisch-Waugh-Lovell theorem for multiple linear regression](/P/mlr-fwl) | theyounganimation-rgb | 2026-11-24 |
+| P574 | mlr-blue | [Gauss-Markov theorem for ordinary least squares](/P/mlr-blue) | theyounganimation-rgb | 2026-11-24 |
+| P575 | t-dent | [Differential entropy of the t-distribution](/P/t-dent) | theyounganimation-rgb | 2026-11-24 |
+| P576 | bin-ci | [Exact confidence interval for the success probability of binomial observations](/P/bin-ci) | Ljx000888 | 2026-11-24 |
+| P577 | cum-tot | [Law of total cumulance](/P/cum-tot) | Ljx000888 | 2026-11-24 |
+| P578 | ridge-tikreg | [Tikhonov regularization for ridge regression](/P/ridge-tikreg) | Ljx000888 | 2026-11-25 |
+| P579 | beta-mle | [Maximum likelihood estimation for beta-distributed data](/P/beta-mle) | AtticKnight | 2026-11-23 |
+| P580 | bin-normapprox | [Normal approximation to the binomial distribution](/P/bin-normapprox) | AtticKnight | 2026-11-23 |

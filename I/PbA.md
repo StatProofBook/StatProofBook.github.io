@@ -12,15 +12,20 @@ title: "Proof by Author"
 
 - [Power analysis, minimum detectable effect and minimum required sample size for a one-sample t-test](/P/ug-ttest1power)
 
-### aloctavodia (2 proofs)
+### aloctavodia (3 proofs)
 
 - [Importance weights for cross-validation](/P/cv-iw)
+- [Leave-one-out posterior predictive density is harmonic mean of the likelihood](/P/cv-loo)
 - [Posterior predictive distribution is a marginal distribution of the joint likelihood](/P/postpred-jl)
 
 ### AtticKnight (2 proofs)
 
 - [Maximum likelihood estimation for beta-distributed data](/P/beta-mle)
 - [Normal approximation to the binomial distribution](/P/bin-normapprox)
+
+### Emptybiu (1 proof)
+
+- [Differential entropy of the arcsine distribution](/P/arcsin-dent)
 
 ### jdonland (1 proof)
 
@@ -571,9 +576,15 @@ title: "Proof by Author"
 ### leecrossley (4 proofs)
 
 - [Expected log-determinant of a Wishart random matrix](/P/wish-logdetmean)
-- [Linear transformation of a multivariate t-distributed random vector](/P/mvt-ltt)
+- [Linear transformation theorem for the multivariate t-distribution](/P/mvt-ltt)
 - [Mean and covariance of the multivariate t-distribution](/P/mvt-cov)
 - [Mean of the Wishart distribution](/P/wish-mean)
+
+### Ljx000888 (3 proofs)
+
+- [Exact confidence interval for the success probability of binomial observations](/P/bin-ci)
+- [Law of total cumulance](/P/cum-tot)
+- [Tikhonov regularization for ridge regression](/P/ridge-tikreg)
 
 ### majapavlo (8 proofs)
 
@@ -602,6 +613,12 @@ title: "Proof by Author"
 ### syndexco (1 proof)
 
 - [Cumulative distribution function of the arcsine distribution](/P/arcsin-cdf)
+
+### theyounganimation-rgb (3 proofs)
+
+- [Differential entropy of the t-distribution](/P/t-dent)
+- [Frisch-Waugh-Lovell theorem for multiple linear regression](/P/mlr-fwl)
+- [Gauss-Markov theorem for ordinary least squares](/P/mlr-blue)
 
 ### tomfaulkenberry (18 proofs)
 
