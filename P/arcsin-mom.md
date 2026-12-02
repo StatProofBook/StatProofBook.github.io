@@ -44,7 +44,7 @@ $$
 
 For $k\geq1$, integration by parts on $[0,\pi/2]$ is valid because the functions involved are smooth there. Take $g(u)=\sin^{2k-1}u$ and $h'(u)=\sin u$, so $g'(u)=(2k-1)\sin^{2k-2}u\cos u$ and $h(u)=-\cos u$. The boundary term has value zero at each endpoint:
 
-$ \label{eq:arcsin-boundary}
+$$ \label{eq:arcsin-boundary}
 \begin{split}
 \left[-\sin^{2k-1}u\cos u\right]_0^{\pi/2}
 &= -\sin^{2k-1}(\pi/2)\cos(\pi/2)
@@ -55,7 +55,7 @@ $$
 
 At $u=0$, the second product is zero because $2k-1\geq1$; at $u=\pi/2$, the first product is zero because $\cos(\pi/2)=0$. Integration by parts and $\cos^2u=1-\sin^2u$ therefore give
 
-$ \label{eq:arcsin-parts}
+$$ \label{eq:arcsin-parts}
 \begin{split}
 I_k &= \left[-\sin^{2k-1}u\cos u\right]_0^{\pi/2}
        +(2k-1)\int_0^{\pi/2}\sin^{2k-2}u\cos^2u\,\mathrm{d}u \\
