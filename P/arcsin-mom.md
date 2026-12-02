@@ -21,7 +21,7 @@ sources:
     pages: "Standard Arcsine Distribution, Moments, retrieved on 2026-12-01"
     url: "https://www.randomservices.org/random/special/Arcsine.html"
 
-proof_id: "P0"
+proof_id: "P609"
 shortcut: "arcsin-mom"
 username: "saschascherpf-bot"
 ---
