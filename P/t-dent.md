@@ -75,12 +75,12 @@ $$ \label{eq:t-dent-beta-gamma}
 = \frac{\Gamma(1/2)\,\Gamma(s-1/2)}{\Gamma(s)} \; .
 $$
 
-Finally, the density of $X$ is $f_\nu(x) = (1+x^2/\nu)^{-a} / (\sqrt{\nu}\,I(a))$. Hence, we have
+Finally, the density of $X$ is $f_X(x) = (1 + x^2/\nu)^{-a} / (\sqrt{\nu} \, I(a))$. Hence, we have
 
 $$ \label{eq:t-dent-density}
   \mathrm{h}(X)
-= -\mathrm{E}\!\left[\ln f_\nu(X)\right]
-= \ln\!\left(\sqrt{\nu}\,I(a)\right) + a\,\mathrm{E}\!\left[\ln(1+Y^2)\right] \; .
+= -\mathrm{E}\!\left[ \ln f_X(X) \right]
+= \ln\!\left(\sqrt{\nu} \, I(a)\right) + a \, \mathrm{E}\!\left[ \ln(1+Y^2) \right] \; .
 $$
 
 Substitution of $\eqref{eq:t-dent-beta}$ and $\eqref{eq:t-dent-expectation}$ into $\eqref{eq:t-dent-density}$ gives $\eqref{eq:t-dent}$.

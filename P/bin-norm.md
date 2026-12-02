@@ -44,10 +44,8 @@ $$
 
 $$ \label{eq:bin-normal-stirling}
 \begin{aligned}
-   \Pr(X_n = k)
-&= \frac{\exp\left[ -n D(t) \right]}}{\sqrt{2 \pi n t (1-t)}}(1 + O(n^{-1})) \\
-   \text{with} \quad D(t)
-&= t \log(t/p) + (1-t) \log((1-t)/q) \; .
+\Pr(X_n = k) &= \frac{\exp\left[ -n D(t) \right]}}{\sqrt{2 \pi n t (1-t)}} (1 + O(n^{-1})) \\
+\text{with} \quad D(t) &= t \log(t/p) + (1-t) \log((1-t)/q) \; .
 \end{aligned}
 $$
 
