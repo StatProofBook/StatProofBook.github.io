@@ -51,3 +51,5 @@ $$
 The first-moment assumption makes $R(a)$ finite for each $a$, and taking expectations preserves convexity. A finite convex function of one variable is minimized at $a$ precisely when $R'_-(a)\leq 0\leq R'_+(a)$. Substituting the slopes and dividing by $u+v$ gives $F(a-)\leq\tau\leq F(a)$, as claimed. When $u=v$, this recovers the [median as a minimizer of mean absolute error](/P/med-mae).
 
 **Example.** A bakery loses four dollars per loaf of unmet demand and one dollar per leftover loaf. Suppose demand is 80 loaves with probability $0.75$ and 100 with probability $0.25$. The target quantile is $4/(4+1)=0.8$. Since $F(80)=0.75$ and $F(100)=1$, the optimal batch is 100. Baking 80 gives an expected cost of $0.25\cdot20\cdot4=20$ dollars per day. Baking 100 gives an expected cost of $0.75\cdot20\cdot1=15$ dollars per day.
+
+*Preparation note.* OpenAI Codex drafted this proof. The submitter describes the configuration as “6.2 Astra Ultra Fast Mode (best model allowed for the public).”
