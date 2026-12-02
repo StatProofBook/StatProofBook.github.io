@@ -26,26 +26,50 @@ shortcut: "cum-mom"
 username: "kaito41418-ux"
 ---
 
-**Theorem:** Let $X_1,\ldots,X_n$ be real [random variables](/D/rvar) with $\mathrm{E}|X_j|^n<\infty$ for every $j$, where $n\geq1$. For each nonempty subset $S$ of $\{1,\ldots,n\}$, write $m_S=\mathrm{E}\prod_{j\in S}X_j$, let $\kappa_S$ be the joint cumulant of the variables indexed by $S$, and let $\Pi(S)$ denote the set of partitions of $S$ into nonempty blocks. Then
+**Theorem:** Let $X_1,\ldots,X_n$ be real [random variables](/D/rvar) with $\mathrm{E}\lvert X_j\rvert^n<\infty$ for every $j$, where $n\geq1$. For each nonempty subset $S$ of $\{1,\ldots,n\}$, write $m_S=\mathrm{E}\prod_{j\in S}X_j$, let $\kappa_S$ be the joint cumulant of the variables indexed by $S$, and let $\Pi(S)$ denote the set of partitions of $S$ into nonempty blocks. Then
 
 $$ \label{eq:cum-mom}
 m_S=\sum_{\pi\in\Pi(S)}\prod_{B\in\pi}\kappa_B,
 \qquad
-\kappa_S=\sum_{\pi\in\Pi(S)}(-1)^{|\pi|-1}(|\pi|-1)!
+\kappa_S=\sum_{\pi\in\Pi(S)}(-1)^{\lvert\pi\rvert-1}(\lvert\pi\rvert-1)!
                  \prod_{B\in\pi}m_B .
 $$
 
 For example, the partitions of $\{1,2\}$ give $\kappa_{\{1,2\}}=\mathrm{E}(X_1X_2)-\mathrm{E}(X_1)\mathrm{E}(X_2)$, the [covariance](/D/cov). The variables may also coincide.
 
-**Proof:** Write $t_B=\prod_{j\in B}t_j$ and perform polynomial arithmetic with $t_j^2=0$ for each $j$. Thus $t_A t_B$ vanishes if $A$ and $B$ overlap and equals $t_{A\cup B}$ otherwise. Introduce the polynomial
+**Proof:** Write $\partial_B$ for differentiation once with respect to each coordinate indexed by $B$. Let $\phi(u)=\mathrm{E}\exp(i\sum_{j=1}^n u_jX_j)$ be the joint characteristic function. Its value at zero is one, so near zero we can choose the continuous branch $L(u)=\log\phi(u)$ with $L(0)=0$. The characteristic-function definition of the joint cumulant gives the second equality below:
 
-$$ \label{eq:cum-mom-polynomial}
-M(t)=\mathrm{E}\prod_{j=1}^{n}(1+t_jX_j)
-    =1+\sum_{\varnothing\ne B\subseteq\{1,\ldots,n\}} m_B t_B .
+$$ \label{eq:cum-mom-derivatives}
+\partial_B\phi(0)=i^{\lvert B\rvert}m_B,\qquad
+\partial_B L(0)=i^{\lvert B\rvert}\kappa_B.
 $$
 
-The coefficient of $t_B$ in $K(t)=\log M(t)$ is $\kappa_B$. To see why this also holds when positive exponential moments do not exist, let $\phi(u)=\mathrm{E}\exp(i\sum_j u_jX_j)$ be the joint characteristic function. Hölder's inequality makes every mixed product in \eqref{eq:cum-mom-polynomial} integrable. Differentiation under the expectation gives $\partial_B\phi(0)=i^{|B|}m_B$, where $\partial_B$ differentiates once in each coordinate indexed by $B$. The logarithm with $\log\phi(0)=0$ is defined near zero by continuity. Its squarefree Taylor coefficients are consequently those of $\log M(iu)$, since terms containing a squared variable cannot contribute to a squarefree coefficient. By the characteristic-function definition, $\kappa_B=i^{-|B|}\partial_B\log\phi(0)$.
+For the first equality, each differentiation introduces a factor $iX_j$. To justify passing these derivatives through the expectation, take $k=\lvert B\rvert$. Each $X_j$ has a finite $k$th absolute moment since $k\le n$. Hölder's inequality bounds the expected absolute product by $\prod_{j\in B}(\mathrm{E}\lvert X_j\rvert^k)^{1/k}$. The absolute value of the differentiated integrand is the product of the absolute values of the $X_j$ in $B$, independent of $u$, because the complex exponential has modulus one. Dominated convergence then gives the derivatives and their continuity.
 
-Now $M=\exp K$. In the coefficient of $t_S$ in $K^k$, only ordered lists of $k$ disjoint nonempty blocks with union $S$ contribute. Each partition with $k$ blocks occurs $k!$ times. The factor $1/k!$ in the exponential cancels these orderings and yields the first identity in \eqref{eq:cum-mom}.
+We need one chain rule. For a smooth inner function $g(u)$ and an analytic outer function $h$, repeated differentiation in distinct coordinates gives
 
-For the inverse relation, expand $K=\sum_{k=1}^n(-1)^{k-1}(M-1)^k/k$. This series terminates because every monomial of degree greater than $n$ contains a squared variable. Each $k$-block partition now contributes its product of moments with coefficient $(-1)^{k-1}k!/k$. Summing the contributions gives the second identity.
+$$ \label{eq:cum-mom-chain}
+\partial_S h(g(u))
+=\sum_{\pi\in\Pi(S)} h^{(\lvert\pi\rvert)}(g(u))
+                       \prod_{B\in\pi}\partial_B g(u).
+$$
+
+For one coordinate this is the ordinary chain rule. Suppose it holds for $S$ and differentiate in a new coordinate $j$. Differentiating the outer derivative produces a factor $\partial_j g$, adding the singleton block $\{j\}$ to the partition. Differentiating a factor $\partial_B g$ adds $j$ to that block instead. Every partition of $S\cup\{j\}$ arises exactly once: removing $j$ recovers both the old partition and which of the two steps produced it.
+
+First take $g=L$ and $h=\exp$. At $u=0$, all derivatives of the outer exponential are one. Since the block sizes in a partition of $S$ sum to $\lvert S\rvert$, equations \eqref{eq:cum-mom-derivatives} and \eqref{eq:cum-mom-chain} give
+
+$$ \label{eq:cum-mom-forward}
+i^{\lvert S\rvert} m_S
+=\sum_{\pi\in\Pi(S)}\prod_{B\in\pi} i^{\lvert B\rvert}\kappa_B
+=i^{\lvert S\rvert}\sum_{\pi\in\Pi(S)}\prod_{B\in\pi}\kappa_B.
+$$
+
+Dividing by $i^{\lvert S\rvert}$ proves the first identity. For the second, take $g=\phi$ and $h=\log$. Differentiating $h'(z)=1/z$ another $k-1$ times gives $h^{(k)}(1)=(-1)^{k-1}(k-1)!$. Using $\phi(0)=1$ in \eqref{eq:cum-mom-chain} now gives
+
+$$ \label{eq:cum-mom-inverse}
+i^{\lvert S\rvert}\kappa_S
+=\sum_{\pi\in\Pi(S)}(-1)^{\lvert\pi\rvert-1}(\lvert\pi\rvert-1)!
+  \prod_{B\in\pi}i^{\lvert B\rvert}m_B.
+$$
+
+The product again contains $i^{\lvert S\rvert}$. Canceling it proves the second identity in \eqref{eq:cum-mom}. This argument uses only moments through order $n$.
