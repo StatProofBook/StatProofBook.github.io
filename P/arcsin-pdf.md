@@ -53,3 +53,5 @@ $$ \label{eq:arcsin-scale}
 $$
 
 For the last equality, use $(b-a)^2 v(1-v)=(x-a)(b-x)$. The distribution function is constant outside $[a,b]$. Its interior limits are $0$ at $a$ and $1$ at $b$, so there is no jump, and hence no point mass, at either endpoint. Integrating the displayed derivative over interior subintervals and taking the endpoint limits recovers the entire distribution function. The density can therefore be set to zero at the two endpoints, as in \eqref{eq:arcsin-pdf}.
+
+<!-- The supplementary Lean proof starts from Beta(1/2,1/2) and checks the density as an equality of measures. Source, axiom audit, and reproduction instructions: https://github.com/kaito41418-ux/StatProofBook.github.io/tree/164a70bf72f80782683602469efa167038065f7e/verification/arcsine -->
