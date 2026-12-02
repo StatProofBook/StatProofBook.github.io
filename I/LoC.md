@@ -384,7 +384,7 @@ Templates: **[Proof](/P/-temp-)** – *[Definition](/D/-temp-)*
 - **[Shannon entropy](/P/bin-ent)**
 - **[Kullback-Leibler divergence](/P/bin-kl)**
 - **[Conditional binomial](/P/bin-margcond)**
-- **[Normal approximation](/P/bin-normapprox)**
+- **[Normal approximation](/P/bin-norm)**
 ### Beta-binomial distribution
 - *[Definition](/D/betabin)*
 - **[Probability mass function](/P/betabin-pmf)**

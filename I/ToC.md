@@ -480,7 +480,7 @@ title: "Table of Contents"
    &emsp;&ensp; 1.3.9. **[Shannon entropy](/P/bin-ent)** <br>
    &emsp;&ensp; 1.3.10. **[Kullback-Leibler divergence](/P/bin-kl)** <br>
    &emsp;&ensp; 1.3.11. **[Conditional binomial](/P/bin-margcond)** <br>
-   &emsp;&ensp; 1.3.12. **[Normal approximation](/P/bin-normapprox)** <br>
+   &emsp;&ensp; 1.3.12. **[Normal approximation](/P/bin-norm)** <br>
    
    <p id="Beta-binomial distribution"></p>
    1.4. Beta-binomial distribution <br>

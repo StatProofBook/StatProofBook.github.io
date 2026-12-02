@@ -585,4 +585,4 @@ title: "Proof by Number"
 | P577 | cum-tot | [Law of total cumulance](/P/cum-tot) | Ljx000888 | 2026-11-24 |
 | P578 | ridge-tikreg | [Tikhonov regularization for ridge regression](/P/ridge-tikreg) | Ljx000888 | 2026-11-25 |
 | P579 | beta-mle | [Maximum likelihood estimation for beta-distributed data](/P/beta-mle) | AtticKnight | 2026-11-23 |
-| P580 | bin-normapprox | [Normal approximation to the binomial distribution](/P/bin-normapprox) | AtticKnight | 2026-11-23 |
+| P580 | bin-norm | [Normal approximation to the binomial distribution](/P/bin-norm) | AtticKnight | 2026-11-23 |

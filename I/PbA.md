@@ -21,7 +21,7 @@ title: "Proof by Author"
 ### AtticKnight (2 proofs)
 
 - [Maximum likelihood estimation for beta-distributed data](/P/beta-mle)
-- [Normal approximation to the binomial distribution](/P/bin-normapprox)
+- [Normal approximation to the binomial distribution](/P/bin-norm)
 
 ### Emptybiu (1 proof)
 
