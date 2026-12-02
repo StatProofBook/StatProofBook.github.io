@@ -26,13 +26,14 @@ shortcut: "arcsin-mom"
 username: "saschascherpf-bot"
 ---
 
-**Theorem:** Let $X$ have the standard arcsine distribution, with [density](/P/arcsin-cdf) $f_X(x)=1/(\pi\sqrt{x(1-x)})$ for $0<x<1$ and zero outside that interval. For each integer $k\geq 0$, the [raw moment](/D/mom-raw) of order $k$ is
+**Theorem:** Let $X$ have the standard arcsine distribution, with [density](/P/arcsin-cdf) $f_X(x)=1/(\pi\sqrt{x(1-x)})$ for $0<x<1$ and zero outside that interval. For every non-negative integer $k$, the expectation is
 
 $$ \label{eq:arcsin-moment}
 \mathrm{E}(X^k) = 4^{-k}\binom{2k}{k} \; .
 $$
+For $k\geq1$, this is the [raw moment](/D/mom-raw) of order $k$; for $k=0$, it is the zeroth moment.
 
-**Proof:** All moments exist because $0<X<1$ almost surely. For $k=0$, both sides of $\eqref{eq:arcsin-moment}$ equal $1$. For the rest of the proof, let $k\geq1$. In the expectation integral, set $x=\sin^2 u$. For $0<u<\pi/2$, both sine and cosine are positive, so $\sqrt{x(1-x)}=\sin u\cos u$ and $\mathrm{d}x=2\sin u\cos u\,\mathrm{d}u$. Apply this substitution first on closed subintervals strictly inside $(0,1)$. The transformed integrand $\sin^{2k}u$ extends continuously to $[0,\pi/2]$, so the endpoint limits give
+**Proof:** Since $0<X<1$ almost surely, $0\leq X^k\leq1$ for every $k\geq0$, so the expectations in this theorem are finite. For $k=0$, both sides of $\eqref{eq:arcsin-moment}$ equal $1$. For the rest of the proof, let $k\geq1$. In the expectation integral, set $x=\sin^2 u$. For $0<u<\pi/2$, both sine and cosine are positive, so $\sqrt{x(1-x)}=\sin u\cos u$ and $\mathrm{d}x=2\sin u\cos u\,\mathrm{d}u$. Apply this substitution first on closed subintervals strictly inside $(0,1)$. The transformed integrand $\sin^{2k}u$ extends continuously to $[0,\pi/2]$, so the endpoint limits give
 
 $$ \label{eq:arcsin-integral}
 \begin{split}
