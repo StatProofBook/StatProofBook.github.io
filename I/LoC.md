@@ -338,6 +338,9 @@ Templates: **[Proof](/P/-temp-)** – *[Definition](/D/-temp-)*
 - *[Variational Bayes](/D/vb)*
 - **[Decomposition of the free energy](/P/fren-dec)**
 - **[Free energy is lower bound on log model evidence](/P/fren-lme)**
+### Markov chains
+- *[Markov chain Monte Carlo](/D/mcmc)*
+- *[Gibbs sampling](/D/gibbs-samp)*
 ## Machine learning
 ### Scoring rules
 - *[Scoring rule](/D/sr)*

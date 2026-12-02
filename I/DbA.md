@@ -13,8 +13,10 @@ title: "Definition by Author"
 - [Minimum detectable effect](/D/mde)
 - [Minimum required sample size](/D/mrss)
 
-### aloctavodia (2 definitions)
+### aloctavodia (4 definitions)
 
+- [Gibbs sampling](/D/gibbs-samp)
+- [Markov chain Monte Carlo](/D/mcmc)
 - [Posterior predictive distribution](/D/post-pred)
 - [Prior predictive distribution](/D/prior-pred)
 

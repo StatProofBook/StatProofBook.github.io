@@ -417,6 +417,11 @@ title: "Table of Contents"
    &emsp;&ensp; 5.3.5. *[Variational Bayes](/D/vb)* <br>
    &emsp;&ensp; 5.3.6. **[Decomposition of the free energy](/P/fren-dec)** <br>
    &emsp;&ensp; 5.3.7. **[Free energy is lower bound on log model evidence](/P/fren-lme)** <br>
+   
+   <p id="Markov chains"></p>
+   5.4. Markov chains <br>
+   &emsp;&ensp; 5.4.1. *[Markov chain Monte Carlo](/D/mcmc)* <br>
+   &emsp;&ensp; 5.4.2. *[Gibbs sampling](/D/gibbs-samp)* <br>
 
 6. <p id="Machine learning">Machine learning</p>
    
