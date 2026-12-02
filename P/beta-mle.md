@@ -43,7 +43,7 @@ $$ \label{eq:beta-mle-score}
 \end{aligned}
 $$
 
-where $\psi(z) = \frac{\mathrm{d}}{\mathrm{d}z} \log\Gamma(z)$. If all observations are equal, the likelihood is unbounded.
+where $\psi(z) = \frac{\mathrm{d}}{\mathrm{d}z} \log\Gamma(z)$. If all observations are equal, the [likelihood](/D/lf) is unbounded.
 
 
 **Proof:** Multiplying the individual [beta densities](/P/beta-pdf) gives the [log-likelihood](/D/llf) per observation
@@ -52,16 +52,14 @@ $$ \label{eq:beta-mle-ll}
 \frac{\ell(\alpha,\beta)}{n} = (\alpha-1)\log u + (\beta-1)\log v - \log \mathrm{B}(\alpha,\beta).
 $$
 
-Substitute $\mathrm{B}(\alpha,\beta) = \Gamma(\alpha)\Gamma(\beta)/\Gamma(\alpha+\beta)$. Setting the two partial derivatives of \eqref{eq:beta-mle-ll} to zero gives \eqref{eq:beta-mle-score}.
-
-To prove uniqueness, differentiate the integral defining $\mathrm{B}(\alpha,\beta)$. For $X \sim \mathrm{Bet}(\alpha,\beta)$ and a direction $(h,k)$, this gives
+Substitute $\mathrm{B}(\alpha,\beta) = \Gamma(\alpha)\Gamma(\beta)/\Gamma(\alpha+\beta)$. Setting the two partial derivatives of \eqref{eq:beta-mle-ll} to zero gives \eqref{eq:beta-mle-score}. To prove uniqueness, differentiate the integral defining $\mathrm{B}(\alpha,\beta)$. For $X \sim \mathrm{Bet}(\alpha,\beta)$ and a direction $(h,k)$, this gives
 
 $$ \label{eq:beta-mle-curvature}
   \left. \frac{\mathrm{d}^2}{\mathrm{d}s^2} \log\mathrm{B}(\alpha+sh,\beta+sk) \right|_{s=0}
 = \mathrm{Var}\!\left( h \log X + k \log(1-X) \right) \; .
 $$
 
-Indeed, the first derivative is the expectation of the log expression, and the second subtracts the square of that expectation from its second moment. Differentiation under the integral is valid^, because positive shape parameters remain positive in a neighborhood of $s=0$, and the endpoint powers there are integrable, even after multiplication by squared logarithms. The variance can vanish only, if $h \log x + k \log(1-x)$ is constant throughout $(0,1)$. Differentiating in $x$ gives $h(1-x) - kx = 0$ for every $x$, hence $h = k = 0$. Thus, $\ell$ is strictly concave.
+Indeed, the first derivative is the expectation of the log expression, and the second subtracts the square of that expectation from its second moment. Differentiation under the integral is valid, because positive [shape parameters](/D/para-shape) remain positive in a neighborhood of $s=0$, and the endpoint powers there are integrable, even after multiplication by squared logarithms. The variance can vanish only, if $h \log x + k \log(1-x)$ is constant throughout $(0,1)$. Differentiating in $x$ gives $h(1-x) - kx = 0$ for every $x$, hence $h = k = 0$. Thus, $\ell$ is strictly concave.
 
 It remains to be shown that a maximum is attained. For a non-constant sample, the [strict arithmetic–geometric mean inequality](/P/meansamp-geomsamp) gives $u<\bar x$ and $v<1-\bar x$. Choose $c,d$ with $u<c<d<1-v$. Restricting the beta integral to $[c,d]$ gives
 
@@ -75,7 +73,7 @@ $$ \label{eq:beta-mle-large}
 \end{aligned}
 $$
 
-Both ratios are less than one, so the [likelihood](/D/lf) tends to zero as $\alpha+\beta \to \infty$. If $\alpha+\beta$ stays bounded and $\alpha \downarrow 0$, then $(1-x)^{\beta-1}$ has a uniform positive lower bound for $0 < x < 1/2$ while $\int_0^{1/2} x^{\alpha-1} \, \mathrm{d}x = 2^{-\alpha}/\alpha \to \infty$. Thus, $\mathrm{B}(\alpha,\beta) \to \infty$ and the [likelihood](/D/lf) tends to zero. The same argument applies when $\beta \downarrow 0$. Continuity now gives an interior maximum, and strict concavity makes it the unique solution of \eqref{eq:beta-mle-score}.
+Both ratios are less than one, so the likelihood tends to zero as $\alpha+\beta \to \infty$. If $\alpha+\beta$ stays bounded and $\alpha \downarrow 0$, then $(1-x)^{\beta-1}$ has a uniform positive lower bound for $0 < x < 1/2$ while $\int_0^{1/2} x^{\alpha-1} \, \mathrm{d}x = 2^{-\alpha}/\alpha \to \infty$. Thus, $\mathrm{B}(\alpha,\beta) \to \infty$ and the likelihood tends to zero. The same argument applies when $\beta \downarrow 0$. Continuity now gives an interior maximum, and strict concavity makes it the unique solution of \eqref{eq:beta-mle-score}.
 
 Finally, suppose $y_i = r$ for every $i$. Take $\alpha = 1 + tr$, $\beta = 1 + t(1-r)$ with $t > 0$. The reciprocal of the resulting density at $r$ is
 

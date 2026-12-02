@@ -27,16 +27,16 @@ username: "AtticKnight"
 ---
 
 
-**Theorem:** Let $X_n$ have a [binomial distribution](/D/bin) with $n$ trials and success probability $ < p < 1$. Define $q = 1-p$, $\mu_n = np$, $\sigma_n = \sqrt{npq}$ and $z_k = (k-np)/\sigma_n$. Write $\phi$ and $\Phi$ for the [density](/D/pdf) and [cumulative distribution function](/D/cdf) of the [standard normal distribution](/D/snorm). Then, for every real $x$, it holds that
+**Theorem:** Let $X_n$ have a [binomial distribution](/D/bin) with $n$ trials and success probability $ < p < 1$. Define $q = 1-p$, $\mu_n = np$, $\sigma_n = \sqrt{npq}$ and $z_k = (k-\mu_n)/\sigma_n$. Write $\phi$ and $\Phi$ for the [density](/D/pdf) and [cumulative distribution function](/D/cdf) of the [standard normal distribution](/D/snorm). Then, for every real $x$, it holds that
 
 $$ \label{eq:bin-normal-cdf}
 \lim_{n \to \infty} \Pr\!\left( \frac{X_n-\mu_n}{\sigma_n} \leq x \right) = \Phi(x) \; .
 $$
 
-Moreover, a local approximation to the probability of an individual count is, for every fixed $M > 0$, given by
+Moreover, a local approximation to the probability of an individual count is, for every fixed $M > 0$ and with integer $k$, given by
 
 $$ \label{eq:bin-normal-local}
-\max_{\substack{0 \leq k \leq n, \; k \, \text{integer} \\ |z_k| \leq M}} \left| \frac{\sigma_n \Pr(X_n=k)}{\phi(z_k)} - 1 \right| \to 0 \; .
+\max_{\substack{0 \leq k \leq n \\ |z_k| \leq M}} \left| \frac{\sigma_n \Pr(X_n=k)}{\phi(z_k)} - 1 \right| \to 0 \; .
 $$
 
 
@@ -44,8 +44,10 @@ $$
 
 $$ \label{eq:bin-normal-stirling}
 \begin{aligned}
-\Pr(X_n = k) &= \frac{\exp\left[ -n D(t) \right]}}{\sqrt{2 \pi n t (1-t)}} (1 + O(n^{-1})) \\
-\text{with} \quad D(t) &= t \log(t/p) + (1-t) \log((1-t)/q) \; .
+   \Pr(X_n = k)
+&= \frac{\exp\left[ -n D(t) \right]}{\sqrt{2 \pi n t (1-t)}} (1 + O(n^{-1})) \\
+   \text{with} \quad D(t)
+&= t \log(t/p) + (1-t) \log((1-t)/q) \; .
 \end{aligned}
 $$
 
