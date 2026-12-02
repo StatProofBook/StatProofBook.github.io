@@ -267,6 +267,10 @@ title: "Table of Contents"
    &emsp;&ensp; 1.21.11. **[Second standardized moment is one](/P/momstand-2nd)** <br>
    &emsp;&ensp; 1.21.12. **[Third standardized moment is skewness](/P/momstand-3rd)** <br>
 
+   <p id="Exponential family"></p>
+   1.22. Exponential family <br>
+   &emsp;&ensp; 1.22.1. **[Existence of a conjugate prior](/P/expfam-prior)** <br>
+
 2. <p id="Information theory">Information theory</p>
    
    <p id="Shannon entropy"></p>
@@ -417,6 +421,8 @@ title: "Table of Contents"
    &emsp;&ensp; 5.3.5. *[Variational Bayes](/D/vb)* <br>
    &emsp;&ensp; 5.3.6. **[Decomposition of the free energy](/P/fren-dec)** <br>
    &emsp;&ensp; 5.3.7. **[Free energy is lower bound on log model evidence](/P/fren-lme)** <br>
+   &emsp;&ensp; 5.3.8. *[Mean-field approximation](/D/mfa)* <br>
+   &emsp;&ensp; 5.3.9. **[Optimal mean-field coordinate update](/P/vb-mfa)** <br>
 
 6. <p id="Machine learning">Machine learning</p>
    
