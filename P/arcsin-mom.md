@@ -32,33 +32,51 @@ $$ \label{eq:arcsin-moment}
 \mathrm{E}(X^k) = 4^{-k}\binom{2k}{k} \; .
 $$
 
-**Proof:** All the moments exist because $0<X<1$ almost surely. For $k=0$, both sides of $\eqref{eq:arcsin-moment}$ equal $1$. In the expectation integral, set $x=\sin^2 u$. For $0<u<\pi/2$, both sine and cosine are positive, so $\sqrt{x(1-x)}=\sin u\cos u$ and $\mathrm{d}x=2\sin u\cos u\,\mathrm{d}u$. Apply the substitution on closed subintervals of $(0,1)$ first. The transformed integrand $\sin^{2k}u$ is continuous up to the endpoints for $k\geq1$, so taking the endpoint limits gives
+**Proof:** All moments exist because $0<X<1$ almost surely. For $k=0$, both sides of $\eqref{eq:arcsin-moment}$ equal $1$. For the rest of the proof, let $k\geq1$. In the expectation integral, set $x=\sin^2 u$. For $0<u<\pi/2$, both sine and cosine are positive, so $\sqrt{x(1-x)}=\sin u\cos u$ and $\mathrm{d}x=2\sin u\cos u\,\mathrm{d}u$. Apply this substitution first on closed subintervals strictly inside $(0,1)$. The transformed integrand $\sin^{2k}u$ extends continuously to $[0,\pi/2]$, so the endpoint limits give
 
 $$ \label{eq:arcsin-integral}
 \begin{split}
 \mathrm{E}(X^k) &= \int_0^1 \frac{x^k}{\pi\sqrt{x(1-x)}}\,\mathrm{d}x
                   = \frac{2}{\pi} I_k \; , \\
-I_k &= \int_0^{\pi/2} \sin^{2k}u\,\mathrm{d}u \; .
+I_j &= \int_0^{\pi/2} \sin^{2j}u\,\mathrm{d}u \quad (j\geq0) \; .
 \end{split}
 $$
 
-For $k\geq1$, differentiate $\sin^{2k-1}u$ and use $-\cos u$ as an antiderivative of $\sin u$ in integration by parts. The boundary term vanishes at $u=0$ because $\sin 0=0$ and at $u=\pi/2$ because $\cos(\pi/2)=0$. Then $\cos^2 u=1-\sin^2 u$ gives
+For $k\geq1$, integration by parts on $[0,\pi/2]$ is valid because the functions involved are smooth there. Take $g(u)=\sin^{2k-1}u$ and $h'(u)=\sin u$, so $g'(u)=(2k-1)\sin^{2k-2}u\cos u$ and $h(u)=-\cos u$. The boundary term has value zero at each endpoint:
 
-$$ \label{eq:arcsin-recurrence}
+$$
 \begin{split}
-I_k &= \left[-\sin^{2k-1}u\cos u\right]_{0}^{\pi/2}
-       + (2k-1)\int_0^{\pi/2}\sin^{2k-2}u\cos^2 u\,\mathrm{d}u \\
+\left[-\sin^{2k-1}u\cos u\right]_0^{\pi/2}
+&= -\sin^{2k-1}(\pi/2)\cos(\pi/2)
+   + \sin^{2k-1}(0)\cos(0) \\
+&= -(1)(0)+(0)(1)=0 .
+\end{split}
+$$
+
+At $u=0$, the second product is zero because $2k-1\geq1$; at $u=\pi/2$, the first product is zero because $\cos(\pi/2)=0$. Integration by parts and $\cos^2u=1-\sin^2u$ therefore give
+
+$$
+\begin{split}
+I_k &= \left[-\sin^{2k-1}u\cos u\right]_0^{\pi/2}
+       +(2k-1)\int_0^{\pi/2}\sin^{2k-2}u\cos^2u\,\mathrm{d}u \\
+    &= (2k-1)\int_0^{\pi/2}\sin^{2k-2}u(1-\sin^2u)\,\mathrm{d}u \\
     &= (2k-1)(I_{k-1}-I_k) \; .
 \end{split}
 $$
 
-Here $I_0$ is the integral of $1$ on $[0,\pi/2]$, so $I_0=\pi/2$. Solving $\eqref{eq:arcsin-recurrence}$ for $I_k$ gives $I_k=(2k-1)I_{k-1}/(2k)$. Iterating this relation and substituting into $\eqref{eq:arcsin-integral}$ yields
+Rearranging this identity gives the recurrence
+
+$$ \label{eq:arcsin-recurrence}
+I_k = \frac{2k-1}{2k}I_{k-1}, \qquad k\geq1 \; .
+$$
+
+The initial value is $I_0=\pi/2$. Iterating $\eqref{eq:arcsin-recurrence}$ and substituting in $\eqref{eq:arcsin-integral}$ yields
 
 $$ \label{eq:arcsin-product}
 \mathrm{E}(X^k) = \prod_{j=1}^{k} \frac{2j-1}{2j} \; .
 $$
 
-The even factors from $2$ through $2k$ multiply to $2^k k!$. The product $(2k)!$ includes those even factors and the odd factors from $1$ through $2k-1$, so the odd factors multiply to $(2k)!/(2^k k!)$. Dividing the odd product by the even product in $\eqref{eq:arcsin-product}$ gives
+The even factors from $2$ through $2k$ multiply to $2^k k!$. Since $(2k)!$ is the product of those even factors and the odd factors from $1$ through $2k-1$, the odd factors multiply to $(2k)!/(2^k k!)$. Dividing the odd product by the even product in $\eqref{eq:arcsin-product}$ gives
 
 $$ \label{eq:arcsin-factorial}
 \mathrm{E}(X^k) = \frac{(2k)!}{4^k(k!)^2}
