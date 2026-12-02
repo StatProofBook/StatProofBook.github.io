@@ -73,3 +73,5 @@ i^{\lvert S\rvert}\kappa_S
 $$
 
 The product again contains $i^{\lvert S\rvert}$. Canceling it proves the second identity in \eqref{eq:cum-mom}. This argument uses only moments through order $n$.
+
+<!-- Supplementary Lean verification of both formulas for arbitrary finite order under the coordinate moment assumptions. Source, axiom audit, and reproduction instructions: https://github.com/kaito41418-ux/StatProofBook.github.io/tree/490672827be81132dc6bc937912396ed49592b80/verification/cumulants -->
