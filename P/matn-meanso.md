@@ -67,7 +67,7 @@ $$ \label{eq:XM-dist}
 \end{split}
 $$
 
-Moreover, when the matrix $X \in \mathbb{R}^{n \times p}$ follows a [matrix-normal distribution](/D/matn), we have [the following expectations of quadratic forms](/P/matn-qf) for $X$:
+Moreover, when the matrix $X \in \mathbb{R}^{n \times p}$ follows a [matrix-normal distribution](/D/matn), we have [the following expectations of quadratic forms](/P/matn-meanqf) for $X$:
 
 $$ \label{eq:matn-mean-XAXT}
 \mathrm{E}\left[ X A X^\mathrm{T} \right] = M A M^\mathrm{T} + U \, \mathrm{tr}(A^\mathrm{T} V) \; ;
