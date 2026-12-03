@@ -69,7 +69,7 @@ $$
 Each squared standard normal has mean one and variance two. The differences $(A_i^2-B_i^2)/2$ therefore form an [independent and identically distributed](/D/iid) sequence with mean zero and variance one. Applying the [classical central limit theorem](/P/clt-iid) in \eqref{eq:corrsamp-fisher-lin} gives
 
 $$ \label{eq:corrsamp-fisher-qed}
-\sqrt{n} \frac{r_n-\rho}{1-\rho^2} \xrightarrow{\mathrm{d}} \mathcal N(0,1) \; .
+\sqrt{n} \left( \frac{r_n-\rho}{1-\rho^2} \right) \xrightarrow{\mathrm{d}} \mathcal N(0,1) \; .
 $$
 
-The sample correlation lies in $(-1,1)$ almost surely, because a non-singular [normal](/D/bvn) [sample of size](/D/samp-size) at least three is almost surely non-collinear. Finally $h'(\rho) = 1/(1-\rho^2)$. Taylor expansion of $h$ at this interior point, using $r_n-\rho = O_p(n^{-1/2})$, gives \eqref{eq:corrsamp-fisher}.
+The sample correlation lies in $(-1,1)$ almost surely, because a non-singular [normal](/D/bvn) [sample of size](/D/samp-size) at least three is almost surely non-collinear. Finally, $h'(\rho) = 1/(1-\rho^2)$. Taylor expansion of $h$ at this interior point, using $r_n-\rho = O_p(n^{-1/2})$, gives \eqref{eq:corrsamp-fisher}.

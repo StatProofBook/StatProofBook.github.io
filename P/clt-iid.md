@@ -30,17 +30,17 @@ username: "AtticKnight"
 **Theorem:** Let $X_1,X_2,\ldots$ be [independent and identically distributed](/D/iid) real [random variables](/D/rvar) with [mean](/D/mean) $\mu \in \mathbb{R}$ and [variance](/D/var) $0 < \sigma^2 < \infty$. Let $\bar{X}_n$ denote their [sample mean](/D/mean-samp) and let $\Phi$ be the [standard normal](/D/snorm) [distribution function](/D/cdf). For every real $x$, it then holds that
 
 $$ \label{eq:clt-iid}
-\lim_{n \to \infty} \Pr\!\left\( \frac{\sqrt{n}(\bar{X}_n-\mu)}{\sigma} \leq x \right) = \Phi(x) \; .
+\lim_{n \to \infty} \Pr\!\left( \frac{\sqrt{n}(\bar{X}_n-\mu)}{\sigma} \leq x \right) = \Phi(x) \; .
 $$
 
 
-**Proof:** Define $Y_j = (X_j-\mu)/\sigma$. The $Y_j$ have [mean zero](/P/momcent-1st), [second moment one](/P/momcent-2nd) and common [characteristic function](/D/cf) $\varphi(u) = \mathrm E[\exp(i u Y_j)]$. Taylor's formula with integral remainder, applied to the complex exponential along the real line, gives
+**Proof:** Define $Y_j = (X_j-\mu)/\sigma$. The $Y_j$ have [mean zero](/P/momcent-1st), [second moment one](/P/momcent-2nd) and common [characteristic function](/D/cf) $\varphi(u) = \mathrm E[\exp(i \, u \, Y_j)]$. Taylor's formula with integral remainder, applied to the complex exponential along the real line, gives
 
 $$ \label{eq:clt-iid-rem}
 e^{iw} = 1 + iw - w^2 \int_0^1 (1-s) e^{isw} \, \mathrm{d}s \; .
 $$
 
-Use $w = u Y_1$ in \eqref{eq:clt-iid-rem} and take expectations. The integral has magnitude at most $1/2$ and tends to $1/2$ for every value of $Y_1$ as $u \to 0$. The integrable bound $Y_1^2/2$ therefore gives, by dominated convergence,
+Substitute $w = u Y_1$ in \eqref{eq:clt-iid-rem} and take expectations. The integral has magnitude at most $1/2$ and tends to $1/2$ for every value of $Y_1$ as $u \to 0$. The integrable bound $Y_1^2/2$ therefore gives, by dominated convergence,
 
 $$ \label{eq:clt-iid-exp}
 \lim_{u \to 0} \frac{\varphi(u)-1}{u^2} = -\frac{1}{2} \mathrm E[Y_1^2] = -\frac{1}{2} \; .
