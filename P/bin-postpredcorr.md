@@ -58,7 +58,7 @@ $$ \label{eq:bern-postpredcorr-beta-moments}
 \end{split}
 $$
 
-[Subtracting the squared expectation from the expectation of the square](/P/var-mean) shows that $\mathrm{Var}(\theta \mid x)=AB/[(A+B)^2(A+B+1)]$.
+[Subtracting the squared expectation from the expectation of the square](/P/var-mean) shows that
 
 $$ \label{eq:bern-postpredcorr-beta-var}
   \mathrm{Var}(\theta \mid x)
@@ -83,7 +83,6 @@ $$ \label{eq:bern-postpredcorr-conditional-product}
   \mathrm{E}(Y_1 Y_2 \mid \theta,x)
 = \mathrm{E}(Y_1 \mid \theta,x) \mathrm{E}(Y_2 \mid \theta,x)
 = \theta^2 \; .
-\end{split}
 $$
 
 Applying [total expectation](/P/cov-mean) again, we have
@@ -91,7 +90,7 @@ Applying [total expectation](/P/cov-mean) again, we have
 $$ \label{eq:bern-postpredcorr-covariance}
 \begin{split}
    \mathrm{Cov}(Y_1,Y_2 \mid x)
-&= \mathrm{E}(Y_1 Y_2 \mid x) - \mathrm{E}(Y_1 \mid x)\mathrm{E}(Y_2 \mid x) \\
+&= \mathrm{E}(Y_1 Y_2 \mid x) - \mathrm{E}(Y_1 \mid x) \mathrm{E}(Y_2 \mid x) \\
 &= \mathrm{E}(\theta^2 \mid x) - [\mathrm{E}(\theta \mid x)]^2 \\
 &= \mathrm{Var}(\theta \mid x)
  = \frac{AB}{(A+B)^2(A+B+1)} \; .

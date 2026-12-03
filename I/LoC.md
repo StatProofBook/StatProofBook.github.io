@@ -114,6 +114,7 @@ Templates: **[Proof](/P/-temp-)** – *[Definition](/D/-temp-)*
 - *[Characteristic function](/D/cf)*
 - **[Characteristic function of arbitrary function](/P/cf-fct)**
 - *[Cumulant-generating function](/D/cgf)*
+- **[Law of total cumulance](/P/cum-tot)**
 ### Central limit theorems
 - **[Classical central limit theorem](/P/clt-iid)**
 ### Expected value
@@ -351,6 +352,7 @@ Templates: **[Proof](/P/-temp-)** – *[Definition](/D/-temp-)*
 - **[Brier scoring rule is strictly proper scoring rule](/P/bsr-spsr)**
 ### Cross-validation
 - **[Importance weights for cross-validation](/P/cv-iw)**
+- **[Leave-one-out predictive density](/P/cv-loo)**
 ### Bayes classification
 - **[Decision threshold under asymmetric error costs](/P/bc-thr)**
 
@@ -385,6 +387,7 @@ Templates: **[Proof](/P/-temp-)** – *[Definition](/D/-temp-)*
 - **[Shannon entropy](/P/bin-ent)**
 - **[Kullback-Leibler divergence](/P/bin-kl)**
 - **[Conditional binomial](/P/bin-margcond)**
+- **[Normal approximation](/P/bin-norm)**
 ### Beta-binomial distribution
 - *[Definition](/D/betabin)*
 - **[Probability mass function](/P/betabin-pmf)**
@@ -460,6 +463,7 @@ Templates: **[Proof](/P/-temp-)** – *[Definition](/D/-temp-)*
 - *[Non-standardized t-distribution](/D/nst)*
 - **[Relationship to non-standardized t-distribution](/P/nst-t)**
 - **[Probability density function](/P/t-pdf)**
+- **[Differential entropy](/P/t-dent)**
 ### Gamma distribution
 - *[Definition](/D/gam)*
 - **[Special case of Wishart distribution](/P/gam-wish)**
@@ -525,6 +529,7 @@ Templates: **[Proof](/P/-temp-)** – *[Definition](/D/-temp-)*
 - **[Variance](/P/beta-var)**
 ### Arcsine distribution
 - **[Cumulative distribution function](/P/arcsin-cdf)**
+- **[Differential entropy](/P/arcsin-dent)**
 ### Wald distribution
 - *[Definition](/D/wald)*
 - **[Probability density function](/P/wald-pdf)**
@@ -580,10 +585,10 @@ Templates: **[Proof](/P/-temp-)** – *[Definition](/D/-temp-)*
 - **[Linear combination](/P/bvn-lincomb)**
 ### Multivariate t-distribution
 - *[Definition](/D/mvt)*
-- **[Probability density function](/P/mvt-pdf)**
-- **[Linear transformation](/P/mvt-ltt)**
-- **[Mean and covariance](/P/mvt-cov)**
 - **[Relationship to F-distribution](/P/mvt-f)**
+- **[Probability density function](/P/mvt-pdf)**
+- **[Mean and covariance](/P/mvt-cov)**
+- **[Linear transformation](/P/mvt-ltt)**
 - **[Marginal distributions](/P/mvt-marg)**
 ### Normal-gamma distribution
 - *[Definition](/D/ng)*
@@ -727,6 +732,8 @@ Templates: **[Proof](/P/-temp-)** – *[Definition](/D/-temp-)*
 - **[Distribution of OLS estimates, signal and residuals](/P/mlr-olsdist)**
 - **[Distribution of WLS estimates, signal and residuals](/P/mlr-wlsdist)**
 - **[Distribution of residual sum of squares](/P/mlr-rssdist)**
+- **[Best linear unbiased estimator](/P/mlr-blue)**
+- **[Frisch-Waugh-Lovell theorem](/P/mlr-fwl)**
 - **[Weighted least squares](/P/mlr-wls)** (1) 
 - **[Weighted least squares](/P/mlr-wls2)** (2) 
 - **[Maximum likelihood estimation](/P/mlr-mle)**
@@ -743,8 +750,6 @@ Templates: **[Proof](/P/-temp-)** – *[Definition](/D/-temp-)*
 - **[Akaike information criterion](/P/mlr-aic)**
 - **[Bayesian information criterion](/P/mlr-bic)**
 - **[Corrected Akaike information criterion](/P/mlr-aicc)**
-### Linear mixed model
-- *[Definition](/D/lmm)*
 ### Bayesian linear regression
 - **[Conjugate prior distribution](/P/blr-prior)**
 - **[Posterior distribution](/P/blr-post)**
@@ -762,6 +767,10 @@ Templates: **[Proof](/P/-temp-)** – *[Definition](/D/-temp-)*
 - **[Posterior distribution](/P/blrkc-post)**
 - **[Log model evidence](/P/blrkc-lme)**
 - **[Accuracy and complexity](/P/blrkc-anc)**
+### Ridge regression
+- **[Tikhonov regularization](/P/ridge-tikreg)**
+### Linear mixed model
+- *[Definition](/D/lmm)*
 ## Multivariate normal data
 ### Multivariate Gaussian
 - *[Bivariate normally distributed data](/D/bvn-data)*
@@ -799,6 +808,7 @@ Templates: **[Proof](/P/-temp-)** – *[Definition](/D/-temp-)*
 - **[Binomial test](/P/bin-test)**
 - **[Maximum likelihood estimation](/P/bin-mle)**
 - **[Maximum likelihood estimation (n)](/P/bin-mlen)**
+- **[Exact confidence interval](/P/bin-ci)**
 - **[Maximum log-likelihood](/P/bin-mll)**
 - **[Maximum-a-posteriori estimation](/P/bin-map)**
 - **[Conjugate prior distribution](/P/bin-prior)**
@@ -851,6 +861,7 @@ Templates: **[Proof](/P/-temp-)** – *[Definition](/D/-temp-)*
 ### Beta-distributed data
 - *[Definition](/D/beta-data)*
 - **[Method of moments](/P/beta-mome)**
+- **[Maximum likelihood estimation](/P/beta-mle)**
 ### Dirichlet-distributed data
 - *[Definition](/D/dir-data)*
 - **[Maximum likelihood estimation](/P/dir-mle)**

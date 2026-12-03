@@ -50,7 +50,7 @@ The integration variable $\vartheta$ distinguishes a fixed parameter value in a 
 $$ \label{eq:data-first}
   \mathrm{Pr}\left( \theta \in C(X) \right)
 = \mathrm{E}(I)
-= \mathrm{E}[\mathrm{E}(I\ mid X)]
+= \mathrm{E}[\mathrm{E}(I \mid X)]
 = \mathrm{E}(1-\alpha)=1-\alpha \; .
 $$
 
