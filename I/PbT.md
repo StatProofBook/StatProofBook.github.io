@@ -36,6 +36,7 @@ title: "Proof by Topic"
 
 ### C
 
+- [Central limit theorem for independent and identically distributed observations](/P/clt-iid)
 - [Characteristic function of a function of a random variable](/P/cf-fct)
 - [Chebyshev's inequality](/P/cheb-ineq)
 - [Chi-squared distribution is a special case of gamma distribution](/P/chi2-gam)
@@ -188,6 +189,7 @@ title: "Proof by Topic"
 - [F-test for main effect in one-way analysis of variance](/P/anova1-f)
 - [F-test for main effect in two-way analysis of variance](/P/anova2-fme)
 - [F-test for multiple linear regression using contrast-based inference](/P/mlr-f)
+- [Fisher transformation of the sample correlation coefficient](/P/corrsamp-fisher)
 - [Frisch-Waugh-Lovell theorem for multiple linear regression](/P/mlr-fwl)
 - [Full width at half maximum for the normal distribution](/P/norm-fwhm)
 - [Full width at half maximum for the von Mises distribution](/P/vm-fwhm)

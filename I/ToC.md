@@ -143,129 +143,134 @@ title: "Table of Contents"
    &emsp;&ensp; 1.11.5. *[Cumulant-generating function](/D/cgf)* <br>
    &emsp;&ensp; 1.11.6. **[Law of total cumulance](/P/cum-tot)** <br>
    
+   <p id="Central limit theorems"></p>
+   1.12. Central limit theorems <br>
+   &emsp;&ensp; 1.12.1. **[Classical central limit theorem](/P/clt-iid)** <br>
+   
    <p id="Expected value"></p>
-   1.12. Expected value <br>
-   &emsp;&ensp; 1.12.1. *[Definition](/D/mean)* <br>
-   &emsp;&ensp; 1.12.2. **[Non-negative random variable](/P/mean-nnrvar)** <br>
-   &emsp;&ensp; 1.12.3. **[Non-negativity](/P/mean-nonneg)** <br>
-   &emsp;&ensp; 1.12.4. **[Linearity](/P/mean-lin)** <br>
-   &emsp;&ensp; 1.12.5. **[Monotonicity](/P/mean-mono)** <br>
-   &emsp;&ensp; 1.12.6. **[(Non-)Multiplicativity](/P/mean-mult)** <br>
-   &emsp;&ensp; 1.12.7. **[Law of total expectation](/P/mean-tot)** <br>
-   &emsp;&ensp; 1.12.8. **[Law of the unconscious statistician](/P/mean-lotus)** <br>
-   &emsp;&ensp; 1.12.9. **[Squared expectation of a product](/P/mean-prodsqr)** <br>
-   &emsp;&ensp; 1.12.10. **[Jensen's inequality](/P/jens-ineq)** <br>
-   &emsp;&ensp; 1.12.11. **[Markov's inequality](/P/mark-ineq)** <br>
-   &emsp;&ensp; 1.12.12. **[Chebyshev's inequality](/P/cheb-ineq)** <br>
-   &emsp;&ensp; 1.12.13. **[Weak law of large numbers](/P/mean-wlln)** <br>
-   &emsp;&ensp; 1.12.14. **[Expected value minimizes squared error](/P/mean-mse)** <br>
-   &emsp;&ensp; 1.12.15. *[Sample mean](/D/mean-samp)* <br>
-   &emsp;&ensp; 1.12.16. **[Linearity of the sample mean](/P/meansamp-lin)** <br>
-   &emsp;&ensp; 1.12.17. *[Circular expected value](/D/mean-circ)* <br>
-   &emsp;&ensp; 1.12.18. **[Circular sample mean](/P/meancirc-samp)** <br>
-   &emsp;&ensp; 1.12.19. *[Expected value of a random vector](/D/mean-rvec)* <br>
-   &emsp;&ensp; 1.12.20. **[Expectation of a quadratic form](/P/mean-qf)** <br>
-   &emsp;&ensp; 1.12.21. **[Expectation of a bilinear form](/P/mean-blf)** <br>
-   &emsp;&ensp; 1.12.22. *[Expected value of a random matrix](/D/mean-rmat)* <br>
-   &emsp;&ensp; 1.12.23. **[Expectation of a trace](/P/mean-tr)** <br>
+   1.13. Expected value <br>
+   &emsp;&ensp; 1.13.1. *[Definition](/D/mean)* <br>
+   &emsp;&ensp; 1.13.2. **[Non-negative random variable](/P/mean-nnrvar)** <br>
+   &emsp;&ensp; 1.13.3. **[Non-negativity](/P/mean-nonneg)** <br>
+   &emsp;&ensp; 1.13.4. **[Linearity](/P/mean-lin)** <br>
+   &emsp;&ensp; 1.13.5. **[Monotonicity](/P/mean-mono)** <br>
+   &emsp;&ensp; 1.13.6. **[(Non-)Multiplicativity](/P/mean-mult)** <br>
+   &emsp;&ensp; 1.13.7. **[Law of total expectation](/P/mean-tot)** <br>
+   &emsp;&ensp; 1.13.8. **[Law of the unconscious statistician](/P/mean-lotus)** <br>
+   &emsp;&ensp; 1.13.9. **[Squared expectation of a product](/P/mean-prodsqr)** <br>
+   &emsp;&ensp; 1.13.10. **[Jensen's inequality](/P/jens-ineq)** <br>
+   &emsp;&ensp; 1.13.11. **[Markov's inequality](/P/mark-ineq)** <br>
+   &emsp;&ensp; 1.13.12. **[Chebyshev's inequality](/P/cheb-ineq)** <br>
+   &emsp;&ensp; 1.13.13. **[Weak law of large numbers](/P/mean-wlln)** <br>
+   &emsp;&ensp; 1.13.14. **[Expected value minimizes squared error](/P/mean-mse)** <br>
+   &emsp;&ensp; 1.13.15. *[Sample mean](/D/mean-samp)* <br>
+   &emsp;&ensp; 1.13.16. **[Linearity of the sample mean](/P/meansamp-lin)** <br>
+   &emsp;&ensp; 1.13.17. *[Circular expected value](/D/mean-circ)* <br>
+   &emsp;&ensp; 1.13.18. **[Circular sample mean](/P/meancirc-samp)** <br>
+   &emsp;&ensp; 1.13.19. *[Expected value of a random vector](/D/mean-rvec)* <br>
+   &emsp;&ensp; 1.13.20. **[Expectation of a quadratic form](/P/mean-qf)** <br>
+   &emsp;&ensp; 1.13.21. **[Expectation of a bilinear form](/P/mean-blf)** <br>
+   &emsp;&ensp; 1.13.22. *[Expected value of a random matrix](/D/mean-rmat)* <br>
+   &emsp;&ensp; 1.13.23. **[Expectation of a trace](/P/mean-tr)** <br>
    
    <p id="Variance"></p>
-   1.13. Variance <br>
-   &emsp;&ensp; 1.13.1. *[Definition](/D/var)* <br>
-   &emsp;&ensp; 1.13.2. *[Sample variance](/D/var-samp)* <br>
-   &emsp;&ensp; 1.13.3. *[Pooled sample variance](/D/var-pool)* <br>
-   &emsp;&ensp; 1.13.4. **[Partition into expected values](/P/var-mean)** <br>
-   &emsp;&ensp; 1.13.5. **[Non-negativity](/P/var-nonneg)** <br>
-   &emsp;&ensp; 1.13.6. **[Variance of a constant](/P/var-const)** <br>
-   &emsp;&ensp; 1.13.7. **[Invariance under addition](/P/var-inv)** <br>
-   &emsp;&ensp; 1.13.8. **[Scaling upon multiplication](/P/var-scal)** <br>
-   &emsp;&ensp; 1.13.9. **[Variance of a sum](/P/var-sum)** <br>
-   &emsp;&ensp; 1.13.10. **[Variance of linear combination](/P/var-lincomb)** <br>
-   &emsp;&ensp; 1.13.11. **[Additivity under independence](/P/var-add)** <br>
-   &emsp;&ensp; 1.13.12. **[Law of total variance](/P/var-tot)** <br>
-   &emsp;&ensp; 1.13.13. *[Precision](/D/prec)* <br>
+   1.14. Variance <br>
+   &emsp;&ensp; 1.14.1. *[Definition](/D/var)* <br>
+   &emsp;&ensp; 1.14.2. *[Sample variance](/D/var-samp)* <br>
+   &emsp;&ensp; 1.14.3. *[Pooled sample variance](/D/var-pool)* <br>
+   &emsp;&ensp; 1.14.4. **[Partition into expected values](/P/var-mean)** <br>
+   &emsp;&ensp; 1.14.5. **[Non-negativity](/P/var-nonneg)** <br>
+   &emsp;&ensp; 1.14.6. **[Variance of a constant](/P/var-const)** <br>
+   &emsp;&ensp; 1.14.7. **[Invariance under addition](/P/var-inv)** <br>
+   &emsp;&ensp; 1.14.8. **[Scaling upon multiplication](/P/var-scal)** <br>
+   &emsp;&ensp; 1.14.9. **[Variance of a sum](/P/var-sum)** <br>
+   &emsp;&ensp; 1.14.10. **[Variance of linear combination](/P/var-lincomb)** <br>
+   &emsp;&ensp; 1.14.11. **[Additivity under independence](/P/var-add)** <br>
+   &emsp;&ensp; 1.14.12. **[Law of total variance](/P/var-tot)** <br>
+   &emsp;&ensp; 1.14.13. *[Precision](/D/prec)* <br>
    
    <p id="Skewness"></p>
-   1.14. Skewness <br>
-   &emsp;&ensp; 1.14.1. *[Definition](/D/skew)* <br>
-   &emsp;&ensp; 1.14.2. *[Sample skewness](/D/skew-samp)* <br>
-   &emsp;&ensp; 1.14.3. **[Partition into expected values](/P/skew-mean)** <br>
+   1.15. Skewness <br>
+   &emsp;&ensp; 1.15.1. *[Definition](/D/skew)* <br>
+   &emsp;&ensp; 1.15.2. *[Sample skewness](/D/skew-samp)* <br>
+   &emsp;&ensp; 1.15.3. **[Partition into expected values](/P/skew-mean)** <br>
    
    <p id="Covariance"></p>
-   1.15. Covariance <br>
-   &emsp;&ensp; 1.15.1. *[Definition](/D/cov)* <br>
-   &emsp;&ensp; 1.15.2. *[Sample covariance](/D/cov-samp)* <br>
-   &emsp;&ensp; 1.15.3. **[Partition into expected values](/P/cov-mean)** <br>
-   &emsp;&ensp; 1.15.4. **[Symmetry](/P/cov-symm)** <br>
-   &emsp;&ensp; 1.15.5. **[Self-covariance](/P/cov-var)** <br>
-   &emsp;&ensp; 1.15.6. **[Covariance under independence](/P/cov-ind)** <br>
-   &emsp;&ensp; 1.15.7. **[Invariance under addition](/P/cov-inv)** <br>
-   &emsp;&ensp; 1.15.8. **[Scaling upon multiplication](/P/cov-scal)** <br>
-   &emsp;&ensp; 1.15.9. **[Law of total covariance](/P/cov-tot)** <br>
-   &emsp;&ensp; 1.15.10. **[Relationship to correlation](/P/cov-corr)** <br>
+   1.16. Covariance <br>
+   &emsp;&ensp; 1.16.1. *[Definition](/D/cov)* <br>
+   &emsp;&ensp; 1.16.2. *[Sample covariance](/D/cov-samp)* <br>
+   &emsp;&ensp; 1.16.3. **[Partition into expected values](/P/cov-mean)** <br>
+   &emsp;&ensp; 1.16.4. **[Symmetry](/P/cov-symm)** <br>
+   &emsp;&ensp; 1.16.5. **[Self-covariance](/P/cov-var)** <br>
+   &emsp;&ensp; 1.16.6. **[Covariance under independence](/P/cov-ind)** <br>
+   &emsp;&ensp; 1.16.7. **[Invariance under addition](/P/cov-inv)** <br>
+   &emsp;&ensp; 1.16.8. **[Scaling upon multiplication](/P/cov-scal)** <br>
+   &emsp;&ensp; 1.16.9. **[Law of total covariance](/P/cov-tot)** <br>
+   &emsp;&ensp; 1.16.10. **[Relationship to correlation](/P/cov-corr)** <br>
    
    <p id="Covariance matrix"></p>
-   1.16. Covariance matrix <br>
-   &emsp;&ensp; 1.16.1. *[Definition](/D/covmat)* <br>
-   &emsp;&ensp; 1.16.2. *[Sample covariance matrix](/D/covmat-samp)* <br>
-   &emsp;&ensp; 1.16.3. **[Partition into expected values](/P/covmat-mean)** <br>
-   &emsp;&ensp; 1.16.4. **[Symmetry](/P/covmat-symm)** <br>
-   &emsp;&ensp; 1.16.5. **[Positive semi-definiteness](/P/covmat-psd)** <br>
-   &emsp;&ensp; 1.16.6. **[Invariance under addition of vector](/P/covmat-inv)** <br>
-   &emsp;&ensp; 1.16.7. **[Scaling upon multiplication with matrix](/P/covmat-scal)** <br>
-   &emsp;&ensp; 1.16.8. **[Covariance matrix and correlation matrix](/P/covmat-corrmat)** <br>
-   &emsp;&ensp; 1.16.9. *[Cross-covariance matrix](/D/covmat-cross)* <br>
-   &emsp;&ensp; 1.16.10. **[Cross-covariance and expected values](/P/covmatcross-mean)** <br>
-   &emsp;&ensp; 1.16.11. **[Covariance matrix of a sum](/P/covmat-sum)** <br>
-   &emsp;&ensp; 1.16.12. *[Precision matrix](/D/precmat)* <br>
-   &emsp;&ensp; 1.16.13. **[Precision matrix and correlation matrix](/P/precmat-corrmat)** <br>
+   1.17. Covariance matrix <br>
+   &emsp;&ensp; 1.17.1. *[Definition](/D/covmat)* <br>
+   &emsp;&ensp; 1.17.2. *[Sample covariance matrix](/D/covmat-samp)* <br>
+   &emsp;&ensp; 1.17.3. **[Partition into expected values](/P/covmat-mean)** <br>
+   &emsp;&ensp; 1.17.4. **[Symmetry](/P/covmat-symm)** <br>
+   &emsp;&ensp; 1.17.5. **[Positive semi-definiteness](/P/covmat-psd)** <br>
+   &emsp;&ensp; 1.17.6. **[Invariance under addition of vector](/P/covmat-inv)** <br>
+   &emsp;&ensp; 1.17.7. **[Scaling upon multiplication with matrix](/P/covmat-scal)** <br>
+   &emsp;&ensp; 1.17.8. **[Covariance matrix and correlation matrix](/P/covmat-corrmat)** <br>
+   &emsp;&ensp; 1.17.9. *[Cross-covariance matrix](/D/covmat-cross)* <br>
+   &emsp;&ensp; 1.17.10. **[Cross-covariance and expected values](/P/covmatcross-mean)** <br>
+   &emsp;&ensp; 1.17.11. **[Covariance matrix of a sum](/P/covmat-sum)** <br>
+   &emsp;&ensp; 1.17.12. *[Precision matrix](/D/precmat)* <br>
+   &emsp;&ensp; 1.17.13. **[Precision matrix and correlation matrix](/P/precmat-corrmat)** <br>
    
    <p id="Correlation"></p>
-   1.17. Correlation <br>
-   &emsp;&ensp; 1.17.1. *[Definition](/D/corr)* <br>
-   &emsp;&ensp; 1.17.2. **[Range](/P/corr-range)** <br>
-   &emsp;&ensp; 1.17.3. **[Correlation under independence](/P/corr-ind)** <br>
-   &emsp;&ensp; 1.17.4. **[Invariance under linear transformation](/P/corr-inv)** <br>
-   &emsp;&ensp; 1.17.5. *[Sample correlation coefficient](/D/corr-samp)* <br>
-   &emsp;&ensp; 1.17.6. **[Relationship to standard scores](/P/corrsamp-z)** <br>
-   &emsp;&ensp; 1.17.7. **[Invariance of the sample correlation](/P/corrsamp-inv)** <br>
-   &emsp;&ensp; 1.17.8. *[Conditional correlation](/D/corr-cond)* <br>
-   &emsp;&ensp; 1.17.9. *[Partial correlation](/D/corr-part)* <br>
-   &emsp;&ensp; 1.17.10. *[Correlation matrix](/D/corrmat)* <br>
-   &emsp;&ensp; 1.17.11. *[Sample correlation matrix](/D/corrmat-samp)* <br>
+   1.18. Correlation <br>
+   &emsp;&ensp; 1.18.1. *[Definition](/D/corr)* <br>
+   &emsp;&ensp; 1.18.2. **[Range](/P/corr-range)** <br>
+   &emsp;&ensp; 1.18.3. **[Correlation under independence](/P/corr-ind)** <br>
+   &emsp;&ensp; 1.18.4. **[Invariance under linear transformation](/P/corr-inv)** <br>
+   &emsp;&ensp; 1.18.5. *[Sample correlation coefficient](/D/corr-samp)* <br>
+   &emsp;&ensp; 1.18.6. **[Relationship to standard scores](/P/corrsamp-z)** <br>
+   &emsp;&ensp; 1.18.7. **[Invariance of the sample correlation](/P/corrsamp-inv)** <br>
+   &emsp;&ensp; 1.18.8. **[Fisher transformation](/P/corrsamp-fisher)** <br>
+   &emsp;&ensp; 1.18.9. *[Conditional correlation](/D/corr-cond)* <br>
+   &emsp;&ensp; 1.18.10. *[Partial correlation](/D/corr-part)* <br>
+   &emsp;&ensp; 1.18.11. *[Correlation matrix](/D/corrmat)* <br>
+   &emsp;&ensp; 1.18.12. *[Sample correlation matrix](/D/corrmat-samp)* <br>
    
    <p id="Measures of central tendency"></p>
-   1.18. Measures of central tendency <br>
-   &emsp;&ensp; 1.18.1. *[Median](/D/med)* <br>
-   &emsp;&ensp; 1.18.2. **[Median minimizes mean absolute error](/P/med-mae)** <br>
-   &emsp;&ensp; 1.18.3. *[Mode](/D/mode)* <br>
+   1.19. Measures of central tendency <br>
+   &emsp;&ensp; 1.19.1. *[Median](/D/med)* <br>
+   &emsp;&ensp; 1.19.2. **[Median minimizes mean absolute error](/P/med-mae)** <br>
+   &emsp;&ensp; 1.19.3. *[Mode](/D/mode)* <br>
    
    <p id="Measures of statistical dispersion"></p>
-   1.19. Measures of statistical dispersion <br>
-   &emsp;&ensp; 1.19.1. *[Standard deviation](/D/std)* <br>
-   &emsp;&ensp; 1.19.2. *[Sample standard deviation](/D/std-samp)* <br>
-   &emsp;&ensp; 1.19.3. *[Pooled sample standard deviation](/D/std-pool)* <br>
-   &emsp;&ensp; 1.19.4. *[Full width at half maximum](/D/fwhm)* <br>
+   1.20. Measures of statistical dispersion <br>
+   &emsp;&ensp; 1.20.1. *[Standard deviation](/D/std)* <br>
+   &emsp;&ensp; 1.20.2. *[Sample standard deviation](/D/std-samp)* <br>
+   &emsp;&ensp; 1.20.3. *[Pooled sample standard deviation](/D/std-pool)* <br>
+   &emsp;&ensp; 1.20.4. *[Full width at half maximum](/D/fwhm)* <br>
    
    <p id="Further summary statistics"></p>
-   1.20. Further summary statistics <br>
-   &emsp;&ensp; 1.20.1. *[Minimum](/D/min)* <br>
-   &emsp;&ensp; 1.20.2. *[Maximum](/D/max)* <br>
+   1.21. Further summary statistics <br>
+   &emsp;&ensp; 1.21.1. *[Minimum](/D/min)* <br>
+   &emsp;&ensp; 1.21.2. *[Maximum](/D/max)* <br>
    
    <p id="Further moments"></p>
-   1.21. Further moments <br>
-   &emsp;&ensp; 1.21.1. *[Moment](/D/mom)* <br>
-   &emsp;&ensp; 1.21.2. **[Moment in terms of moment-generating function](/P/mom-mgf)** <br>
-   &emsp;&ensp; 1.21.3. *[Raw moment](/D/mom-raw)* <br>
-   &emsp;&ensp; 1.21.4. **[First raw moment is mean](/P/momraw-1st)** <br>
-   &emsp;&ensp; 1.21.5. **[Second raw moment as sum of squares](/P/momraw-2nd)** <br>
-   &emsp;&ensp; 1.21.6. *[Central moment](/D/mom-cent)* <br>
-   &emsp;&ensp; 1.21.7. **[First central moment is zero](/P/momcent-1st)** <br>
-   &emsp;&ensp; 1.21.8. **[Second central moment is variance](/P/momcent-2nd)** <br>
-   &emsp;&ensp; 1.21.9. *[Standardized moment](/D/mom-stand)* <br>
-   &emsp;&ensp; 1.21.10. **[First standardized moment is zero](/P/momstand-1st)** <br>
-   &emsp;&ensp; 1.21.11. **[Second standardized moment is one](/P/momstand-2nd)** <br>
-   &emsp;&ensp; 1.21.12. **[Third standardized moment is skewness](/P/momstand-3rd)** <br>
+   1.22. Further moments <br>
+   &emsp;&ensp; 1.22.1. *[Moment](/D/mom)* <br>
+   &emsp;&ensp; 1.22.2. **[Moment in terms of moment-generating function](/P/mom-mgf)** <br>
+   &emsp;&ensp; 1.22.3. *[Raw moment](/D/mom-raw)* <br>
+   &emsp;&ensp; 1.22.4. **[First raw moment is mean](/P/momraw-1st)** <br>
+   &emsp;&ensp; 1.22.5. **[Second raw moment as sum of squares](/P/momraw-2nd)** <br>
+   &emsp;&ensp; 1.22.6. *[Central moment](/D/mom-cent)* <br>
+   &emsp;&ensp; 1.22.7. **[First central moment is zero](/P/momcent-1st)** <br>
+   &emsp;&ensp; 1.22.8. **[Second central moment is variance](/P/momcent-2nd)** <br>
+   &emsp;&ensp; 1.22.9. *[Standardized moment](/D/mom-stand)* <br>
+   &emsp;&ensp; 1.22.10. **[First standardized moment is zero](/P/momstand-1st)** <br>
+   &emsp;&ensp; 1.22.11. **[Second standardized moment is one](/P/momstand-2nd)** <br>
+   &emsp;&ensp; 1.22.12. **[Third standardized moment is skewness](/P/momstand-3rd)** <br>
 
 2. <p id="Information theory">Information theory</p>
    
