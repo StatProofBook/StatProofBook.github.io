@@ -67,7 +67,37 @@ $$ \label{eq:W-def}
 W V W^\mathrm{T} = I_n \; .
 $$
 
-Since $WVW^\mathrm{T}=I_n$ has full rank, $W$ is invertible. Solving for $V$ and inverting gives $V^{-1}=W^\mathrm{T}W$. Hence $r^\mathrm{T}V^{-1}r=\lVert Wr\rVert^2$, the [residual sum of squares](/D/rss) in whitened coordinates.
+Since $WVW^\mathrm{T}=I_n$ has rank $n$, the square matrix $W$ must have rank $n$ and is therefore invertible.
+
+Multiplying \eqref{eq:W-def} from the left by $W^{-1}$ and from the right by $(W^\mathrm{T})^{-1}$ gives
+
+$$ \label{eq:W-inverse}
+\begin{split}
+V &= W^{-1}(W^\mathrm{T})^{-1} \\
+\Rightarrow \quad
+V^{-1} &= W^\mathrm{T}W \; .
+\end{split}
+$$
+
+Hence, the weighted residual sum of squares in the original coordinates equals the [residual sum of squares](/D/rss) in the whitened coordinates
+
+$$ \label{eq:W-rss}
+r^\mathrm{T}V^{-1}r
+=r^\mathrm{T}W^\mathrm{T}Wr
+=(Wr)^\mathrm{T}(Wr)
+=\lVert Wr\rVert^2 \; .
+$$
+
+Furthermore, since $W$ is invertible, multiplication by $W$ preserves the rank of the design matrix
+
+$$ \label{eq:W-design-rank}
+\mathrm{rk}(\tilde X)
+=\mathrm{rk}(WX)
+=\mathrm{rk}(X)
+=p \; .
+$$
+
+Here, $\tilde X=WX$ denotes the transformed design matrix.
 
 Left-multiplying the regression model in \eqref{eq:mlr} with $W$ gives
 
@@ -87,7 +117,7 @@ $$ \label{eq:y-tilde-dist}
 \tilde{y} \sim \mathcal{N}(\tilde{X} \beta, \sigma^2 I_n) \; .
 $$
 
-For a fixed real $n\times n$ matrix $A$, [Cochran's theorem for a normal quadratic form](/P/mvn-cochran) gives the noncentral chi-squared law
+For a fixed real $n\times n$ matrix $A$, the [normal quadratic-form theorem](/P/mvn-cochran) gives the noncentral chi-squared law
 
 $$ \label{eq:mvn-cochran}
 \begin{gathered}
@@ -99,44 +129,173 @@ A^\mathrm{T}=A,\quad A^2=A,\quad k=\mathrm{rk}(A)>0
 \chi^2\!\left(k,\frac{\mu^\mathrm{T} A\mu}{\sigma^2}\right).
 $$
 
-Weighted least squares minimizes $\lVert W(y-Xb)\rVert^2$ over $b$, so it is ordinary least squares for $\tilde y$ and $\tilde X$. The [whitened residual vector](/P/mlr-mat) is
+By \eqref{eq:W-inverse}, the weighted least-squares objective can be rewritten as
+
+$$ \label{eq:wls-objective}
+\begin{split}
+(y-Xb)^\mathrm{T}V^{-1}(y-Xb)
+&=\lVert W(y-Xb)\rVert^2 \\
+&=\lVert \tilde y-\tilde Xb\rVert^2 \; .
+\end{split}
+$$
+
+Therefore, weighted least squares in the original coordinates is equivalent to ordinary least squares in the whitened coordinates.
+
+Define the $p\times p$ Gram matrix $G=\tilde X^\mathrm{T}\tilde X$. By \eqref{eq:W-design-rank}, the columns of $\tilde X$ are linearly independent. Thus, for any nonzero $b\in\mathbb{R}^p$,
+
+$$ \label{eq:gram-positive}
+b^\mathrm{T}Gb
+=\lVert \tilde Xb\rVert^2>0 \; .
+$$
+
+Consequently, $G$ is positive definite and invertible.
+
+The [least-squares estimate](/P/mlr-wls) and the projection matrix in the whitened coordinates are
+
+$$ \label{eq:whitened-estimate}
+\hat\beta=G^{-1}\tilde X^\mathrm{T}\tilde y,
+\qquad
+\tilde P=\tilde XG^{-1}\tilde X^\mathrm{T} \; .
+$$
+
+Defining the residual-forming matrix as $\tilde R=I_n-\tilde P$, the whitened residual vector becomes
 
 $$ \label{eq:rss-y-s1}
-\begin{array}{rlcl}
-Wr & = \tilde{y} - \tilde{X} \hat{\beta} & \quad \text{where} \quad & \hat{\beta} = (\tilde{X}^\mathrm{T} \tilde{X})^{-1} \tilde{X}^\mathrm{T} \tilde{y} \\
-& = (I_n - \tilde{P}) \tilde{y} & \quad \text{where} \quad & \tilde{P} = \tilde{X} (\tilde{X}^\mathrm{T} \tilde{X})^{-1} \tilde{X}^\mathrm{T} \\
-& = \tilde{R} \tilde{y} & \quad \text{where} \quad & \tilde{R} = I_n - \tilde{P} \; .
-\end{array}
+\begin{split}
+Wr
+&=\tilde y-\tilde X\hat\beta \\
+&=\tilde y-\tilde XG^{-1}\tilde X^\mathrm{T}\tilde y \\
+&=(I_n-\tilde P)\tilde y \\
+&=\tilde R\tilde y \; .
+\end{split}
 $$
 
-The weighted residual sum of squares therefore has the quadratic-form representation
+The matrix $G$ is symmetric, and hence so is $G^{-1}$. Therefore, $\tilde P$ is symmetric. Moreover,
+
+$$ \label{eq:P-idempotence}
+\begin{split}
+\tilde P^2
+&=\tilde XG^{-1}\tilde X^\mathrm{T}
+  \tilde XG^{-1}\tilde X^\mathrm{T} \\
+&=\tilde XG^{-1}GG^{-1}\tilde X^\mathrm{T} \\
+&=\tilde XG^{-1}\tilde X^\mathrm{T} \\
+&=\tilde P \; .
+\end{split}
+$$
+
+It follows that the [residual-forming matrix](/D/rfmat)
+$\tilde R=I_n-\tilde P$ is also symmetric and idempotent
+
+$$ \label{eq:R-properties}
+\begin{split}
+\tilde R^\mathrm{T}
+&=I_n-\tilde P^\mathrm{T}
+=\tilde R \; , \\
+\tilde R^2
+&=(I_n-\tilde P)^2 \\
+&=I_n-2\tilde P+\tilde P^2 \\
+&=I_n-\tilde P
+=\tilde R \; .
+\end{split}
+$$
+
+Using \eqref{eq:W-rss} and \eqref{eq:rss-y-s1}, the weighted residual sum of squares can be expressed as a quadratic form
 
 $$ \label{eq:rss-y-s2}
-\frac{r^\mathrm{T} V^{-1}r}{\sigma^2} = \frac{\lVert Wr\rVert^2}{\sigma^2} = \tilde{y}^\mathrm{T} \tilde{R}^\mathrm{T} \tilde{R} \tilde{y} / \sigma^2
+\begin{split}
+\frac{r^\mathrm{T}V^{-1}r}{\sigma^2}
+&=\frac{(Wr)^\mathrm{T}(Wr)}{\sigma^2} \\
+&=\frac{(\tilde R\tilde y)^\mathrm{T}
+              (\tilde R\tilde y)}{\sigma^2} \\
+&=\frac{\tilde y^\mathrm{T}
+              \tilde R^\mathrm{T}\tilde R\tilde y}
+             {\sigma^2} \; .
+\end{split}
 $$
 
-Because the [residual-forming matrix](/D/rfmat) $\tilde{R}$ is [symmetric](/P/mlr-symm) and [idempotent](/P/mlr-idem), we have $\tilde{R}^\mathrm{T} = \tilde{R}$ and $\tilde{R}^2 = \tilde{R}$, such that:
+By the symmetry and idempotence of $\tilde R$,
 
 $$ \label{eq:rss-y-s3}
-\frac{r^\mathrm{T} V^{-1}r}{\sigma^2} = \tilde{y}^\mathrm{T} \tilde{R} \tilde{y} / \sigma^2 \; .
+\frac{r^\mathrm{T}V^{-1}r}{\sigma^2}
+=\frac{\tilde y^\mathrm{T}\tilde R\tilde y}{\sigma^2}
+\; .
 $$
 
-Since $\tilde{R}$ is idempotent, its rank is equal to its trace, such that:
+We now determine the rank of $\tilde R$ and the noncentrality parameter of this quadratic form.
+
+Since $\tilde R$ is a real symmetric matrix, it admits an orthonormal basis of eigenvectors. If $\rho$ is an eigenvalue with eigenvector $v\neq 0$, idempotence implies
+
+$$ \label{eq:R-eigenvalues}
+\rho^2v=\tilde R^2v=\tilde Rv=\rho v
+\quad \Rightarrow \quad
+\rho^2=\rho \; .
+$$
+
+Hence, every eigenvalue is either zero or one. The rank is the number of nonzero eigenvalues, while the trace is their sum. Consequently,
 
 $$ \label{eq:R-rk-tr}
-\mathrm{rk}(\tilde{R}) = \mathrm{tr}(\tilde{R}) \; .
+\mathrm{rk}(\tilde R)=\mathrm{tr}(\tilde R) \; .
 $$
 
-For a design of full column rank, $\tilde R$ projects onto the orthogonal complement of the $p$-dimensional column space of $\tilde X$. Thus $\mathrm{rk}(\tilde R)=n-p$ and $\tilde R\tilde X=0$. When $n>p$, applying \eqref{eq:mvn-cochran} with mean $\tilde X\beta$ gives
+Using the cyclic property of the trace, we obtain
+
+$$ \label{eq:R-rank}
+\begin{split}
+\mathrm{rk}(\tilde R)
+&=\mathrm{tr}(I_n-\tilde P) \\
+&=\mathrm{tr}(I_n)
+  -\mathrm{tr}(\tilde XG^{-1}\tilde X^\mathrm{T}) \\
+&=n-\mathrm{tr}(G^{-1}\tilde X^\mathrm{T}\tilde X) \\
+&=n-\mathrm{tr}(G^{-1}G) \\
+&=n-\mathrm{tr}(I_p) \\
+&=n-p \; .
+\end{split}
+$$
+
+Next, multiplication of the residual-forming matrix by the transformed design matrix gives
+
+$$ \label{eq:R-X-zero}
+\begin{split}
+\tilde R\tilde X
+&=(I_n-\tilde P)\tilde X \\
+&=\tilde X-\tilde XG^{-1}
+                    \tilde X^\mathrm{T}\tilde X \\
+&=\tilde X-\tilde XG^{-1}G \\
+&=\tilde X-\tilde X \\
+&=0_{n\times p} \; .
+\end{split}
+$$
+
+Recall from \eqref{eq:y-tilde-dist} that
+$\tilde y\sim\mathcal{N}(\tilde X\beta,\sigma^2 I_n)$.
+
+For $n>p$, the matrix $\tilde R$ has positive rank $n-p$ and satisfies all the assumptions of the [normal quadratic-form theorem](/P/mvn-cochran).
+
+Applying \eqref{eq:mvn-cochran} with $A=\tilde R$ and $\mu=\tilde X\beta$ yields
 
 $$ \label{eq:rss-dist}
-\frac{r^\mathrm{T} V^{-1}r}{\sigma^2}
-\sim \chi^2\!\left(n-p,\frac{(\tilde X\beta)^\mathrm{T}\tilde R(\tilde X\beta)}{\sigma^2}\right)
-= \chi^2(n-p,0).
+\frac{r^\mathrm{T}V^{-1}r}{\sigma^2}
+\sim \chi^2(n-p,\lambda),
+\qquad
+\lambda=\frac{\beta^\mathrm{T}\tilde X^\mathrm{T}
+                       \tilde R\tilde X\beta}{\sigma^2}
+\; .
 $$
 
-For $n=p$ the full-rank design gives $\tilde R=0$ and zero residuals. For $n>p$ the noncentrality is zero, so the law is central and
+By \eqref{eq:R-X-zero}, the noncentrality parameter is
+
+$$ \label{eq:rss-ncp}
+\lambda
+=\frac{\beta^\mathrm{T}\tilde X^\mathrm{T}
+                0_{n\times p}\beta}{\sigma^2}
+=0 \; .
+$$
+
+A noncentral chi-squared distribution with zero noncentrality parameter is a central chi-squared distribution. Thus, for $n>p$,
 
 $$ \label{eq:rss-dist-qed}
-\frac{r^\mathrm{T} V^{-1}r}{\sigma^2} \sim \chi^2(n-p) \; .
+\frac{r^\mathrm{T}V^{-1}r}{\sigma^2}
+\sim \chi^2(n-p) \; .
 $$
+
+If $n=p$, then $\tilde X$ is a square invertible matrix. By \eqref{eq:R-X-zero}, we have $\tilde R=0$. Hence $Wr=0$, and the invertibility of $W$ implies $r=0$.
