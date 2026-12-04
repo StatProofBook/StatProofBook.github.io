@@ -61,7 +61,7 @@ $$ \label{eq:fct-conv-int}
 g\left( \int_{\mathcal{X}} q(x) x \, \mathrm{d}x \right) \leq \int_{\mathcal{X}} q(x) g(x) \, \mathrm{d}x \; .
 $$
 
-If $\mathcal{X}$ is the set of possible values for a [continuous random variable](/D/rvar-disc) $X$, then $q(x)$ fulfill the definition of a [probability density function](/D/pdf) $f_X(x) = q(x)$. With the [law of the unconscious statistician](/P/mean-lotus), it then follows that
+If $\mathcal{X}$ is the set of possible values for a [continuous random variable](/D/rvar-disc) $X$, then $q(x)$ fulfills the definition of a [probability density function](/D/pdf) $f_X(x) = q(x)$. With the [law of the unconscious statistician](/P/mean-lotus), it then follows that
 
 $$ \label{eq:jens-ineq-cont}
 g(\mathrm{E}[X]) \leq \mathrm{E}[g(X)] \; .

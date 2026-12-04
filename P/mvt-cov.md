@@ -18,7 +18,7 @@ sources:
     year: 2021
     title: "Multivariate Student's t distribution"
     in: "Lectures on probability theory and mathematical statistics"
-    pages: "Online appendix"
+    pages: "online appendix"
     url: "https://www.statlect.com/probability-distributions/multivariate-student-t-distribution"
 
 proof_id: "P570"

@@ -36,6 +36,7 @@ title: "Proof by Topic"
 
 ### C
 
+- [Central limit theorem for independent and identically distributed observations](/P/clt-iid)
 - [Characteristic function of a function of a random variable](/P/cf-fct)
 - [Chebyshev's inequality](/P/cheb-ineq)
 - [Chi-squared distribution is a special case of gamma distribution](/P/chi2-gam)
@@ -122,11 +123,13 @@ title: "Proof by Topic"
 - [Deviance information criterion for multiple linear regression](/P/blr-dic)
 - [Differential entropy can be negative](/P/dent-neg)
 - [Differential entropy for the matrix-normal distribution](/P/matn-dent)
+- [Differential entropy of the arcsine distribution](/P/arcsin-dent)
 - [Differential entropy of the continuous uniform distribution](/P/cuni-dent)
 - [Differential entropy of the gamma distribution](/P/gam-dent)
 - [Differential entropy of the multivariate normal distribution](/P/mvn-dent)
 - [Differential entropy of the normal distribution](/P/norm-dent)
 - [Differential entropy of the normal-gamma distribution](/P/ng-dent)
+- [Differential entropy of the t-distribution](/P/t-dent)
 - [Discrete uniform distribution maximizes entropy for finite support](/P/duni-maxent)
 - [Distribution of parameter estimates for simple linear regression](/P/slr-olsdist)
 - [Distribution of residual sum of squares in multiple linear regression with weighted least squares](/P/mlr-rssdist)
@@ -153,6 +156,7 @@ title: "Proof by Topic"
 - [Equivalence of matrix-normal distribution and multivariate normal distribution](/P/matn-mvn)
 - [Equivalence of operations for model evidence and log model evidence](/P/lme-mean)
 - [Equivalence of parameter estimates from the transformed general linear model](/P/tglm-para)
+- [Exact confidence interval for the success probability of binomial observations](/P/bin-ci)
 - [Exceedance probabilities for the Dirichlet distribution](/P/dir-probexc)
 - [Exceedance probability for a random variable in terms of cumulative distribution function](/P/cdf-probexc)
 - [Existence of a corresponding forward model](/P/cfm-exist)
@@ -185,12 +189,15 @@ title: "Proof by Topic"
 - [F-test for main effect in one-way analysis of variance](/P/anova1-f)
 - [F-test for main effect in two-way analysis of variance](/P/anova2-fme)
 - [F-test for multiple linear regression using contrast-based inference](/P/mlr-f)
+- [Fisher transformation of the sample correlation coefficient](/P/corrsamp-fisher)
+- [Frisch-Waugh-Lovell theorem for multiple linear regression](/P/mlr-fwl)
 - [Full width at half maximum for the normal distribution](/P/norm-fwhm)
 - [Full width at half maximum for the von Mises distribution](/P/vm-fwhm)
 
 ### G
 
 - [Gamma distribution is a special case of Wishart distribution](/P/gam-wish)
+- [Gauss-Markov theorem for ordinary least squares](/P/mlr-blue)
 - [Gaussian integral](/P/norm-gi)
 - [Gibbs' inequality](/P/gibbs-ineq)
 
@@ -234,9 +241,11 @@ title: "Proof by Topic"
 
 - [Law of the unconscious statistician](/P/mean-lotus)
 - [Law of total covariance](/P/cov-tot)
+- [Law of total cumulance](/P/cum-tot)
 - [Law of total expectation](/P/mean-tot)
 - [Law of total probability](/P/prob-tot)
 - [Law of total variance](/P/var-tot)
+- [Leave-one-out posterior predictive density is harmonic mean of the likelihood](/P/cv-loo)
 - [Linear combination of bivariate normal random variables](/P/bvn-lincomb)
 - [Linear combination of independent normal random variables](/P/norm-lincomb)
 - [Linear transformation theorem for the matrix-normal distribution](/P/matn-ltt)
@@ -283,6 +292,7 @@ title: "Proof by Topic"
 - [Marginally normal does not imply jointly normal](/P/norm-margjoint)
 - [Markov's inequality](/P/mark-ineq)
 - [Maximum likelihood estimation can result in biased estimates](/P/mle-bias)
+- [Maximum likelihood estimation for beta-distributed data](/P/beta-mle)
 - [Maximum likelihood estimation for binomial observations](/P/bin-mle)
 - [Maximum likelihood estimation for bivariate normally distributed data](/P/bvn-mle)
 - [Maximum likelihood estimation for Dirichlet-distributed data](/P/dir-mle)
@@ -379,6 +389,7 @@ title: "Proof by Topic"
 - [Non-negativity of the Shannon entropy](/P/ent-nonneg)
 - [Non-negativity of the variance](/P/var-nonneg)
 - [Non-symmetry of the Kullback-Leibler divergence](/P/kl-nonsymm)
+- [Normal approximation to the binomial distribution](/P/bin-norm)
 - [Normal distribution is a special case of multivariate normal distribution](/P/norm-mvn)
 - [Normal distribution maximizes differential entropy for fixed variance](/P/norm-maxent)
 - [Normal-gamma distribution is a special case of normal-Wishart distribution](/P/ng-nw)
@@ -600,6 +611,7 @@ title: "Proof by Topic"
 - [The sum of residuals is zero in simple linear regression](/P/slr-ressum)
 - [The third standardized moment equals the skewness](/P/momstand-3rd)
 - [The variational free energy is a lower bound on the log model evidence](/P/fren-lme)
+- [Tikhonov regularization for ridge regression](/P/ridge-tikreg)
 - [Transformation matrices for ordinary least squares](/P/mlr-mat)
 - [Transformation matrices for simple linear regression](/P/slr-mat)
 - [Transitivity of Bayes Factors](/P/bf-trans)
