@@ -18,18 +18,19 @@ sources:
     year: 2007
     title: "The empirical cumulative distribution function"
     in: "Mathematical Statistics and Data Analysis"
-    pages: "Third edition, Section 10.2.1, p. 378"
+    pages: "Third edition, section 10.2.1, p. 378"
 
 def_id: "D248"
 shortcut: "ecdf"
 username: "kjpetrykowski"
 ---
 
-**Definition:** Let $x\_1,\ldots,x\_n$ be real observations, with $n\geq1$. At a threshold $t$, the empirical cumulative distribution function $F\_n(t)$ is the fraction of observations less than or equal to $t$. Using [indicators](/D/ind-fct), this fraction is
+
+**Definition:** Let $x_1,\ldots,x_n$ be [real observations](/D/data) with $n \geq 1$. At a threshold $t$, the empirical [cumulative distribution function](/D/cdf) $F_n(t)$ is the fraction of observations less than or equal to $t$. Using [indicator functions](/D/ind-fct), this can be written as
 
 $$ \label{eq:ecdf}
-F_n(t)=\frac{1}{n}\sum_{i=1}^n\mathbf{1}_{\lbrace x_i\leq t\rbrace},
-\qquad t\in\mathbb{R} \; .
+F_n(t) = \frac{1}{n} \sum_{i=1}^n \mathbf{1}_{\lbrace x_i \leq t \rbrace},
+\quad t \in \mathbb{R} \; .
 $$
 
-Each indicator contributes 1 if $x\_i\leq t$ and 0 otherwise. For random observations, replacing each $x\_i$ by $X\_i$ gives a random function $F\_n$. The observations may be dependent or have different distributions.
+Here, each indicator contributes 1, if $x_i \leq t$, and 0 otherwise. For [random observations](/D/rvar), replacing each $x_i$ by $X_i$ gives a random function $F_n$. The observations [may be dependent or have different distributions](/D/iid).

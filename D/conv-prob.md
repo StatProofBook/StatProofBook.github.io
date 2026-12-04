@@ -10,7 +10,7 @@ date: 2026-11-07 12:51:16
 title: "Convergence in probability"
 chapter: "General Theorems"
 section: "Probability theory"
-topic: "Random variables"
+topic: "Probability"
 definition: "Convergence in probability"
 
 sources:
@@ -25,10 +25,11 @@ shortcut: "conv-prob"
 username: "kjpetrykowski"
 ---
 
-**Definition:** Let $Z\_1,Z\_2,\ldots$ and $Z$ be random variables on the same [probability space](/D/prob-spc). The sequence converges in probability to $Z$ if, for every $\varepsilon>0$,
 
-$$ \label{eq:convergence-in-probability}
-\lim_{n\to\infty}\mathrm{Pr}(|Z_n-Z|\geq\varepsilon)=0 \; .
+**Definition:** Let $Z_1,Z_2,\ldots$ and $Z$ be random variables on the same [probability space](/D/prob-spc). The sequence $Z_1,Z_2,\ldots$ is said to converge in probability to $Z$, if, for every $\varepsilon>0$,
+
+$$ \label{eq:conv-prob}
+\lim_{n \to \infty} \mathrm{Pr}(|Z_n-Z| \geq \varepsilon) = 0 \; .
 $$
 
-The limit $Z$ may be a constant. For any positive tolerance $\varepsilon$, the probability that $Z\_n$ differs from $Z$ by at least $\varepsilon$ tends to zero. For random functions $F\_n$ and a fixed function $F$, pointwise convergence in probability means that $F\_n(t)$ converges in probability to $F(t)$ for each fixed $t$.
+The limit $Z$ may be a [constant](/D/const). For any positive tolerance $\varepsilon$, the [probability](/D/prob) that $Z_n$ differs from $Z$ by at least $\varepsilon$ tends to zero. For random functions $F_n$ and a fixed function $F$, point-wise convergence in probability means that $F_n(t)$ converges in probability to $F(t)$ for each fixed $t$.

@@ -27,7 +27,7 @@ username: "Ljx000888"
 ---
 
 
-**Theorem:** Let $X_1,\ldots,X_n$ be [real random variables](/D/rvar) with $\mathbb{E}\lvert X_i \rvert^n < \infty$, where $n\geq1$, and let $\mathcal{G}$ be a [sub-$\sigma$-algebra](/D/salg). Write $[n] = \{ 1,\ldots,n \}$ and let $\Pi(S)$ be the set of partitions of a finite set $S$ into non-empty blocks. For each non-empty $B \subseteq[n]$, let $C_B$ be the joint [cumulant](/D/cum) of $X_i$ for $i \in B$, conditional on $\mathcal{G}$. Then,
+**Theorem:** Let $X_1,\ldots,X_n$ be [real random variables](/D/rvar) with $\mathbb{E}\lvert X_i \rvert^n < \infty$, where $n\geq1$, and let $\mathcal{G}$ be a [sub-$\sigma$-algebra](/D/sig-alg). Write $[n] = \{ 1,\ldots,n \}$ and let $\Pi(S)$ be the set of partitions of a finite set $S$ into non-empty blocks. For each non-empty $B \subseteq[n]$, let $C_B$ be the joint [cumulant](/D/cum) of $X_i$ for $i \in B$, conditional on $\mathcal{G}$. Then,
 
 $$ \label{eq:cum-tot}
   \kappa(X_1,\ldots,X_n)

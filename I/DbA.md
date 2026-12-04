@@ -265,10 +265,10 @@ title: "Definition by Author"
 - [Convergence in probability](/D/conv-prob)
 - [Empirical cumulative distribution function](/D/ecdf)
 - [Indicator function and indicator random variable](/D/ind-fct)
-- [Loss function](/D/loss-fct)
+- [Loss function and squared error loss](/D/loss-fct)
 - [Measurable function](/D/meas-fct)
 - [Posterior expected loss](/D/post-loss)
-- [Risk and Bayes risk](/D/risk-fct)
+- [Risk function and Bayes risk](/D/risk-fct)
 - [Sigma-algebra](/D/sig-alg)
 - [Simple random sampling without replacement](/D/samp-srs)
 

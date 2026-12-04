@@ -9,23 +9,25 @@ Templates: **[Proof](/P/-temp-)** – *[Definition](/D/-temp-)*
 
 # Chapter I: General Theorems
 ## Probability theory
-### Random experiments
-- *[Random experiment](/D/rexp)*
+### Measure theory
 - *[Sample space](/D/samp-spc)*
 - *[Event space](/D/eve-spc)*
-- *[Sigma-algebra](/D/sig-alg)*
 - *[Probability space](/D/prob-spc)*
+- *[Sigma-algebra](/D/sig-alg)*
+- *[Measurable function](/D/meas-fct)*
+- *[Indicator function](/D/ind-fct)*
+- *[almost surely](/D/almost-sure)*
+### Random experiments
+- *[Random experiment](/D/rexp)*
 - *[Measured data](/D/data)*
 - *[Statistical sample](/D/samp)*
-- *[Simple random sampling without replacement](/D/samp-srs)*
+- *[Simple random sampling](/D/samp-srs)*
 - *[Sample size](/D/samp-size)*
 - *[Sample statistic](/D/stat)*
 - *[Descriptive vs. inferential](/D/stat-desc)*
 ### Random variables
 - *[Random event](/D/reve)*
-- *[Measurable function](/D/meas-fct)*
 - *[Random variable](/D/rvar)*
-- *[Indicator function and indicator random variable](/D/ind-fct)*
 - *[Random vector](/D/rvec)*
 - *[Random matrix](/D/rmat)*
 - *[Constant](/D/const)*
@@ -33,10 +35,8 @@ Templates: **[Proof](/P/-temp-)** – *[Definition](/D/-temp-)*
 - *[Univariate vs. multivariate](/D/rvar-uni)*
 - *[Circular random variable](/D/rvar-circ)*
 - *[independent and identically distributed](/D/iid)*
-- *[Convergence in probability](/D/conv-prob)*
 ### Probability
 - *[Probability](/D/prob)*
-- *[Almost sure statements](/D/almost-sure)*
 - *[Joint probability](/D/prob-joint)*
 - *[Marginal probability](/D/prob-marg)*
 - *[Conditional probability](/D/prob-cond)*
@@ -47,6 +47,7 @@ Templates: **[Proof](/P/-temp-)** – *[Definition](/D/-temp-)*
 - **[Probability under independence](/P/prob-ind)**
 - *[Mutual exclusivity](/D/exc)*
 - **[Probability under exclusivity](/P/prob-exc)**
+- *[Convergence in probability](/D/conv-prob)*
 ### Probability axioms
 - *[Axioms of probability](/D/prob-ax)*
 - **[Monotonicity of probability](/P/prob-mon)** (1) 
@@ -276,15 +277,15 @@ Templates: **[Proof](/P/-temp-)** – *[Definition](/D/-temp-)*
 - *[Estimator](/D/est)*
 - *[Biased vs. unbiased](/D/est-bias)*
 - *[Loss function](/D/loss-fct)*
-- *[Risk and Bayes risk](/D/risk-fct)*
+- *[Risk function](/D/risk-fct)*
 ### Point estimates
 - *[Mean squared error](/D/mse)*
 - **[Partition of the mean squared error into bias and variance](/P/mse-bnv)**
 - **[Finite-population correction for the variance of a sample mean](/P/meansamp-varcorr)**
 ### Interval estimates
 - *[Confidence interval](/D/ci)*
-- *[Bayesian credible set](/D/crs)*
 - **[Construction of confidence intervals using Wilks' theorem](/P/ci-wilks)**
+- *[Bayesian credible set](/D/crs)*
 - **[Prior predictive calibration of Bayesian credible sets](/P/crs-priorpred)**
 ## Frequentist statistics
 ### Likelihood theory
@@ -327,11 +328,11 @@ Templates: **[Proof](/P/-temp-)** – *[Definition](/D/-temp-)*
 - **[Joint likelihood is product of likelihood and prior](/P/jl-lfnprior)**
 - *[Posterior distribution](/D/post)*
 - **[Posterior density is proportional to joint likelihood](/P/post-jl)**
-- *[Posterior expected loss](/D/post-loss)*
-- **[Posterior mean is optimal under squared error loss](/P/post-meansqr)**
 - **[Combined posterior distribution from independent data](/P/post-indcond)**
 - *[Posterior predictive distribution](/D/post-pred)*
 - **[Posterior predictive distribution is marginal of joint likelihood](/P/postpred-jl)**
+- *[Posterior expected loss](/D/post-loss)*
+- **[Posterior mean is optimal under squared error loss](/P/post-meansqr)**
 - *[Maximum-a-posteriori estimation](/D/map)*
 - *[Marginal likelihood](/D/ml)*
 - **[Marginal likelihood is integral of joint likelihood](/P/ml-jl)**

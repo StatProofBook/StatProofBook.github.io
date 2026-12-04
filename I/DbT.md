@@ -156,7 +156,7 @@ title: "Definition by Topic"
 - [Log-likelihood ratio](/D/llr)
 - [Log-normal distribution](/D/lognorm)
 - [Logistic regression](/D/logreg)
-- [Loss function](/D/loss-fct)
+- [Loss function and squared error loss](/D/loss-fct)
 
 ### M
 
@@ -254,7 +254,7 @@ title: "Definition by Topic"
 - [Residual sum of squares](/D/rss)
 - [Residual variance](/D/resvar)
 - [Residual-forming matrix](/D/rfmat)
-- [Risk and Bayes risk](/D/risk-fct)
+- [Risk function and Bayes risk](/D/risk-fct)
 
 ### S
 

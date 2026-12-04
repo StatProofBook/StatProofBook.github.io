@@ -18,23 +18,30 @@ sources:
     year: 2002
     title: "Loss function optimality"
     in: "Statistical Inference"
-    pages: "Second edition, Section 7.3.4, pp. 352-353"
+    pages: "Second edition, section 7.3.4, pp. 352-353"
 
 def_id: "D244"
 shortcut: "post-loss"
 username: "kjpetrykowski"
 ---
 
-**Definition:** Let $X$ denote the data, $x$ their observed value, and $\Theta$ the set of possible values of the parameter $\theta$. For an action $a$, suppose its [loss](/D/loss-fct) $L(a,\theta)$ is a random variable under the [posterior distribution](/D/post) of $\theta$ given $x$. The posterior expected loss of $a$ is
 
-$$ \label{eq:posterior-expected-loss}
-\rho(a\mid x)=\mathrm{E}[L(a,\theta)\mid X=x] \; .
+**Definition:** Let $x$ be the [observed value](/D/data) of [random variables](/D/rvar) $X$ and let $\Theta$ be the set of possible values of the [parameter](/D/para) $\theta$. For an action $a$, suppose its [loss](/D/loss-fct) $L(a,\theta)$ is a random variable under the [posterior distribution](/D/post) of $\theta$ given $x$. The posterior expected loss of $a$ is defined as
+
+$$ \label{eq:post-loss}
+\rho(a \mid x) = \mathrm{E}[L(a,\theta) \mid X=x] \; .
 $$
 
-This expectation averages over $\theta$, with $a$ and $x$ fixed. If the posterior has density $p(\theta\mid x)$, then
+This [expectation](/D/mean) averages over $\theta$, with $a$ and $x$ fixed. For a [continuous parameter](/D/rvar-disc) with [posterior density](/D/post) $p(\theta \mid x)$, the posterior expected loss of $C(x)$ is
 
-$$ \label{eq:posterior-loss-integral}
-\rho(a\mid x)=\int_\Theta L(a,\theta)p(\theta\mid x)\,\mathrm{d}\theta \; .
+$$ \label{eq:post-loss-int}
+\rho(a \mid x) = \int_\Theta L(a,\theta) p(\theta \mid x) \, \mathrm{d}\theta
 $$
 
-For a discrete parameter, multiply each loss $L(a,\theta)$ by the posterior probability of $\theta$ and sum over $\Theta$. The expectation may be infinite. An action that minimizes posterior expected loss is called a Bayes action for $x$.
+and for a [discrete parameter](/D/rvar-disc) with [posterior mass](/D/post) $p(\theta \mid x)$, the posterior expected loss of $C(x)$ is
+
+$$ \label{eq:post-loss-sum}
+\rho(a \mid x) = \sum_{\theta \in \Theta} L(a,\theta) p(\theta \mid x) \; .
+$$
+
+An action that minimizes the posterior expected loss is called a "Bayes action" for $x$.

@@ -7,41 +7,41 @@ affiliation: "University of Warsaw"
 e_mail: "kenneth.petrykowski@gmail.com"
 date: 2026-10-28 22:32:01
 
-title: "Risk and Bayes risk"
+title: "Risk function and Bayes risk"
 chapter: "General Theorems"
 section: "Estimation theory"
 topic: "Basic concepts of estimation"
-definition: "Risk and Bayes risk"
+definition: "Risk function"
 
 sources:
   - authors: "George Casella, Roger L. Berger"
     year: 2002
     title: "Loss function optimality"
     in: "Statistical Inference"
-    pages: "Second edition, Section 7.3.4, pp. 349 and 352"
+    pages: "Second edition, section 7.3.4, pp. 349/352"
 
 def_id: "D245"
 shortcut: "risk-fct"
 username: "kjpetrykowski"
 ---
 
-**Definition:** Let $\Theta$ be the set of possible parameter values and $P\_\theta$ the distribution of the data $X$ at $\theta\in\Theta$. A decision rule $\delta$ assigns an action $\delta(X)$ to the data. Suppose its [loss](/D/loss-fct) $L(\delta(X),\theta)$ is a random variable under each $P\_\theta$. The risk of the rule at $\theta$ is
+
+**Definition:** Let $\Theta$ be the [set of possible parameter values](/D/para) and let $P_\theta$ be the [distribution of the data](/D/dist) $X$ at $\theta \in \Theta$. A decision rule $\delta$ assigns an action $\delta(X)$ to the data. Suppose its [loss function](/D/loss-fct) $L(\delta(X),\theta)$ is a [random variable](/D/rvar) under each $P_\theta$. The risk of the rule at $\theta$ is then defined as
 
 $$ \label{eq:risk}
-R(\theta,\delta)=\mathrm{E}_\theta[L(\delta(X),\theta)] \; .
+R(\theta,\delta) = \mathrm{E}_\theta[L(\delta(X),\theta)]
 $$
 
-Here $\mathrm{E}\_\theta$ averages over draws of $X$ with $\theta$ fixed. Let $\Pi$ be a [prior](/D/prior) on $\Theta$ with total probability one. Suppose the loss is also a random variable under the joint distribution of $\theta$ and $X$. The Bayes risk is the average risk over the prior:
+where $\mathrm{E}_\theta$ averages over [samples](/D/samp) of $X$ with $\theta$ fixed. Let $\Pi$ be a [prior distribution](/D/prior) on $\Theta$ with [total probability one](/D/pdf). Suppose, the loss is also a random variable](/D/rvar) under the [joint distribution](/D/dist-joint) of $\theta$ and $X$. The Bayes risk is then defined as the average risk over the prior:
 
 $$ \label{eq:bayes-risk}
-r(\delta)=\int_\Theta R(\theta,\delta)\,\Pi(\mathrm{d}\theta)
-=\mathrm{E}[L(\delta(X),\theta)] \; .
+r(\delta) = \int_\Theta R(\theta,\delta) \, \Pi(\mathrm{d}\theta) = \mathrm{E}[L(\delta(X),\theta)] \; .
 $$
 
-The last expectation averages over both $\theta$ and the data drawn given $\theta$. If the prior has density $\pi$, then
+The last [expectation](/D/mean) averages over both $\theta$ and the sampled data given $\theta$. If the [prior has density](/D/prior) $\pi$, then
 
 $$ \label{eq:bayes-risk-density}
-r(\delta)=\int_\Theta R(\theta,\delta)\pi(\theta)\,\mathrm{d}\theta \; .
+r(\delta) = \int_\Theta R(\theta,\delta) \pi(\theta) \, \mathrm{d}\theta \; .
 $$
 
-For a discrete prior, take the sum weighted by the prior probabilities. Both risks may be infinite. For an observed sample and a fixed action, [posterior expected loss](/D/post-loss) averages over the posterior distribution of $\theta$.
+For a [discrete prior](/D/rvar-disc), replace the integral by the sum weighted by the [prior mass function](/D/pmf).
