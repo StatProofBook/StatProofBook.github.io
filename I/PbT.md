@@ -110,6 +110,7 @@ title: "Proof by Topic"
 - [Decompositions of the variational free energy](/P/fren-dec)
 - [Derivation of Bayesian model averaging](/P/bma-der)
 - [Derivation of R² and adjusted R²](/P/rsq-der)
+- [Derivation of the Akaike information criterion](/P/aic-der)
 - [Derivation of the Bayesian information criterion](/P/bic-der)
 - [Derivation of the family evidence](/P/fe-der)
 - [Derivation of the group Bayes factor](/P/gbf-der)
@@ -649,3 +650,4 @@ title: "Proof by Topic"
 - [Weighted least squares for simple linear regression](/P/slr-wls)
 - [Weighted least squares for simple linear regression](/P/slr-wls2)
 - [Weighted least squares for the general linear model](/P/glm-wls)
+- [Wilks' theorem for nested regular models](/P/llr-wilks)
