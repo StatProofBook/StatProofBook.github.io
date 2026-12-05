@@ -63,7 +63,7 @@ $$
 $$ \label{eq:binbeta-mu1-mu2}
 \begin{split}
 \mu_1 &= \frac{n \alpha}{\alpha + \beta} \\
-\mu_2 &= \frac{n \alpha (n \alpha + \beta + n)}{(\alpha + \beta)(n \alpha + \beta + 1)}
+\mu_2 &= \frac{n \alpha (n \alpha + \beta + n)}{(\alpha + \beta)(\alpha + \beta + 1)}
 \end{split}
 $$
 
@@ -72,7 +72,7 @@ Thus, [matching the moments](/D/mome) requires us to solve the following equatio
 $$ \label{eq:binbeta-m1-m2}
 \begin{split}
 m_1 &= \frac{n \alpha}{\alpha + \beta} \\
-m_2 &= \frac{n \alpha (n \alpha + \beta + n)}{(\alpha + \beta)(n \alpha + \beta + 1)} \; .
+m_2 &= \frac{n \alpha (n \alpha + \beta + n)}{(\alpha + \beta)(\alpha + \beta + 1)} \; .
 \end{split}
 $$
 
