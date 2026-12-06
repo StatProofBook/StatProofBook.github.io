@@ -19,7 +19,7 @@ sources:
     url: "https://www.mdpi.com/1099-4300/26/11/959"
     doi: "10.3390/e26110959"
 
-proof_id: "P583"
+proof_id: "P615"
 shortcut: "gumbel-kl"
 username: "tendermainai-max"
 ---
