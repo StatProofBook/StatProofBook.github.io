@@ -9,6 +9,8 @@ title: "Definition by Topic"
 - [Akaike information criterion](/D/aic)
 - [Almost sure statements](/D/almost-sure)
 - [Alternative hypothesis](/D/h1)
+- [Autocorrelation](/D/acorr)
+- [Autocovariance](/D/acov)
 
 ### B
 
@@ -54,6 +56,7 @@ title: "Definition by Topic"
 - [Corresponding forward model](/D/cfm)
 - [Covariance](/D/cov)
 - [Covariance matrix](/D/covmat)
+- [Covariance stationarity](/D/ts-stat)
 - [Critical value](/D/cval)
 - [Cross-covariance matrix](/D/covmat-cross)
 - [Cross-entropy](/D/ent-cross)
@@ -315,6 +318,7 @@ title: "Definition by Topic"
 - [Univariate and multivariate random variable](/D/rvar-uni)
 - [Univariate Gaussian](/D/ug)
 - [Univariate Gaussian with known variance](/D/ugkv)
+- [Univariate time series](/D/ts)
 - [Univariate von Mises](/D/vm-data)
 
 ### V

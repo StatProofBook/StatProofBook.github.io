@@ -584,7 +584,7 @@ title: "Proof by Author"
 - [Brier scoring rule is strictly proper scoring rule](/P/bsr-spsr)
 - [The log probability scoring rule is a strictly proper scoring rule](/P/lpsr-spsr)
 
-### kjpetrykowski (11 proofs)
+### kjpetrykowski (12 proofs)
 
 - [Chi-squared distribution is a special case of gamma distribution](/P/chi2-gam)
 - [Conditional expectation and variance under Berkson error model in simple linear regression](/P/slrbem-meanvar)
@@ -597,6 +597,7 @@ title: "Proof by Author"
 - [Posterior predictive covariance and correlation of future Bernoulli observations based on observed binomial data](/P/bin-postpredcorr)
 - [Posterior predictive distribution of future data point based on observed Poisson data with exposures](/P/poissexp-postpred)
 - [Raw moments of the chi-squared distribution](/P/chi2-momraw)
+- [Symmetry of the autocovariance of a covariance-stationary time series](/P/acov-symm)
 
 ### leecrossley (4 proofs)
 

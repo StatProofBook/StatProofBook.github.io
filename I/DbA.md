@@ -264,12 +264,15 @@ title: "Definition by Author"
 - [Scoring rule](/D/sr)
 - [Strictly proper scoring rule](/D/spsr)
 
-### kjpetrykowski (12 definitions)
+### kjpetrykowski (16 definitions)
 
 - [Almost sure statements](/D/almost-sure)
+- [Autocorrelation](/D/acorr)
+- [Autocovariance](/D/acov)
 - [Bayesian credible set](/D/crs)
 - [Chi-squared distribution](/D/chi2)
 - [Convergence in probability](/D/conv-prob)
+- [Covariance stationarity](/D/ts-stat)
 - [Empirical cumulative distribution function](/D/ecdf)
 - [Indicator function and indicator random variable](/D/ind-fct)
 - [Loss function and squared error loss](/D/loss-fct)
@@ -278,6 +281,7 @@ title: "Definition by Author"
 - [Risk function and Bayes risk](/D/risk-fct)
 - [Sigma-algebra](/D/sig-alg)
 - [Simple random sampling without replacement](/D/samp-srs)
+- [Univariate time series](/D/ts)
 
 ### majapavlo (1 definition)
 

@@ -265,3 +265,7 @@ title: "Definition by Number"
 | D256 | probit | [Probit model](/D/probit) | 916daigo | 2026-12-12 |
 | D257 | mcmc | [Markov chain Monte Carlo](/D/mcmc) | aloctavodia | 2026-12-01 |
 | D258 | gs | [Gibbs sampling](/D/gs) | aloctavodia | 2026-12-01 |
+| D259 | ts | [Univariate time series](/D/ts) | kjpetrykowski | 2026-12-06 |
+| D260 | acov | [Autocovariance](/D/acov) | kjpetrykowski | 2026-12-06 |
+| D261 | ts-stat | [Covariance stationarity](/D/ts-stat) | kjpetrykowski | 2026-12-06 |
+| D262 | acorr | [Autocorrelation](/D/acorr) | kjpetrykowski | 2026-12-06 |

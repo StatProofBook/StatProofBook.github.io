@@ -976,6 +976,14 @@ title: "Table of Contents"
    1.9. Linear mixed model <br>
    &emsp;&ensp; 1.9.1. *[Definition](/D/lmm)* <br>
 
+   <p id="Time series models"></p>
+   1.10. Time series models <br>
+   &emsp;&ensp; 1.10.1. *[Univariate time series](/D/ts)* <br>
+   &emsp;&ensp; 1.10.2. *[Autocovariance](/D/acov)* <br>
+   &emsp;&ensp; 1.10.3. *[Covariance stationarity](/D/ts-stat)* <br>
+   &emsp;&ensp; 1.10.4. *[Autocorrelation](/D/acorr)* <br>
+   &emsp;&ensp; 1.10.5. **[Symmetry of the autocovariance](/P/acov-symm)** <br>
+
 2. <p id="Multivariate normal data">Multivariate normal data</p>
    
    <p id="Multivariate Gaussian"></p>

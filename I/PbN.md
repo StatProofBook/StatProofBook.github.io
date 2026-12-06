@@ -599,3 +599,4 @@ title: "Proof by Number"
 | P591 | vm-mode | [Mode of the von Mises distribution](/P/vm-mode) | fkaleo | 2026-11-30 |
 | P592 | mean-fpos | [Expected value of a finite-population order statistic](/P/mean-fpos) | ACR97 | 2026-11-30 |
 | P593 | arcsin-momraw | [Raw moments of the standard arcsine distribution](/P/arcsin-momraw) | saschascherpf-bot | 2026-12-01 |
+| P623 | acov-symm | [Symmetry of the autocovariance of a covariance-stationary time series](/P/acov-symm) | kjpetrykowski | 2026-12-06 |

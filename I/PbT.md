@@ -597,6 +597,7 @@ title: "Proof by Topic"
 - [Statistical test for intercept parameter in simple linear regression model](/P/slr-tint)
 - [Statistical test for slope parameter in simple linear regression model](/P/slr-tslo)
 - [Sums of squares for simple linear regression](/P/slr-sss)
+- [Symmetry of the autocovariance of a covariance-stationary time series](/P/acov-symm)
 - [Symmetry of the covariance](/P/cov-symm)
 - [Symmetry of the covariance matrix](/P/covmat-symm)
 

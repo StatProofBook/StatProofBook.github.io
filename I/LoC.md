@@ -795,6 +795,12 @@ Templates: **[Proof](/P/-temp-)** – *[Definition](/D/-temp-)*
 - **[Tikhonov regularization](/P/ridge-tikreg)**
 ### Linear mixed model
 - *[Definition](/D/lmm)*
+### Time series models
+- *[Univariate time series](/D/ts)*
+- *[Autocovariance](/D/acov)*
+- *[Covariance stationarity](/D/ts-stat)*
+- *[Autocorrelation](/D/acorr)*
+- **[Symmetry of the autocovariance](/P/acov-symm)**
 ## Multivariate normal data
 ### Multivariate Gaussian
 - *[Bivariate normally distributed data](/D/bvn-data)*
