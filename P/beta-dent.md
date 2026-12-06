@@ -11,11 +11,13 @@ topic: "Beta distribution"
 theorem: "Differential entropy"
 sources:
   - authors: "NIST Digital Library of Mathematical Functions"
+    year: 2026
     title: "Beta Function"
-    in: "Chapter 5, Gamma Function"
+    in: "Version 1.2.8, Chapter 5, Gamma Function"
     pages: "equation 5.12.1, accessed 2026-12-06"
     url: "https://dlmf.nist.gov/5.12.E1"
   - authors: "Wikipedia contributors"
+    year: 2026
     title: "Beta distribution"
     in: "Wikipedia"
     pages: "section on information quantities, accessed 2026-12-06"
