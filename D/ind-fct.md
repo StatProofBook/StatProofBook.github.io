@@ -36,4 +36,4 @@ $$ \label{eq:ind-fct}
 \end{cases}
 $$
 
-If $E$ is an [event](/D/reve) in a [probability space](/D/prob-spc), its indicator random variable $\mathbf{1}_E$ is 1, when $E$ occurs, and 0 otherwise. For a [real random variable](/D/rvar) $X$ and a threshold $x$, $\mathbf{1}_{\lbrace X \leq x \rbrace}$ indicates whether $X$ is at most $x$.
+If $E$ is an [event](/D/reve) in a [probability space](/D/prob-spc), its indicator random variable $\mathbf{1}\_E$ is 1, when $E$ occurs, and 0 otherwise. For a [real random variable](/D/rvar) $X$ and a threshold $x$, $\mathbf{1}\_{\lbrace X \leq x \rbrace}$ indicates whether $X$ is at most $x$.

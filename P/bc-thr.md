@@ -25,13 +25,13 @@ shortcut: "bc-thr"
 username: "kjpetrykowski"
 ---
 
-**Theorem:** Let $H\in\lbrace0,1\rbrace$ be an unknown state. Let $X$ denote the data and $x$ their observed value. Suppose the model gives a [posterior probability](/D/post) for state 1 after observing $x$. Write this probability as
+**Theorem:** Let $H\in\lbrace0,1\rbrace$ be an unknown state. Let $X$ denote [the data](/D/data) and $x$ their [observed value](/D/samp). Suppose the model gives a [posterior probability](/D/post) for state 1 after observing $x$:
 
 $$ \label{eq:posterior}
 q=\mathrm{Pr}(H=1\mid X=x) \; .
 $$
 
-Choose an action $a\in\lbrace0,1\rbrace$ as the predicted state. Let $c\_{\mathrm{FP}}>0$ be the cost of a false positive, predicting 1 when $H=0$, and $c\_{\mathrm{FN}}>0$ the cost of a false negative, predicting 0 when $H=1$. The costs are measured in the same units. Write $h$ for the true value of $H$. With zero cost for a correct decision, the [loss](/D/loss-fct) for predicting $a$ when the state is $h$ is
+Choose an action $a\in\lbrace0,1\rbrace$ as the predicted state. Let $c\_{\mathrm{FP}}>0$ be the cost of a false positive, predicting 1 when $H=0$, and $c\_{\mathrm{FN}}>0$ the cost of a false negative, predicting 0 when $H=1$. The costs are measured in the same units. Write $h$ for the true value of $H$. With zero cost for a correct decision, the [loss function](/D/loss-fct) for predicting $a$ when the state is $h$ is
 
 $$ \label{eq:loss}
 L(a,h)=
@@ -54,27 +54,27 @@ a_{\mathrm{min}}=
 $$
 
 
-**Proof:** The two posterior state probabilities are $q$ and $1-q$. Average each action's loss over these two states:
+**Proof:** The two [posterior state probabilities](/D/post) are $q$ and $1-q$. Average each action's [loss](/D/loss-fct) over these two states:
 
 $$ \label{eq:risks}
 \begin{split}
 \rho(1\mid x)
-&=c_{\mathrm{FP}}(1-q)+0\cdot q
+&=c_{\mathrm{FP}}\cdot(1-q)+0\cdot q
 =c_{\mathrm{FP}}(1-q),\\
 \rho(0\mid x)
-&=0\cdot(1-q)+c_{\mathrm{FN}}q
+&=0\cdot(1-q)+c_{\mathrm{FN}}\cdot q
 =c_{\mathrm{FN}}q \; .
 \end{split}
 $$
 
-Action 1 has the smaller expected loss precisely when
+Action 1 has the smaller [expected loss](/D/post-loss) precisely when
 
 $$ \label{eq:compare}
 \begin{split}
-\rho(1\mid x)<\rho(0\mid x)
-&\Leftrightarrow c_{\mathrm{FP}}(1-q)<c_{\mathrm{FN}}q\\
-&\Leftrightarrow c_{\mathrm{FP}}<(c_{\mathrm{FP}}+c_{\mathrm{FN}})q\\
-&\Leftrightarrow q>\frac{c_{\mathrm{FP}}}{c_{\mathrm{FP}}+c_{\mathrm{FN}}} \; .
+\rho(1\mid x)<\rho(0\mid x) \quad
+&\Leftrightarrow \quad c_{\mathrm{FP}}(1-q)<c_{\mathrm{FN}}q\\
+&\Leftrightarrow \quad c_{\mathrm{FP}}<(c_{\mathrm{FP}}+c_{\mathrm{FN}})q\\
+&\Leftrightarrow \quad q>\frac{c_{\mathrm{FP}}}{c_{\mathrm{FP}}+c_{\mathrm{FN}}} \; .
 \end{split}
 $$
 
@@ -87,4 +87,4 @@ r\rho(1\mid x)+(1-r)\rho(0\mid x)
 \geq\min\lbrace\rho(1\mid x),\rho(0\mid x)\rbrace \; .
 $$
 
-At a tie every such randomization is also optimal. Thus \eqref{eq:threshold} gives the required rule. A larger false-negative cost lowers the threshold for choosing state 1.
+Thus, at a tie, every such randomization is also optimal, such that \eqref{eq:threshold} gives the required rule. A larger false-negative cost lowers the threshold for choosing state 1 and a larger false-positive cost raises this threshold. 

@@ -25,14 +25,10 @@ shortcut: "ecdf-mompwc"
 username: "kjpetrykowski"
 ---
 
-**Theorem:** Let $X\_1,X\_2,\ldots$ be [independent and identically distributed](/D/iid) real random variables with common [cumulative distribution function](/D/cdf) $F(x)=\mathrm{Pr}(X\_i\leq x)$. For each $n\geq1$, the [empirical cumulative distribution function](/D/ecdf) at a threshold $x$ is the fraction of the first $n$ observations at most $x$. In the sum below the [indicator](/D/ind-fct) counts 1 when $X\_i\leq x$ and 0 otherwise:
 
-$$ \label{eq:ecdf-momcons-definition}
-F_n(x)=\frac{1}{n}\sum_{i=1}^n\mathbf{1}_{\lbrace X_i\leq x\rbrace},
-\qquad x\in\mathbb{R} \; .
-$$
+**Theorem:** Let $X\_1,X\_2,\ldots$ be [independent and identically distributed](/D/iid) real [random variables](/D/rvar) with common [cumulative distribution function](/D/cdf) $F(x)=\mathrm{Pr}(X\_i\leq x)$ and let $F_n(x)$ be the [empirical cumulative distribution function](/D/ecdf) for $n \geq 1$.
 
-For every fixed $x\in\mathbb{R}$,
+Then, for every fixed $x\in\mathbb{R}$,
 
 $$ \label{eq:ecdf-momcons-moments}
 \mathrm{E}[F_n(x)]=F(x),\qquad
@@ -45,12 +41,12 @@ $$ \label{eq:ecdf-momcons-bound}
 \begin{split}
 \mathrm{Pr}(|F_n(x)-F(x)|\geq\varepsilon)
 &\leq\frac{F(x)[1-F(x)]}{n\varepsilon^2}\\
-&\leq\frac{1}{4n\varepsilon^2}\longrightarrow0
+&\leq\frac{1}{4n\varepsilon^2} \to 0
 \quad(n\to\infty) \; .
 \end{split}
 $$
 
-Consequently, $F\_n(x)$ [converges in probability](/D/conv-prob) to $F(x)$ at each fixed $x$. No continuity assumption on $F$ is needed.
+Consequently, the empircal CDF $F\_n(x)$ [converges in probability](/D/conv-prob) to the true CDF $F(x)$ at each fixed $x$.
 
 
 **Proof:** Fix a threshold $x$ and write
@@ -65,11 +61,12 @@ $$ \label{eq:ecdf-momcons-indicator}
 \begin{split}
 \mathrm{E}(I_i)&=1\cdot F(x)+0\cdot[1-F(x)]=F(x),\\
 \mathrm{Var}(I_i)&=\mathrm{E}(I_i^2)-[\mathrm{E}(I_i)]^2\\
-&=F(x)-F(x)^2=F(x)[1-F(x)] \; .
+&=F(x)-F(x)^2\\
+&=F(x)[1-F(x)] \; .
 \end{split}
 $$
 
-By [linearity of expectation](/P/mean-lin),
+By [linearity of expectation](/P/mean-lin), we have
 
 $$ \label{eq:ecdf-momcons-mean}
 \begin{split}
@@ -79,7 +76,7 @@ $$ \label{eq:ecdf-momcons-mean}
 \end{split}
 $$
 
-The indicators are independent because each depends on a different independent observation. Their covariances are therefore zero. Applying the [two-variable variance-of-a-sum identity](/P/var-sum) repeatedly gives
+The indicator functions are independent, because each depends on a different independent observation $X\_1,X\_2,\ldots$; thus, their covariances are zero. Repeatedly applying the [two-variable variance-of-a-sum identity](/P/var-sum) gives
 
 $$ \label{eq:ecdf-momcons-variance}
 \begin{split}
@@ -90,9 +87,9 @@ $$ \label{eq:ecdf-momcons-variance}
 \end{split}
 $$
 
-If $F(x)=0$ or $F(x)=1$, each indicator equals $F(x)$ with probability one. Hence $F\_n(x)=F(x)$ with probability one, and the error probability in \eqref{eq:ecdf-momcons-bound} is zero for every $\varepsilon>0$. This proves the bound and convergence in these cases.
+If $F(x)=0$ or $F(x)=1$, each indicator equals $F(x)$ [with probability one](/D/almost-sure). Hence, $F\_n(x)=F(x)$ with probability one, and the error probability in \eqref{eq:ecdf-momcons-bound} is zero for every $\varepsilon>0$ when $n \to \infty$. This proves the bound and convergence in these cases.
 
-Otherwise, $0<F(x)<1$, so the standard deviation $\sigma\_n(x)=\sqrt{\mathrm{Var}[F\_n(x)]}$ is positive. For any $\varepsilon>0$, apply [Chebyshev's inequality](/P/cheb-ineq) with $k=\varepsilon/\sigma\_n(x)$, so that its threshold $k\sigma\_n(x)$ equals $\varepsilon$. Using the mean and variance just calculated gives
+Otherwise, $0<F(x)<1$. In this case, the [standard deviation](/D/std) $\sigma\_n(x)=\sqrt{\mathrm{Var}[F\_n(x)]}$ is positive. For any $\varepsilon>0$, apply [Chebyshev's inequality](/P/cheb-ineq) with $k=\varepsilon/\sigma\_n(x)$, so that its threshold $k\sigma\_n(x)$ equals $\varepsilon$. Using the mean and variance just calculated gives
 
 $$ \label{eq:chebyshev-substitution}
 \begin{split}
@@ -103,10 +100,10 @@ $$ \label{eq:chebyshev-substitution}
 \end{split}
 $$
 
-For every $q\in[0,1]$,
+For every $q\in[0,1]$, the following holds true:
 
 $$ \label{eq:bernoulli-variance-bound}
 q(1-q)=\frac14-\left(q-\frac12\right)^2\leq\frac14 \; .
 $$
 
-Substituting $q=F(x)$ gives the second bound in \eqref{eq:ecdf-momcons-bound}. For each fixed $x$ and every $\varepsilon>0$, this bound tends to zero as $n$ increases. Thus $F\_n(x)$ converges in probability to $F(x)$.
+Substituting $q=F(x)$ gives the second bound in \eqref{eq:ecdf-momcons-bound}. For each fixed $x$ and every $\varepsilon>0$, this bound tends to zero as $n \to \infty$. Thus, $F\_n(x)$ [converges in probability](/D/conv-prob) to $F(x)$.

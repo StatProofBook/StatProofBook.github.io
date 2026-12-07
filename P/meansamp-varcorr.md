@@ -25,30 +25,30 @@ shortcut: "meansamp-varcorr"
 username: "kjpetrykowski"
 ---
 
-**Theorem:** Let $y\_1,\ldots,y\_N$ be fixed real values attached to $N\geq2$ distinct population labels. Define the population mean and variance by
+
+**Theorem:** Let $y\_1,\ldots,y\_N$ be [fixed real values](/D/samp) attached to $N\geq2$ distinct population labels. Define the [population mean](/D/mean) and [variance](/D/var) by
 
 $$ \label{eq:srs-meanvar-population}
-\bar y_N=\frac{1}{N}\sum_{j=1}^N y_j,\qquad
+\bar y_N=\frac{1}{N}\sum_{j=1}^N y_j, \quad
 S_N^2=\frac{1}{N-1}\sum_{j=1}^N(y_j-\bar y_N)^2 \; .
 $$
 
-Draw a [simple random sample without replacement](/D/samp-srs) of $n$ labels, where $1\leq n\leq N$. Thus every subset of $n$ labels has the same probability. Let $S$ be the random selected subset, and define its [sample mean](/D/mean-samp) by
+Draw a [simple random sample without replacement](/D/samp-srs) of $n$ labels, where $1\leq n\leq N$. Let $S$ be the random selected subset and define its [sample mean](/D/mean-samp) by
 
 $$ \label{eq:sample-mean}
 \bar Y_S=\frac{1}{n}\sum_{j\in S}y_j \; .
 $$
 
-Then
+Then, the expectation of sample mean and variance are
 
 $$ \label{eq:srs-meanvar-result}
-\mathrm{E}(\bar Y_S)=\bar y_N,\qquad
+\mathrm{E}(\bar Y_S)=\bar y_N
+\quad \text{and} \quad
 \mathrm{Var}(\bar Y_S)=\left(1-\frac{n}{N}\right)\frac{S_N^2}{n} \; .
 $$
 
 
-**Proof:** The population values are fixed; only the selected labels are random. Different labels can have the same value. Generate a uniformly random permutation $(J\_1,\ldots,J\_N)$ of the labels and select its first $n$ positions.
-
-For any specified subset $s$ of $n$ labels, its members can occupy the first $n$ positions in $n!$ orders. The remaining labels can occupy the other positions in $(N-n)!$ orders. Hence
+**Proof:** The population values are fixed; only the selected labels are random; different labels can have the same value. Generate a uniformly random permutation $(J\_1,\ldots,J\_N)$ of the labels and select its first $n$ positions. For any specified subset $s$ of $n$ labels, its members can occupy the first $n$ positions in $n!$ orders. The remaining labels can occupy the other positions in $(N-n)!$ orders. Hence,
 
 $$ \label{eq:subset-probability}
 \mathrm{Pr}(S=s)
@@ -56,13 +56,13 @@ $$ \label{eq:subset-probability}
 =\frac{1}{\binom{N}{n}} \; .
 $$
 
-This produces the required sampling design. Put $Y\_i=y\_{J\_i}$, so
+This produces the required sampling design. Let $Y\_i=y\_{J\_i}$. Then,
 
 $$ \label{eq:ordered-sample-mean}
 \bar Y_S=\frac{1}{n}\sum_{i=1}^nY_i \; .
 $$
 
-At each position, every label has probability $1/N$. Thus
+At each position, every label has [probability](/D/prob) $1/N$. Thus,
 
 $$ \label{eq:srs-meanvar-one-draw}
 \begin{split}
@@ -72,14 +72,14 @@ $$ \label{eq:srs-meanvar-one-draw}
 \end{split}
 $$
 
-For two different positions $i,\ell$, the first label is uniform over $N$ labels. Given that label, the second is uniform over the remaining $N-1$. Each ordered pair of distinct labels therefore has probability $(1/N)[1/(N-1)]$. Write $z\_j=y\_j-\bar y\_N$. Since the deviations from the population mean sum to zero,
+For two different positions $i,\ell$, the first label is uniform over $N$ labels. Given that label, the second is uniform over the remaining $N-1$. Each ordered pair of distinct labels therefore has probability $(1/N)\cdot(1/(N-1))$. Write $z\_j=y\_j-\bar y\_N$. Since deviations from the population mean sum to zero,
 
 $$ \label{eq:deviations}
-\sum_{j=1}^Nz_j=0,\qquad
+\sum_{j=1}^Nz_j=0, \quad
 \sum_{j=1}^Nz_j^2=(N-1)S_N^2 \; .
 $$
 
-The [covariance](/D/cov) of the two draws is therefore
+The [covariance](/D/cov) of the two samples is therefore
 
 $$ \label{eq:srs-meanvar-covariance}
 \begin{split}
@@ -91,16 +91,16 @@ $$ \label{eq:srs-meanvar-covariance}
 \end{split}
 $$
 
-In the second line we expanded the square of $\sum\_jz\_j$ and removed the diagonal terms $z\_j^2$. The covariance is nonpositive, and it is strictly negative unless all population values are equal.
+In the second line we expanded the square of $\sum\_jz\_j$ and removed the diagonal terms $z\_j^2$. The covariance is non-positive and strictly negative, unless all population values are equal.
 
-[Linearity of expectation](/P/mean-lin) gives the sample-mean expectation:
+Applying the [linearity of expectation](/P/mean-lin) to \eqref{eq:ordered-sample-mean} gives the sample-mean expectation:
 
 $$ \label{eq:sample-mean-expectation}
 \mathrm{E}(\bar Y_S)=\frac{1}{n}\sum_{i=1}^n\mathrm{E}(Y_i)
 =\frac{n\bar y_N}{n}=\bar y_N \; .
 $$
 
-For the variance, apply the [two-variable variance-of-a-sum identity](/P/var-sum) repeatedly. There are $n$ variance terms and $n(n-1)$ ordered covariance terms:
+For the variance, repeatedly apply the [two-variable variance-of-a-sum identity](/P/var-sum). There are $n$ variance terms and $n(n-1)$ ordered covariance terms:
 
 $$ \label{eq:srs-meanvar-expand}
 \begin{split}
@@ -115,4 +115,4 @@ $$ \label{eq:srs-meanvar-expand}
 \end{split}
 $$
 
-For $n=N$, the sample contains the entire population and the variance is zero. For $n=1$, there are no covariance terms, and the formula gives the variance of one draw. The denominator in the definition of $S\_N^2$ is $N-1$; the stated correction uses that convention.
+For $n=N$, the sample contains the entire population and the [variance is zero](/P/var-const). For $n=1$, there are no covariance terms and the formula gives the variance of a single observation.

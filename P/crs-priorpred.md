@@ -25,16 +25,17 @@ shortcut: "crs-priorpred"
 username: "kjpetrykowski"
 ---
 
-**Theorem:** Draw the parameter $\theta$ from the [prior distribution](/D/prior) $\Pi$ of total probability one. Given the drawn value $\theta=\vartheta$, draw the data $X$ from $P\_\vartheta$. For each possible observation $x$, a procedure returns a set $C(x)$ of parameter values. Assume membership is measurable in the parameter and the data together, so we can assign a probability to the event that the set covers the parameter, $\theta\in C(X)$.
+
+**Theorem:** Let $\theta$ be the realization of a [parameter value](/D/para) from the [prior distribution](/D/prior) $\Pi$. Given the value $\theta=\vartheta$, [sample](/D/samp) the [data](/D/data) $X$ from $P\_\vartheta$. For each possible observation $x$, a procedure returns a set $C(x)$ of parameter values. Assume membership is [measurable](/D/meas-fct) in the parameter and the data together, so we can assign a [probability to the event](/D/prob) that the set covers the parameter, $\theta\in C(X)$.
 
 Fix $0<\alpha<1$. Suppose the procedure returns a [credible set](/D/crs) with [posterior probability](/D/post) exactly $1-\alpha$ [with probability one](/D/almost-sure), meaning that the exceptional data values together have probability zero under the [prior predictive distribution](/D/prior-pred) of $X$:
 
 $$ \label{eq:posterior}
 \mathrm{Pr}(\theta\in C(X)\mid X)=1-\alpha
-\quad\text{with probability one} \; .
+\quad \text{with probability one} \; .
 $$
 
-Then the joint probability of coverage is
+Then, the joint probability of coverage is
 
 $$ \label{eq:result}
 \mathrm{Pr}(\theta\in C(X))=1-\alpha \; .
@@ -43,7 +44,7 @@ $$
 For a fixed parameter value $\vartheta$, write the coverage over repeated draws of $X$ as
 
 $$ \label{eq:fixed-coverage}
-c(\vartheta)=P_\vartheta\lbrace\vartheta\in C(X)\rbrace \; .
+c(\vartheta)=P_\vartheta\left(\vartheta\in C(X)\right) \; .
 $$
 
 Individual values of $c(\vartheta)$ may differ from $1-\alpha$. Their average over the prior satisfies
@@ -68,7 +69,7 @@ $$ \label{eq:indicator-mean}
 \quad\text{with probability one} \; .
 $$
 
-By the [law of total expectation](/P/mean-tot),
+By the [law of total expectation](/P/mean-tot), we have
 
 $$ \label{eq:data-first}
 \begin{split}
@@ -79,7 +80,7 @@ $$ \label{eq:data-first}
 \end{split}
 $$
 
-Now condition on the parameter. Given $\theta=\vartheta$, the data have distribution $P\_\vartheta$, so the conditional expectation of $I$ is $c(\vartheta)$ except on a set of parameter values of prior probability zero:
+Now condition on the parameter. Given $\theta=\vartheta$, the data have distribution $P\_\vartheta$, so the conditional expectation of $I$ is $c(\vartheta)$, except on a set of parameter values of prior probability zero:
 
 $$ \label{eq:conditional-coverage}
 \mathrm{E}(I\mid\theta=\vartheta)
@@ -87,7 +88,7 @@ $$ \label{eq:conditional-coverage}
 =c(\vartheta) \; .
 $$
 
-Average over $\vartheta$ using the prior weights $\Pi(\mathrm{d}\vartheta)$. For a discrete prior this gives a weighted sum, and for a prior with density $\pi$ the weight is $\pi(\vartheta)\,\mathrm{d}\vartheta$:
+Average over $\vartheta$ using the prior weights $\Pi(\mathrm{d}\vartheta)$. For the [prior distribution](/D/prior) of a [discrete random variable](/D/rvar-disc), this gives a weighted sum, and for a [prior density](/D/pdf) $\pi$, the weight is $\pi(\vartheta)\,\mathrm{d}\vartheta$:
 
 $$ \label{eq:parameter-first}
 \mathrm{E}(I)
@@ -95,4 +96,4 @@ $$ \label{eq:parameter-first}
 =\int c(\vartheta)\,\Pi(\mathrm{d}\vartheta) \; .
 $$
 
-Both \eqref{eq:data-first} and \eqref{eq:parameter-first} equal $\mathrm{E}(I)$, which gives \eqref{eq:averaged-coverage}. If the posterior probability in \eqref{eq:posterior} is only known to be at least $1-\alpha$ with probability one, the same averaging gives joint coverage of at least $1-\alpha$.
+Both, \eqref{eq:data-first} and \eqref{eq:parameter-first}, equal $\mathrm{E}(I)$, which gives \eqref{eq:averaged-coverage}. If the posterior probability in \eqref{eq:posterior} is only known to be at least $1-\alpha$ with probability one, the same averaging gives joint coverage of at least $1-\alpha$.

@@ -587,5 +587,5 @@ title: "Proof by Number"
 | P579 | beta-mle | [Maximum likelihood estimation for beta-distributed data](/P/beta-mle) | AtticKnight | 2026-11-23 |
 | P580 | bin-norm | [Normal approximation to the binomial distribution](/P/bin-norm) | AtticKnight | 2026-11-23 |
 | P581 | clt-iid | [Central limit theorem for independent and identically distributed observations](/P/clt-iid) | AtticKnight | 2026-11-25 |
-| P581 | slrbem-popls | [Population least squares under the Berkson error model in simple linear regression](/P/slrbem-popls) | kjpetrykowski | 2026-11-24 |
 | P582 | corrsamp-fisher | [Fisher transformation of the sample correlation coefficient](/P/corrsamp-fisher) | AtticKnight | 2026-11-25 |
+| P583 | slrbem-popls | [Population least squares under the Berkson error model in simple linear regression](/P/slrbem-popls) | kjpetrykowski | 2026-11-24 |

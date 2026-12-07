@@ -25,20 +25,14 @@ shortcut: "poissexp-postpred"
 username: "kjpetrykowski"
 ---
 
+
 **Theorem:** For fixed observed [Poisson data with known exposures](/D/poissexp) $y$, suppose the event rate $\lambda$ has [posterior distribution](/D/post)
 
 $$ \label{eq:posterior}
-\lambda\mid y\sim\mathrm{Gam}(a,b),\qquad a,b>0 \; .
+\lambda \mid y \sim \mathrm{Gam}(a,b), \quad a,b>0 \; .
 $$
 
-Here $a$ is the shape and $b$ is the rate, so the corresponding scale is $1/b$. Writing $\Gamma$ for the [gamma function](/D/gam), the [gamma density](/D/gam) is
-
-$$ \label{eq:poiss-postpred-gamma}
-p(\lambda\mid y)=\frac{b^a}{\Gamma(a)}\lambda^{a-1}e^{-b\lambda},
-\qquad\lambda>0 \; .
-$$
-
-Let $t>0$ be a known future exposure. The event rate $\lambda$ is measured per unit exposure, so $t\lambda$ is a mean count and $b$ has the same units as $t$. We treat all known exposures as fixed and omit them from the conditioning notation. Given $\lambda$, assume a future count $Y$ is independent of the observed data and has distribution $\mathrm{Poiss}(t\lambda)$. For $k=0,1,2,\ldots$, its [posterior predictive mass function](/D/post-pred) is
+Let $t>0$ be a known future exposure. The event rate $\lambda$ is measured per unit exposure, so $t\lambda$ is a mean count and $b$ has the same units as $t$. Given $\lambda$, assume a future count $Y$ is [independent](/D/ind) of the [observed data](/D/data) $y$ and [has distribution](/D/poissexp) $\mathrm{Poiss}(t\lambda)$. For $k \in \mathbb{N}_0$, its [posterior predictive mass function](/D/post-pred) is
 
 $$ \label{eq:poiss-postpred-pmf}
 \mathrm{Pr}(Y=k\mid y)
@@ -47,15 +41,21 @@ $$ \label{eq:poiss-postpred-pmf}
   \left(\frac{t}{b+t}\right)^k \; .
 $$
 
-This is the negative binomial mass function with shape $a$ (any positive real number). Here $p=b/(b+t)$ is the probability parameter, so the two powers in \eqref{eq:poiss-postpred-pmf} are $p^a$ and $(1-p)^k$. The predictive mean and variance are
+This is the [negative binomial mass function](/P/negbin-pmf) with shape $a$ and probability $p=b/(b+t)$, so the two powers in \eqref{eq:poiss-postpred-pmf} are $p^a$ and $(1-p)^k$. The predictive [mean](/D/mean) and [variance](/D/var) are
 
 $$ \label{eq:poiss-postpred-moments}
-\mathrm{E}(Y\mid y)=\frac{at}{b},\qquad
+\mathrm{E}(Y\mid y)=\frac{at}{b}, \quad
 \mathrm{Var}(Y\mid y)=\frac{at}{b}+\frac{at^2}{b^2} \; .
 $$
 
 
-**Proof:** Multiply the [conditional Poisson mass function](/P/poiss-pmf) by the posterior gamma density and integrate over the unknown rate:
+**Proof:** In the gamma distribution, [$a$ is the shape and $b$ is the rate](/D/gam), so the [corresponding scale](/D/para-scal) is $1/b$. Writing $\Gamma$ for the [gamma function](/D/gam), the [gamma density](/P/gam-pdf) is
+
+$$ \label{eq:poiss-postpred-gamma}
+p(\lambda\mid y)=\frac{b^a}{\Gamma(a)}\lambda^{a-1}e^{-b\lambda}, \quad \lambda>0 \; .
+$$
+
+Multiply the [conditional Poisson mass function](/P/poiss-pmf) by the posterior gamma density and integrate over the unknown rate:
 
 $$ \label{eq:poiss-postpred-integral}
 \begin{split}
@@ -73,11 +73,9 @@ $$
 For positive $s,c$, substitute $u=c\lambda$. Then $\lambda=u/c$ and $\mathrm{d}\lambda=\mathrm{d}u/c$, so the [gamma integral](/D/gam) gives
 
 $$ \label{eq:poiss-postpred-gamma-integral}
-\begin{split}
 \int_0^\infty\lambda^{s-1}e^{-c\lambda}\,\mathrm{d}\lambda
-&=\frac{1}{c^s}\int_0^\infty u^{s-1}e^{-u}\,\mathrm{d}u\\
-&=\frac{\Gamma(s)}{c^s} \; .
-\end{split}
+=\frac{1}{c^s}\int_0^\infty u^{s-1}e^{-u}\,\mathrm{d}u
+=\frac{\Gamma(s)}{c^s} \; .
 $$
 
 Apply this with $s=a+k$ and $c=b+t$:
@@ -92,7 +90,7 @@ $$ \label{eq:poiss-postpred-integral-dev}
 \end{split}
 $$
 
-To see why the probabilities sum to one, sum over $k$ in \eqref{eq:poiss-postpred-integral}. All terms are nonnegative, so we can interchange the sum and integral:
+To see why the probabilities sum to one, take the sum over $k$ of the left-hand side in \eqref{eq:poiss-postpred-integral}. All terms are non-negative, so we can interchange sum and integral:
 
 $$ \label{eq:normalization}
 \begin{split}
@@ -104,7 +102,7 @@ $$ \label{eq:normalization}
 \end{split}
 $$
 
-For the predictive moments, first calculate the posterior moments of $\lambda$. Multiplication by $\lambda^r$ and \eqref{eq:poiss-postpred-gamma-integral} give
+For the predictive moments, first calculate the [posterior moments](/D/mom-raw) of $\lambda$. Multiplication by $\lambda^r$ and application of \eqref{eq:poiss-postpred-gamma-integral} give
 
 $$ \label{eq:poiss-postpred-rate-moments}
 \begin{split}
@@ -115,7 +113,7 @@ $$ \label{eq:poiss-postpred-rate-moments}
 \end{split}
 $$
 
-Using $\Gamma(a+1)=a\Gamma(a)$ and $\Gamma(a+2)=(a+1)a\Gamma(a)$,
+Using $\Gamma(a+1)=a\Gamma(a)$ and $\Gamma(a+2)=(a+1)a\Gamma(a)$, we obtain:
 
 $$ \label{eq:gamma-moments-expanded}
 \begin{split}
@@ -129,7 +127,7 @@ $$ \label{eq:gamma-moments-expanded}
 \end{split}
 $$
 
-The [conditional Poisson mean](/P/poiss-mean) and [variance](/P/poiss-var) both equal $t\lambda$. By the [second-moment identity](/P/var-mean), the conditional second moment is $t\lambda+t^2\lambda^2$. Averaging this nonnegative quantity over the posterior gives
+The [conditional Poisson mean](/P/poiss-mean) and [variance](/P/poiss-var) both equal $t\lambda$. By the [second-moment identity](/P/var-mean), the conditional second moment is $t\lambda+t^2\lambda^2$. Averaging this non-negative quantity over the posterior gives
 
 $$ \label{eq:poiss-postpred-second-moment}
 \begin{split}
@@ -139,19 +137,19 @@ $$ \label{eq:poiss-postpred-second-moment}
 \end{split}
 $$
 
-The predictive variance is therefore finite. Apply the [law of total expectation](/P/mean-tot) and the [law of total variance](/P/var-tot):
+Thus, the predictive variance is finite. Apply the [law of total expectation](/P/mean-tot) and the [law of total variance](/P/var-tot):
 
 $$ \label{eq:poiss-postpred-total-variance}
 \begin{split}
 \mathrm{E}(Y\mid y)
-&=\mathrm{E}[\mathrm{E}(Y\mid\lambda,y)\mid y]
-=t\,\mathrm{E}(\lambda\mid y)=\frac{at}{b},\\
+&=\mathrm{E}[\mathrm{E}(Y\mid\lambda,y)\mid y]\\
+&=t\,\mathrm{E}(\lambda\mid y)\\
+&=\frac{at}{b},\\
 \mathrm{Var}(Y\mid y)
-&=\mathrm{E}[\mathrm{Var}(Y\mid\lambda,y)\mid y]\\
-&\quad+\mathrm{Var}[\mathrm{E}(Y\mid\lambda,y)\mid y]\\
+&=\mathrm{E}[\mathrm{Var}(Y\mid\lambda,y)\mid y]+\mathrm{Var}[\mathrm{E}(Y\mid\lambda,y)\mid y]\\
 &=t\,\mathrm{E}(\lambda\mid y)+t^2\mathrm{Var}(\lambda\mid y)\\
 &=\frac{at}{b}+\frac{at^2}{b^2} \; .
 \end{split}
 $$
 
-The extra variance term $at^2/b^2$ comes from uncertainty about the event rate $\lambda$.
+Here, the extra variance term $at^2/b^2$ comes from uncertainty about the event rate $\lambda$.

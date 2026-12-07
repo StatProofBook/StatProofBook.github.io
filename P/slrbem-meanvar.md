@@ -25,7 +25,8 @@ shortcut: "slrbem-meanvar"
 username: "kjpetrykowski"
 ---
 
-**Theorem:** Let $W$ be the assigned exposure, $U$ the difference between true and assigned exposure, and $\varepsilon$ the outcome noise. Assume that $W,U,\varepsilon$ are mutually [independent](/D/ind) and have finite variances. The assigned exposure may be constant. Let the errors have means and variances
+
+**Theorem:** Let $W$ be the assigned exposure, $U$ the difference between true and assigned exposure, and $\varepsilon$ the outcome [noise](/D/slr). Assume that $W,U,\varepsilon$ are mutually [independent](/D/ind) and have finite variances. Let the [errors](/D/slr) have [means](/D/means) and [variances](/D/var)
 
 $$ \label{eq:assumptions}
 \begin{gathered}
@@ -35,32 +36,35 @@ $$ \label{eq:assumptions}
 \end{gathered}
 $$
 
-For fixed real numbers $\alpha,\beta$, define the true exposure $X$ and outcome $Y$ by the Berkson error model:
+For fixed real numbers $\alpha,\beta$, define the true exposure $X$ and outcome $Y$ by the [Berkson error model](/D/slr-bem):
 
 $$ \label{eq:model}
-X=W+U,\qquad Y=\alpha+\beta X+\varepsilon \; .
+X=W+U, \quad
+Y=\alpha+\beta X+\varepsilon \; .
 $$
 
-Here true exposure varies around the assigned value. In a classical measurement error model, the recorded exposure varies around the true value. The following conditional mean and variance hold [with probability one](/D/almost-sure) under the distribution of $W$. Any exceptional exposure values together have probability zero.
+Then, the following conditional mean and variance hold [with probability one](/D/almost-sure) under the [distribution](/D/dist) of $W$. Any exceptional exposure values together have probability zero.
 
 $$ \label{eq:conditional}
-\mathrm{E}(Y\mid W)=\alpha+\beta W,\qquad
+\mathrm{E}(Y\mid W)=\alpha+\beta W, \quad
 \mathrm{Var}(Y\mid W)=\beta^2\tau^2+\sigma^2 \; .
 $$
+
 
 **Proof:** Substitute $X=W+U$ into the outcome equation. Write $V=\beta U+\varepsilon$ for the combined error:
 
 $$ \label{eq:substitute}
-Y=\alpha+\beta W+V,\qquad V=\beta U+\varepsilon \; .
+Y=\alpha+\beta W+V, \quad
+V=\beta U+\varepsilon \; .
 $$
 
-Mutual independence implies that the pair $(U,\varepsilon)$, and therefore $V$, is independent of $W$. By [linearity of expectation](/P/mean-lin),
+[Mutual independence](/D/ind) implies that the pair $(U,\varepsilon)$, and therefore $V$, is independent of $W$. Using the [linearity of expectation](/P/mean-lin), we obtain
 
 $$ \label{eq:error-mean}
 \mathrm{E}(V)=\beta\mathrm{E}(U)+\mathrm{E}(\varepsilon)=0 \; .
 $$
 
-Independence of $U$ and $\varepsilon$ gives zero covariance. Thus the [variance-of-a-sum formula](/P/var-sum) yields
+$U$ and $\varepsilon$ are [independent](/D/ind), so have [zero covariance](/P/cov-ind). Thus, the [variance-of-a-sum formula](/P/var-sum) yields
 
 $$ \label{eq:error-variance}
 \begin{split}
@@ -84,8 +88,3 @@ $$ \label{eq:variance}
 \mathrm{Var}(Y\mid W)=\mathrm{Var}(V\mid W)
 =\mathrm{Var}(V)=\beta^2\tau^2+\sigma^2 \; .
 $$
-
-These two identities prove \eqref{eq:conditional}. They use independence and the first two error moments and hold also for nonnormal errors.
-
-<span id="mjx-eqn-eq:least-squares"></span>
-The [population least-squares proof](/P/slrbem-popls) explains why the minimizing line has a unique slope when $\mathrm{Var}(W)>0$.

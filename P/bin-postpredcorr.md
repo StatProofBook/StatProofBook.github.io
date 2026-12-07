@@ -25,13 +25,14 @@ shortcut: "bin-postpredcorr"
 username: "kjpetrykowski"
 ---
 
+
 **Theorem:** For fixed observed [binomial data](/D/bin-data) $x$, suppose the [posterior distribution](/D/post) of the success probability $\theta$ is a beta distribution with shape parameters $\alpha$ and $\beta$:
 
 $$ \label{eq:posterior}
-\theta\mid x\sim\mathrm{Bet}(\alpha,\beta),\qquad \alpha,\beta>0 \; .
+\theta\mid x\sim\mathrm{Bet}(\alpha,\beta), \quad \alpha,\beta>0 \; .
 $$
 
-Let the future observations $Y\_1,Y\_2$ be [conditionally independent](/D/ind-cond) given $\theta$ and $x$, each with a [Bernoulli distribution](/D/bern) of success probability $\theta$. Both observations use the same random parameter. Then
+Let the future observations $Y\_1,Y\_2$ be [conditionally independent](/D/ind-cond) given $\theta$ and $x$, each following a [Bernoulli distribution](/D/bern) with success probability $\theta$. Then,
 
 $$ \label{eq:bern-postpredcorr-result}
 \begin{split}
@@ -41,11 +42,10 @@ $$ \label{eq:bern-postpredcorr-result}
 $$
 
 
-**Proof:** Throughout the proof, $x$ is fixed. Write $\mathrm{B}(u,v)$ for the beta function. It supplies the normalizing constant in the [beta density](/D/beta):
+**Proof:** Throughout the proof, $x$ is fixed. Write $\mathrm{B}(u,v)$ for the beta function. It supplies the normalizing constant in the [beta density](/P/beta-pdf):
 
 $$ \label{eq:bern-postpredcorr-beta}
-p(\theta\mid x)=\frac{\theta^{\alpha-1}(1-\theta)^{\beta-1}}{\mathrm{B}(\alpha,\beta)},
-\qquad0<\theta<1 \; .
+p(\theta\mid x)=\frac{\theta^{\alpha-1}(1-\theta)^{\beta-1}}{\mathrm{B}(\alpha,\beta)}, \quad 0<\theta<1 \; .
 $$
 
 To calculate the first two moments, multiply this density by $\theta^r$ for $r=1,2$ and integrate. Combining the powers of $\theta$ gives the [defining beta integral](/D/beta) with first argument $\alpha+r$ and second argument $\beta$:
@@ -96,7 +96,7 @@ $$ \label{eq:bern-postpredcorr-beta-var}
 \end{split}
 $$
 
-These are the usual [beta mean](/P/beta-mean) and [beta variance](/P/beta-var). A Bernoulli variable of success probability $\theta$ [has mean](/P/bern-mean) $\theta$. For $j=1,2$, the [law of total expectation](/P/mean-tot) gives
+These are the usual [beta mean](/P/beta-mean) and [beta variance](/P/beta-var). A Bernoulli variable of success probability $\theta$ [has mean](/P/bern-mean) $\theta$. Thus, for $j=1,2$, the [law of total expectation](/P/mean-tot) gives
 
 $$ \label{eq:bern-postpredcorr-future-mean}
 \begin{split}
@@ -106,13 +106,13 @@ $$ \label{eq:bern-postpredcorr-future-mean}
 \end{split}
 $$
 
-The product $Y\_1Y\_2$ is one exactly when both observations are one. [Conditional independence](/D/ind-cond) therefore gives
+The product $Y\_1Y\_2$ is one, exactly when both observations are one. [Conditional independence](/D/ind-cond) therefore gives
 
 $$ \label{eq:bern-postpredcorr-conditional-product}
 \begin{split}
 \mathrm{E}(Y_1Y_2\mid\theta,x)
 &=\mathrm{Pr}(Y_1=1,Y_2=1\mid\theta,x)\\
-&=\mathrm{Pr}(Y_1=1\mid\theta,x)\mathrm{Pr}(Y_2=1\mid\theta,x)\\
+&=\mathrm{Pr}(Y_1=1\mid\theta,x)\,\mathrm{Pr}(Y_2=1\mid\theta,x)\\
 &=\theta^2 \; .
 \end{split}
 $$
@@ -130,7 +130,7 @@ $$ \label{eq:bern-postpredcorr-covariance}
 \end{split}
 $$
 
-Each $Y\_j$ is zero or one, so $Y\_j^2=Y\_j$. Put $q=\alpha/(\alpha+\beta)$. Its predictive variance is
+Each $Y\_j$ is zero or one, so $Y\_j^2=Y\_j$. Let $q=\alpha/(\alpha+\beta)$. Then, the predictive variance of $Y\_j$ is
 
 $$ \label{eq:bern-postpredcorr-future-variance}
 \mathrm{Var}(Y_j\mid x)=q-q^2
@@ -138,16 +138,16 @@ $$ \label{eq:bern-postpredcorr-future-variance}
 =\frac{\alpha\beta}{(\alpha+\beta)^2} \; .
 $$
 
-Both variances are positive because $\alpha,\beta>0$. The [definition of conditional correlation](/D/corr-cond) now gives
+Both variances are positive, because $\alpha,\beta>0$. The [definition of conditional correlation](/D/corr-cond) now gives
 
 $$ \label{eq:predictive-correlation}
 \begin{split}
 \mathrm{Corr}(Y_1,Y_2\mid x)
 &=\frac{\mathrm{Cov}(Y_1,Y_2\mid x)}
  {\sqrt{\mathrm{Var}(Y_1\mid x)\mathrm{Var}(Y_2\mid x)}}\\
-&=\frac{\alpha\beta/[(\alpha+\beta)^2(\alpha+\beta+1)]}{\alpha\beta/(\alpha+\beta)^2}
-=\frac{1}{\alpha+\beta+1} \; .
+&=\frac{\alpha\beta/[(\alpha+\beta)^2(\alpha+\beta+1)]}{\alpha\beta/(\alpha+\beta)^2}\\
+&=\frac{1}{\alpha+\beta+1} \; .
 \end{split}
 $$
 
-The observations are independent when their shared parameter is given. Averaging over uncertainty about that parameter makes their predictive covariance positive.
+Given the shared parameter $\theta$, the observations are independent. Averaging over the uncertainty about that parameter makes their predictive covariance positive.
