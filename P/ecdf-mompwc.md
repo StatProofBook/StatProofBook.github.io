@@ -31,7 +31,7 @@ username: "kjpetrykowski"
 Then, for every fixed $x\in\mathbb{R}$,
 
 $$ \label{eq:ecdf-momcons-moments}
-\mathrm{E}[F_n(x)]=F(x),\qquad
+\mathrm{E}[F_n(x)]=F(x), \quad
 \mathrm{Var}[F_n(x)]=\frac{F(x)[1-F(x)]}{n} \; .
 $$
 
@@ -72,7 +72,8 @@ $$ \label{eq:ecdf-momcons-mean}
 \begin{split}
 \mathrm{E}[F_n(x)]
 &=\frac{1}{n}\sum_{i=1}^n\mathrm{E}(I_i)\\
-&=\frac{nF(x)}{n}=F(x) \; .
+&=\frac{nF(x)}{n}\\
+&=F(x) \; .
 \end{split}
 $$
 
@@ -82,8 +83,8 @@ $$ \label{eq:ecdf-momcons-variance}
 \begin{split}
 \mathrm{Var}[F_n(x)]
 &=\frac{1}{n^2}\sum_{i=1}^n\mathrm{Var}(I_i)\\
-&=\frac{nF(x)[1-F(x)]}{n^2}
-=\frac{F(x)[1-F(x)]}{n} \; .
+&=\frac{nF(x)[1-F(x)]}{n^2}\\
+&=\frac{F(x)[1-F(x)]}{n} \; .
 \end{split}
 $$
 

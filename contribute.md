@@ -5,40 +5,36 @@ permalink: /contribute/
 ---
 
 
-Everyone can contribute to **The Book of Statistical Proofs**! Depending on your mathematical knowledge, your computer science skills and the time you are willing to invest, there are three different levels of contributing to the project, with contribution intensity increasing from first to last level.
+Everyone can contribute to **The Book of Statistical Proofs**! For submitting content to the project, you need [LaTeX](https://en.wikipedia.org/wiki/LaTeX) and [Markdown](https://en.wikipedia.org/wiki/Markdown) processing software and a [GitHub account](https://github.com/).
 
-*Quick Access:* [GitHub Repository](https://github.com/StatProofBook/StatProofBook.github.io) – [Repository Wiki](https://github.com/StatProofBook/StatProofBook.github.io/wiki) – [Proof Template](https://raw.githubusercontent.com/StatProofBook/StatProofBook.github.io/master/P/-temp-.md) – [Definition Template](https://raw.githubusercontent.com/StatProofBook/StatProofBook.github.io/master/D/-temp-.md) – [Template Guidelines](https://github.com/StatProofBook/StatProofBook.github.io/wiki/Template-Files) – [Table of Contents](/I/ToC) – [Wanted Theorems](https://docs.google.com/spreadsheets/d/1MIqVvAgcQL72HCPZ9KDaCZXZRVxBhkrEiLX1Dr7p4Kg/edit?usp=sharing) – [Wanted Definitions](https://docs.google.com/spreadsheets/d/1jH173bODx8C1Hj8xhPNJDs4oLs00GsSbNC9BpwtZsoQ/edit?usp=sharing) – [Proofs without Source](/I/PwS) – [Definitions without Source](/I/DwS) – [Dead Links](https://github.com/StatProofBook/StatProofBookTools/blob/master/report_links/Dead_Links.txt) – [StatProofBookTools](https://github.com/StatProofBook/StatProofBookTools/)
+*Quick Access:* [GitHub Repository](https://github.com/StatProofBook/StatProofBook.github.io) – [Repository Wiki](https://github.com/StatProofBook/StatProofBook.github.io/wiki) – [Submission Guidelines](https://github.com/StatProofBook/StatProofBook.github.io/wiki/Writing-a-Submission) – [Proof Template](https://raw.githubusercontent.com/StatProofBook/StatProofBook.github.io/master/P/-temp-.md) – [Definition Template](https://raw.githubusercontent.com/StatProofBook/StatProofBook.github.io/master/D/-temp-.md) – [Template Guidelines](https://github.com/StatProofBook/StatProofBook.github.io/wiki/Template-Files) – [Metadata Fields](https://github.com/StatProofBook/StatProofBook.github.io/wiki/Metadata-Fields) – [Table of Contents](/I/ToC) – [Proofs without Source](/I/PwS) – [Definitions without Source](/I/DwS) – [Dead Links](https://github.com/StatProofBook/StatProofBookTools/blob/master/report_links/Dead_Links.txt) – [StatProofBookTools](https://github.com/StatProofBook/StatProofBookTools/)
 
 <br>
 <iframe width="560" height="315" src="https://www.youtube.com/embed/krio4l1Bgcc?si=s0Coln6LAiSRddOh" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 
 <br>
-### Level 1: suggest a theorem to be proven
+### Submission Steps
 
-*Required: a web browser and access to Google Documents*
+*To submit to the StatProofBook, please follow these steps:*
 
-1. Go to the online document for [suggesting a theorem](https://docs.google.com/spreadsheets/d/1MIqVvAgcQL72HCPZ9KDaCZXZRVxBhkrEiLX1Dr7p4Kg/edit?usp=sharing) or [suggesting a definition](https://docs.google.com/spreadsheets/d/1jH173bODx8C1Hj8xhPNJDs4oLs00GsSbNC9BpwtZsoQ/edit?usp=sharing).
-2. Enter one proof source per row, following the instructions in the sheet.
-
-<br>
-### Level 2: send a formatted file to the archive
-
-*Required: LaTeX processing software and a Google Drive account*
-
-1. Pick a proof or definition of your choice and write it down as a [LaTeX document](https://en.wikipedia.org/wiki/LaTeX).
-2. Optionally, embed your submission into the [Markdown templates](https://github.com/StatProofBook/StatProofBook.github.io/wiki/Template-Files) for [proof](https://raw.githubusercontent.com/StatProofBook/StatProofBook.github.io/master/P/-temp-.md) or [definition](https://raw.githubusercontent.com/StatProofBook/StatProofBook.github.io/master/D/-temp-.md).
-3. Submit your LaTeX or Markdown file via the [online submission form](https://docs.google.com/forms/d/e/1FAIpQLSdxak_oUsAMws6Xjs7wGNNPdxLwO8Qez0IdZRvLoTuiycibpg/viewform?usp=sf_link).
-
-<br>
-### Level 3: add a page to the archive yourself
-
-*Required: Markdown processing software and a GitHub account*
-
-1. Login to GitHub and fork the [repository](https://github.com/StatProofBook/StatProofBook.github.io) belonging to this website.
-2. In the subfolder `P` (or `D`), duplicate the file `-temp-.md` and rename it to `[shortcut].md` where `[shortcut]` is [an abbreviation of your proof (or definition)](https://github.com/StatProofBook/StatProofBook.github.io/wiki/Naming-Conventions).
-3. Now [rewrite this template](https://github.com/StatProofBook/StatProofBook.github.io/wiki/Template-Files) to become a proof (or definition) of your theorem and [fill in the metadata](https://github.com/StatProofBook/StatProofBook.github.io/wiki/Metadata-Fields) in the header of that document (enclosed by "– – –").
-4. Commit your changes and launch a pull request, e.g. using the subject `added "[shortcut]"`.
+1. Login to GitHub.
+2. Fork the [repository belonging to this website](https://github.com/StatProofBook/StatProofBook.github.io).
+3. If you're [submitting a proof](https://github.com/StatProofBook/StatProofBook.github.io/wiki/Writing-a-Submission#proofs-and-definitions), duplicate the [template file](https://github.com/StatProofBook/StatProofBook.github.io/wiki/Template-Files) `-temp-.md` in the subfolder `P`; if you're submitting a definition, duplicate the template file `-temp-.md` in the subfolder `D`.
+4. Rename the duplicated file to `[shortcut].md` where `[shortcut]` is [an appropriate abbreviation of your proof or definition](https://github.com/StatProofBook/StatProofBook.github.io/wiki/Naming-Conventions).
+5. Rewrite the duplicated file to become the proof or definition that you want to submit, adhering to the [suggested notation](https://github.com/StatProofBook/StatProofBook.github.io/wiki/Suggested-Notation) and [how to use LaTeX](https://github.com/StatProofBook/StatProofBook.github.io/wiki/Using-LaTeX-and-MathJax) on the StatProofBook.
+6. Fill in the [metadata fields](https://github.com/StatProofBook/StatProofBook.github.io/wiki/Metadata-Fields) in the header of that document (enclosed by `---`), adhering to the [citing conventions](https://github.com/StatProofBook/StatProofBook.github.io/wiki/Citing-Conventions) of the StatProofBook.
+7. Commit the changes to your forked repository.
+8. Launch a pull request.
 
 * Optionally, you can also [update the index pages](https://github.com/StatProofBook/StatProofBook.github.io/wiki/Updating-the-Index-Pages) before committing your changes.
 * Your branch with the new submission will be merged into the [master branch](https://github.com/StatProofBook/StatProofBook.github.io) and become live.
-* Your proof or definition will then [link to your GitHub profile](/credits/). Additionally, you can [earn money](https://docs.google.com/spreadsheets/d/1h5MO-14GKWsqNL8aZsqGtIqgKGIa-rNIBiO-Bw6_m04/edit?usp=sharing)!
+
+<br>
+### Submission Procedure
+
+*To avoid low-quality submissions, pull requests will be processed as follows:*
+
+* When you have submitted a proof or definition, StatProofBook editor will check your content for mathematical correctness and completeness.
+* When your submission is considered sufficient, it will be merged into the [StatProofBook-owned repository](https://github.com/StatProofBook/StatProofBook.github.io) with minor changes.
+* When your submission is not considered sufficient, you will receive a message with modification instructions via your [GitHub PR](https://github.com/StatProofBook/StatProofBook.github.io/pulls).
+* If you don't reply to this message or modify your submission within 30 days, your pull request will be closed and and not merged.
