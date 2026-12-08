@@ -600,3 +600,7 @@ title: "Proof by Number"
 | P592 | mean-fpos | [Expected value of a finite-population order statistic](/P/mean-fpos) | ACR97 | 2026-11-30 |
 | P593 | arcsin-momraw | [Raw moments of the standard arcsine distribution](/P/arcsin-momraw) | saschascherpf-bot | 2026-12-01 |
 | P623 | acov-symm | [Symmetry of the autocovariance of a covariance-stationary time series](/P/acov-symm) | kjpetrykowski | 2026-12-06 |
+| P624 | ma-mean | [Expected value of a moving average process](/P/ma-mean) | kjpetrykowski | 2026-12-08 |
+| P625 | ma-var | [Variance of a moving average process](/P/ma-var) | kjpetrykowski | 2026-12-08 |
+| P626 | ma-acov | [Autocovariance of a moving average process](/P/ma-acov) | kjpetrykowski | 2026-12-08 |
+| P627 | ma1-acorr | [Autocorrelation of a first-order moving average process](/P/ma1-acorr) | kjpetrykowski | 2026-12-08 |

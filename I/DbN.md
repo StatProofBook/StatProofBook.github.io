@@ -269,3 +269,5 @@ title: "Definition by Number"
 | D260 | acov | [Autocovariance](/D/acov) | kjpetrykowski | 2026-12-06 |
 | D261 | ts-stat | [Covariance stationarity](/D/ts-stat) | kjpetrykowski | 2026-12-06 |
 | D262 | acorr | [Autocorrelation](/D/acorr) | kjpetrykowski | 2026-12-06 |
+| D263 | wn | [White noise](/D/wn) | kjpetrykowski | 2026-12-08 |
+| D264 | ma | [Moving average process](/D/ma) | kjpetrykowski | 2026-12-08 |

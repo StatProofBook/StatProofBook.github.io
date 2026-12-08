@@ -185,6 +185,7 @@ title: "Definition by Topic"
 - [Model exceedance probability](/D/excprob)
 - [Moment](/D/mom)
 - [Moment-generating function](/D/mgf)
+- [Moving average process](/D/ma)
 - [Multinomial distribution](/D/mult)
 - [Multinomial observations](/D/mult-data)
 - [Multiple linear regression](/D/mlr)
@@ -331,4 +332,5 @@ title: "Definition by Topic"
 ### W
 
 - [Wald distribution](/D/wald)
+- [White noise](/D/wn)
 - [Wishart distribution](/D/wish)

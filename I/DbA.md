@@ -264,7 +264,7 @@ title: "Definition by Author"
 - [Scoring rule](/D/sr)
 - [Strictly proper scoring rule](/D/spsr)
 
-### kjpetrykowski (16 definitions)
+### kjpetrykowski (18 definitions)
 
 - [Almost sure statements](/D/almost-sure)
 - [Autocorrelation](/D/acorr)
@@ -277,11 +277,13 @@ title: "Definition by Author"
 - [Indicator function and indicator random variable](/D/ind-fct)
 - [Loss function and squared error loss](/D/loss-fct)
 - [Measurable function](/D/meas-fct)
+- [Moving average process](/D/ma)
 - [Posterior expected loss](/D/post-loss)
 - [Risk function and Bayes risk](/D/risk-fct)
 - [Sigma-algebra](/D/sig-alg)
 - [Simple random sampling without replacement](/D/samp-srs)
 - [Univariate time series](/D/ts)
+- [White noise](/D/wn)
 
 ### majapavlo (1 definition)
 

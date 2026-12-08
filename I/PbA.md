@@ -584,13 +584,16 @@ title: "Proof by Author"
 - [Brier scoring rule is strictly proper scoring rule](/P/bsr-spsr)
 - [The log probability scoring rule is a strictly proper scoring rule](/P/lpsr-spsr)
 
-### kjpetrykowski (12 proofs)
+### kjpetrykowski (16 proofs)
 
+- [Autocorrelation of a first-order moving average process](/P/ma1-acorr)
+- [Autocovariance of a moving average process](/P/ma-acov)
 - [Chi-squared distribution is a special case of gamma distribution](/P/chi2-gam)
 - [Conditional expectation and variance under Berkson error model in simple linear regression](/P/slrbem-meanvar)
 - [Coverage of Bayesian credible sets when averaging over the prior distribution](/P/crs-priorpred)
 - [Decision threshold for Bayes classification under asymmetric error costs](/P/bc-thr)
 - [Expectation and variance of the sample mean obtained from a finite population](/P/meansamp-varcorr)
+- [Expected value of a moving average process](/P/ma-mean)
 - [Moments and point-wise consistency of the empirical cumulative distribution function](/P/ecdf-mompwc)
 - [Population least squares under the Berkson error model in simple linear regression](/P/slrbem-popls)
 - [Posterior mean optimality under squared error loss](/P/post-meansqr)
@@ -598,6 +601,7 @@ title: "Proof by Author"
 - [Posterior predictive distribution of future data point based on observed Poisson data with exposures](/P/poissexp-postpred)
 - [Raw moments of the chi-squared distribution](/P/chi2-momraw)
 - [Symmetry of the autocovariance of a covariance-stationary time series](/P/acov-symm)
+- [Variance of a moving average process](/P/ma-var)
 
 ### leecrossley (4 proofs)
 

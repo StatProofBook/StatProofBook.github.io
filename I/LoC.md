@@ -801,6 +801,12 @@ Templates: **[Proof](/P/-temp-)** – *[Definition](/D/-temp-)*
 - *[Covariance stationarity](/D/ts-stat)*
 - *[Autocorrelation](/D/acorr)*
 - **[Symmetry of the autocovariance](/P/acov-symm)**
+- *[White noise](/D/wn)*
+- *[Moving average process](/D/ma)*
+- **[Expected value of an MA(q) process](/P/ma-mean)**
+- **[Variance of an MA(q) process](/P/ma-var)**
+- **[Autocovariance of an MA(q) process](/P/ma-acov)**
+- **[Autocorrelation of an MA(1) process](/P/ma1-acorr)**
 ## Multivariate normal data
 ### Multivariate Gaussian
 - *[Bivariate normally distributed data](/D/bvn-data)*

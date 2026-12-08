@@ -18,6 +18,8 @@ title: "Proof by Topic"
 - [Akaike information criterion for multiple linear regression](/P/mlr-aic)
 - [Application of Cochran's theorem to two-way analysis of variance](/P/anova2-cochran)
 - [Approximation of log family evidences based on log model evidences](/P/lfe-approx)
+- [Autocorrelation of a first-order moving average process](/P/ma1-acorr)
+- [Autocovariance of a moving average process](/P/ma-acov)
 
 ### B
 
@@ -172,6 +174,7 @@ title: "Proof by Topic"
 - [Expected log-determinant of a Wishart random matrix](/P/wish-logdetmean)
 - [Expected number of draws to collect every coupon type](/P/coupon-mean)
 - [Expected value of a finite-population order statistic](/P/mean-fpos)
+- [Expected value of a moving average process](/P/ma-mean)
 - [Expected value of a non-negative random variable](/P/mean-nnrvar)
 - [Expected value of the trace of a matrix](/P/mean-tr)
 - [Expected value of x times ln(x) for a gamma distribution](/P/gam-xlogx)
@@ -634,6 +637,7 @@ title: "Proof by Topic"
 
 - [Value of the probability-generating function for argument one](/P/pgf-one)
 - [Value of the probability-generating function for argument zero](/P/pgf-zero)
+- [Variance of a moving average process](/P/ma-var)
 - [Variance of constant is zero](/P/var-const)
 - [Variance of parameter estimates for simple linear regression](/P/slr-olsvar)
 - [Variance of the Bernoulli distribution](/P/bern-var)
