@@ -15,7 +15,7 @@ sources:
     in: "Chapter 5, Gamma Function"
     pages: "equation 5.12.1"
     url: "https://dlmf.nist.gov/5.12.E1"
-proof_id: "P615"
+proof_id: "P616"
 shortcut: "beta-powmom"
 username: "tendermainai-max"
 ---
