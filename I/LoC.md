@@ -297,6 +297,7 @@ Templates: **[Proof](/P/-temp-)** – *[Definition](/D/-temp-)*
 - *[Likelihood ratio](/D/lr)*
 - *[Log-likelihood ratio](/D/llr)*
 - *[Method of moments](/D/mome)*
+- **[Wilks' theorem](/P/llr-wilks)**
 ### Statistical hypotheses
 - *[Statistical hypothesis](/D/hyp)*
 - *[Simple vs. composite](/D/hyp-simp)*
@@ -920,6 +921,7 @@ Templates: **[Proof](/P/-temp-)** – *[Definition](/D/-temp-)*
 ### Akaike information criterion
 - *[Definition](/D/aic)*
 - *[Corrected AIC](/D/aicc)*
+- **[Derivation](/P/aic-der)**
 - **[Corrected AIC and uncorrected AIC](/P/aicc-aic)**
 - **[Corrected AIC and maximum log-likelihood](/P/aicc-mll)**
 ### Bayesian information criterion

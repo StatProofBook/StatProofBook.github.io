@@ -369,6 +369,7 @@ title: "Table of Contents"
    &emsp;&ensp; 4.1.6. *[Likelihood ratio](/D/lr)* <br>
    &emsp;&ensp; 4.1.7. *[Log-likelihood ratio](/D/llr)* <br>
    &emsp;&ensp; 4.1.8. *[Method of moments](/D/mome)* <br>
+   &emsp;&ensp; 4.1.9. **[Wilks' theorem](/P/llr-wilks)** <br>
    
    <p id="Statistical hypotheses"></p>
    4.2. Statistical hypotheses <br>
@@ -1148,8 +1149,9 @@ title: "Table of Contents"
    2.1. Akaike information criterion <br>
    &emsp;&ensp; 2.1.1. *[Definition](/D/aic)* <br>
    &emsp;&ensp; 2.1.2. *[Corrected AIC](/D/aicc)* <br>
-   &emsp;&ensp; 2.1.3. **[Corrected AIC and uncorrected AIC](/P/aicc-aic)** <br>
-   &emsp;&ensp; 2.1.4. **[Corrected AIC and maximum log-likelihood](/P/aicc-mll)** <br>
+   &emsp;&ensp; 2.1.3. **[Derivation](/P/aic-der)** <br>
+   &emsp;&ensp; 2.1.4. **[Corrected AIC and uncorrected AIC](/P/aicc-aic)** <br>
+   &emsp;&ensp; 2.1.5. **[Corrected AIC and maximum log-likelihood](/P/aicc-mll)** <br>
    
    <p id="Bayesian information criterion"></p>
    2.2. Bayesian information criterion <br>
