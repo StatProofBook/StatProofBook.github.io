@@ -588,6 +588,7 @@ Templates: **[Proof](/P/-temp-)** – *[Definition](/D/-temp-)*
 - **[Conditions for independence](/P/mvn-ind)**
 - **[Independence of products](/P/mvn-indprod)**
 - **[Drawing samples](/P/mvn-samp)**
+- **[Distribution of a quadratic form for an orthogonal projection](/P/mvn-cochran)**
 ### Bivariate normal distribution
 - *[Definition](/D/bvn)*
 - **[Probability density function](/P/bvn-pdf)**
