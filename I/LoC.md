@@ -707,6 +707,7 @@ Templates: **[Proof](/P/-temp-)** – *[Definition](/D/-temp-)*
 - *[Regression line](/D/regline)*
 - **[Regression line includes center of mass](/P/slr-comp)**
 - **[Projection of data point to regression line](/P/slr-proj)**
+- **[Confidence interval for mean response](/P/slr-meanci)**
 - **[Sums of squares](/P/slr-sss)**
 - **[Partition of sums of squares](/P/slr-pss)**
 - **[Transformation matrices](/P/slr-mat)**
@@ -724,6 +725,7 @@ Templates: **[Proof](/P/-temp-)** – *[Definition](/D/-temp-)*
 - **[Coefficient of determination in terms of correlation coefficient](/P/slr-rsq)**
 - **[Conditional expectation and variance under Berkson error model](/P/slrbem-meanvar)**
 - **[Population least squares under the Berkson error model](/P/slrbem-popls)**
+- **[Least-squares regression line for orthogonal regression](/P/orthreg-ols)**
 ### Multiple linear regression
 - *[Definition](/D/mlr)*
 - **[Special case of general linear model](/P/mlr-glm)**

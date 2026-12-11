@@ -643,3 +643,8 @@ title: "Proof by Author"
 - [Transitivity of Bayes Factors](/P/bf-trans)
 - [Variance of the ex-Gaussian distribution](/P/exg-var)
 - [Variance of the Wald distribution](/P/wald-var)
+
+### yuyu-yu-yu (2 proofs)
+
+- [Ordinary least squares for orthogonal regression](/P/orthreg-ols)
+- [Point-wise confidence interval for the regression line in simple linear regression](/P/slr-meanci)

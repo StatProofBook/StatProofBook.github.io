@@ -589,3 +589,5 @@ title: "Proof by Number"
 | P581 | clt-iid | [Central limit theorem for independent and identically distributed observations](/P/clt-iid) | AtticKnight | 2026-11-25 |
 | P582 | corrsamp-fisher | [Fisher transformation of the sample correlation coefficient](/P/corrsamp-fisher) | AtticKnight | 2026-11-25 |
 | P583 | slrbem-popls | [Population least squares under the Berkson error model in simple linear regression](/P/slrbem-popls) | kjpetrykowski | 2026-11-24 |
+| P584 | slr-meanci | [Point-wise confidence interval for the regression line in simple linear regression](/P/slr-meanci) | yuyu-yu-yu | 2026-11-29 |
+| P585 | orthreg-ols | [Ordinary least squares for orthogonal regression](/P/orthreg-ols) | yuyu-yu-yu | 2026-11-29 |

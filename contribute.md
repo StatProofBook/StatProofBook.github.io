@@ -17,7 +17,7 @@ Everyone can contribute to **The Book of Statistical Proofs**! For submitting co
 
 *To submit to the StatProofBook, please follow these steps:*
 
-1. Login to GitHub.
+1. Login to [GitHub](https://github.com/).
 2. Fork the [repository belonging to this website](https://github.com/StatProofBook/StatProofBook.github.io).
 3. If you're [submitting a proof](https://github.com/StatProofBook/StatProofBook.github.io/wiki/Writing-a-Submission#proofs-and-definitions), duplicate the [template file](https://github.com/StatProofBook/StatProofBook.github.io/wiki/Template-Files) `-temp-.md` in the subfolder `P`; if you're submitting a definition, duplicate the template file `-temp-.md` in the subfolder `D`.
 4. Rename the duplicated file to `[shortcut].md` where `[shortcut]` is [an appropriate abbreviation of your proof or definition](https://github.com/StatProofBook/StatProofBook.github.io/wiki/Naming-Conventions).

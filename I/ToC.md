@@ -873,23 +873,25 @@ title: "Table of Contents"
    &emsp;&ensp; 1.4.10. *[Regression line](/D/regline)* <br>
    &emsp;&ensp; 1.4.11. **[Regression line includes center of mass](/P/slr-comp)** <br>
    &emsp;&ensp; 1.4.12. **[Projection of data point to regression line](/P/slr-proj)** <br>
-   &emsp;&ensp; 1.4.13. **[Sums of squares](/P/slr-sss)** <br>
-   &emsp;&ensp; 1.4.14. **[Partition of sums of squares](/P/slr-pss)** <br>
-   &emsp;&ensp; 1.4.15. **[Transformation matrices](/P/slr-mat)** <br>
-   &emsp;&ensp; 1.4.16. **[Weighted least squares](/P/slr-wls)** (1) <br>
-   &emsp;&ensp; 1.4.17. **[Weighted least squares](/P/slr-wls2)** (2) <br>
-   &emsp;&ensp; 1.4.18. **[Maximum likelihood estimation](/P/slr-mle)** (1) <br>
-   &emsp;&ensp; 1.4.19. **[Maximum likelihood estimation](/P/slr-mle2)** (2) <br>
-   &emsp;&ensp; 1.4.20. **[t-test for intercept parameter](/P/slr-tint)** <br>
-   &emsp;&ensp; 1.4.21. **[t-test for slope parameter](/P/slr-tslo)** <br>
-   &emsp;&ensp; 1.4.22. **[F-test for model comparison](/P/slr-fcomp)** <br>
-   &emsp;&ensp; 1.4.23. **[Sum of residuals is zero](/P/slr-ressum)** <br>
-   &emsp;&ensp; 1.4.24. **[Correlation with covariate is zero](/P/slr-rescorr)** <br>
-   &emsp;&ensp; 1.4.25. **[Residual variance in terms of sample variance](/P/slr-resvar)** <br>
-   &emsp;&ensp; 1.4.26. **[Correlation coefficient in terms of slope estimate](/P/slr-corr)** <br>
-   &emsp;&ensp; 1.4.27. **[Coefficient of determination in terms of correlation coefficient](/P/slr-rsq)** <br>
-   &emsp;&ensp; 1.4.28. **[Conditional expectation and variance under Berkson error model](/P/slrbem-meanvar)** <br>
-   &emsp;&ensp; 1.4.29. **[Population least squares under the Berkson error model](/P/slrbem-popls)** <br>
+   &emsp;&ensp; 1.4.13. **[Confidence interval for mean response](/P/slr-meanci)** <br>
+   &emsp;&ensp; 1.4.14. **[Sums of squares](/P/slr-sss)** <br>
+   &emsp;&ensp; 1.4.15. **[Partition of sums of squares](/P/slr-pss)** <br>
+   &emsp;&ensp; 1.4.16. **[Transformation matrices](/P/slr-mat)** <br>
+   &emsp;&ensp; 1.4.17. **[Weighted least squares](/P/slr-wls)** (1) <br>
+   &emsp;&ensp; 1.4.18. **[Weighted least squares](/P/slr-wls2)** (2) <br>
+   &emsp;&ensp; 1.4.19. **[Maximum likelihood estimation](/P/slr-mle)** (1) <br>
+   &emsp;&ensp; 1.4.20. **[Maximum likelihood estimation](/P/slr-mle2)** (2) <br>
+   &emsp;&ensp; 1.4.21. **[t-test for intercept parameter](/P/slr-tint)** <br>
+   &emsp;&ensp; 1.4.22. **[t-test for slope parameter](/P/slr-tslo)** <br>
+   &emsp;&ensp; 1.4.23. **[F-test for model comparison](/P/slr-fcomp)** <br>
+   &emsp;&ensp; 1.4.24. **[Sum of residuals is zero](/P/slr-ressum)** <br>
+   &emsp;&ensp; 1.4.25. **[Correlation with covariate is zero](/P/slr-rescorr)** <br>
+   &emsp;&ensp; 1.4.26. **[Residual variance in terms of sample variance](/P/slr-resvar)** <br>
+   &emsp;&ensp; 1.4.27. **[Correlation coefficient in terms of slope estimate](/P/slr-corr)** <br>
+   &emsp;&ensp; 1.4.28. **[Coefficient of determination in terms of correlation coefficient](/P/slr-rsq)** <br>
+   &emsp;&ensp; 1.4.29. **[Conditional expectation and variance under Berkson error model](/P/slrbem-meanvar)** <br>
+   &emsp;&ensp; 1.4.30. **[Population least squares under the Berkson error model](/P/slrbem-popls)** <br>
+   &emsp;&ensp; 1.4.31. **[Least-squares regression line for orthogonal regression](/P/orthreg-ols)** <br>
    
    <p id="Multiple linear regression"></p>
    1.5. Multiple linear regression <br>
