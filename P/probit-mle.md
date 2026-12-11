@@ -27,36 +27,65 @@ shortcut: "probit-mle"
 username: "916daigo"
 ---
 
-**Theorem:** Let $Y_i\in\{0,1\}$ be independent conditional on fixed $x_i\in\mathbb R^p$, with
-$\Pr(Y_i=1\mid x_i)=\Phi(x_i^\top\beta)$, where $\Phi$ and $\phi$ are the standard normal distribution and density functions. Write $z_i=(2y_i-1)x_i$ and $\lambda(t)=\phi(t)/\Phi(t)$. Any finite maximum likelihood estimate satisfies
+**Theorem:** Consider a [binary probit regression model](/D/probit) with observed responses $y_i$. Let $z_i=(2y_i-1)x_i$ and $\lambda(t)=\phi(t)/\Phi(t)$, where $\phi$ and $\Phi$ are the standard normal density and CDF. Any finite maximum likelihood estimate satisfies
 
 $$ \label{eq:probit-mle-score}
 \sum_{i=1}^n z_i\lambda(z_i^\top\widehat\beta)=0.
 $$
 
-If the design matrix has full column rank, any solution is the unique maximum. A finite maximum exists in this case if and only if for every nonzero $d$ at least one $i$ has $z_i^\top d<0$.
+If the design matrix $X$ has full column rank, any solution is the unique maximum. Under the same rank assumption, a finite maximum exists if and only if for every nonzero $d\in\mathbb{R}^p$ at least one $i$ has $z_i^\top d<0$.
 
-**Proof:** By the symmetry $1-\Phi(t)=\Phi(-t)$, each observation contributes $\Phi(z_i^\top\beta)$ to the likelihood. Its log and first derivative are
-
-$$
-\ell(\beta)=\sum_i\log\Phi(z_i^\top\beta),\qquad
-\nabla\ell(\beta)=\sum_i z_i\lambda(z_i^\top\beta).
-$$
-
-Differentiate the ratio defining $\lambda$. Since $\phi'(t)=-t\phi(t)$, we obtain
-$\lambda'(t)=-\lambda(t)[t+\lambda(t)]$. The sign of the bracket follows from the identity
+**Proof:** Conditional independence and the Bernoulli probabilities give the likelihood
 
 $$
-t\Phi(t)+\phi(t)=\int_{-\infty}^t (t-u)\phi(u)\,du>0,
+L(\beta)=\prod_{i=1}^n \Phi(x_i^\top\beta)^{y_i}
+          [1-\Phi(x_i^\top\beta)]^{1-y_i}.
 $$
 
-where $\int_{-\infty}^t u\phi(u)\,du=-\phi(t)$. Thus $w(t)=-\lambda'(t)>0$, and the Hessian is
+For $y_i=1$ the factor is $\Phi(x_i^\top\beta)=\Phi(z_i^\top\beta)$. For $y_i=0$, the identity $1-\Phi(t)=\Phi(-t)$ gives the factor $\Phi(-x_i^\top\beta)=\Phi(z_i^\top\beta)$. Thus
 
 $$
-\nabla^2\ell(\beta)=-\sum_i w(z_i^\top\beta)z_i z_i^\top .
+\begin{split}
+\ell(\beta)
+ &= \log\left[\prod_{i=1}^n \Phi(z_i^\top\beta)\right]\\
+ &= \sum_{i=1}^n \log\Phi(z_i^\top\beta),\\
+\nabla\ell(\beta)
+ &= \sum_{i=1}^n \frac{\phi(z_i^\top\beta)}{\Phi(z_i^\top\beta)}z_i\\
+ &= \sum_{i=1}^n z_i\lambda(z_i^\top\beta).
+\end{split}
 $$
 
-For every nonzero $v$, full column rank ensures that some $z_i^\top v$ is nonzero. The Hessian quadratic form is then strictly negative. This proves strict concavity and the score characterization of the unique finite maximum whenever it exists.
+The first derivative uses the chain rule and $\nabla(z_i^\top\beta)=z_i$. It vanishes at every finite maximum. By the quotient rule and $\phi'(t)=-t\phi(t)$,
+
+$$
+\begin{split}
+\lambda'(t)
+ &= \frac{\phi'(t)\Phi(t)-\phi(t)\Phi'(t)}{\Phi(t)^2}\\
+ &= \frac{-t\phi(t)\Phi(t)-\phi(t)^2}{\Phi(t)^2}\\
+ &= -\lambda(t)[t+\lambda(t)].
+\end{split}
+$$
+
+Since $\int_{-\infty}^t u\phi(u)\,\mathrm du=-\phi(t)$, we have
+
+$$
+t\Phi(t)+\phi(t)=\int_{-\infty}^t(t-u)\phi(u)\,\mathrm du>0.
+$$
+
+Dividing by $\Phi(t)>0$ gives $t+\lambda(t)>0$. Hence $w(t)=-\lambda'(t)>0$. Differentiating the score term by term yields
+
+$$
+\begin{split}
+\nabla^2\ell(\beta)
+ &= \sum_{i=1}^n \lambda'(z_i^\top\beta)z_i z_i^\top\\
+ &= -\sum_{i=1}^n w(z_i^\top\beta)z_i z_i^\top,\\
+v^\top\nabla^2\ell(\beta)v
+ &= -\sum_{i=1}^n w(z_i^\top\beta)(z_i^\top v)^2.
+\end{split}
+$$
+
+For each nonzero $v$, full column rank ensures that $x_i^\top v\ne 0$ for some $i$. Multiplication by $2y_i-1\in\{-1,1\}$ preserves that nonzero product. The quadratic form is therefore strictly negative, proving strict concavity and the characterization of the unique maximum whenever it exists.
+
 
 It remains to show when the log-likelihood attains its maximum. First suppose that some nonzero $d$ satisfies $z_i^\top d\geq 0$ for all $i$. At least one of these products is positive by full column rank. On the ray $\beta+t d$, every term $\log\Phi(z_i^\top\beta+t z_i^\top d)$ is nondecreasing in $t$, and the term with positive product is strictly increasing. Thus every finite candidate can be improved.
 
@@ -70,4 +99,17 @@ The corresponding term $\log\Phi(z_i^\top\beta_k)$ tends to $-\infty$. All other
 
 The set $K$ is therefore bounded. It contains $0$ and is closed by continuity of $\ell$. Hence $\ell$ attains a maximum on $K$. Its value is at least $\ell(0)$, and every point outside $K$ has smaller value. This gives a global maximum, unique by strict concavity. $\square$
 
-For computation with a full-rank design, let $Z$ have rows $z_i^\top$, $r_i=\lambda(z_i^\top\beta)$, and $W=\mathrm{diag}\{w(z_i^\top\beta)\}$. A Newton direction solves $(Z^\top WZ)\Delta=Z^\top r$ and updates $\beta$ along $\Delta$. For an intercept alone with $0<\bar y<1$, the score reduces to $\Phi(\widehat\beta)=\bar y$. When $\bar y$ is zero or one, the separation criterion above explains why there is no finite estimate.
+For computation with a full-rank design, let $Z$ have rows $z_i^\top$, $r_i=\lambda(z_i^\top\beta)$, and $W=\mathrm{diag}\{w(z_i^\top\beta)\}$. A Newton direction solves $(Z^\top WZ)\Delta=Z^\top r$ and updates $\beta$ along $\Delta$.
+
+For an intercept alone, let $\bar y=n^{-1}\sum_i y_i$. Using $\phi(-t)=\phi(t)$ and $\Phi(-t)=1-\Phi(t)$, the score is
+
+$$
+\begin{split}
+\ell'(\beta)
+ &= n\bar y\,\lambda(\beta)-n(1-\bar y)\lambda(-\beta)\\
+ &= n\phi(\beta)\left[\frac{\bar y}{\Phi(\beta)}-\frac{1-\bar y}{1-\Phi(\beta)}\right]\\
+ &= n\phi(\beta)\frac{\bar y-\Phi(\beta)}{\Phi(\beta)[1-\Phi(\beta)]}.
+\end{split}
+$$
+
+For $0<\bar y<1$, setting the score to zero gives $\Phi(\widehat\beta)=\bar y$. When $\bar y$ is zero or one, the separation criterion above rules out a finite estimate.
