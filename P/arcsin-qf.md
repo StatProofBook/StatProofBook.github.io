@@ -21,7 +21,7 @@ sources:
     pages: "Standard Arcsine Distribution, Distribution Functions, retrieved on 2026-12-11"
     url: "https://www.randomservices.org/random/special/Arcsine.html"
 
-proof_id: "P584"
+proof_id: "P605"
 shortcut: "arcsin-qf"
 username: "saschascherpf-bot"
 ---
