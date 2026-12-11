@@ -22,20 +22,31 @@ shortcut: "par-exp"
 username: "916daigo"
 ---
 
-**Theorem:** Let $m>0$ and $a>0$. A positive random variable $X$ has the Type I Pareto distribution with lower endpoint $m$ and shape $a$ if and only if $Y=\log(X/m)$ has the [exponential distribution](/D/exp) with rate $a$. In particular, the inverse transformation is $X=m\exp(Y)$.
+**Theorem:** Let $m>0$ and $a>0$. A positive random variable $X$ has the [Type I Pareto distribution](/D/pareto) with lower endpoint $m$ and shape $a$ if and only if $Y=\log(X/m)$ has the [exponential distribution](/D/exp) with rate $a$. The inverse transformation is $X=m\exp(Y)$.
 
-**Proof:** The Type I Pareto survival function is $1$ for $x<m$ and $(m/x)^a$ for $x\ge m$. Thus $Y\ge 0$ almost surely. For each $y\ge 0$, monotonicity of the logarithm gives
+**Proof:** Suppose $X$ has the [Type I Pareto distribution](/D/pareto). Since $X\geq m$ almost surely, $Y\geq 0$ almost surely and $\mathrm{Pr}(Y>y)=1$ for $y<0$. For $y\geq 0$, monotonicity gives $Y>y$ if and only if $X>m\exp[y]$. The Pareto survival function gives
 
 $$ \label{eq:par-exp-forward}
-\Pr(Y>y)=\Pr(X>m e^y)=\left(\frac{m}{m e^y}\right)^a=e^{-a y}.
+\begin{split}
+\mathrm{Pr}(Y>y)
+ &= \mathrm{Pr}(X>m\exp[y])\\
+ &= \left(\frac{m}{m\exp[y]}\right)^a\\
+ &= \exp[-ay].
+\end{split}
 $$
 
-For $y<0$ this probability is $1$, so the two branches agree with the [exponential survival function](/P/exp-cdf).
+Since $\mathrm{Pr}(Y>y)=1-F_Y(y)$, the resulting CDF is zero for $y<0$ and $1-\exp[-ay]$ for $y\geq 0$. This is the [exponential CDF](/P/exp-cdf) with $\lambda=a$, so $Y\sim\mathrm{Exp}(a)$.
 
-Conversely, suppose $Y$ is exponential with rate $a$. Then $m e^Y\ge m$ almost surely. For $x\ge m$, its survival probability is
+Conversely, suppose $Y\sim\mathrm{Exp}(a)$ and set $X=m\exp[Y]$. Then $X\geq m$ almost surely, so $\mathrm{Pr}(X>x)=1$ for $x<m$. For $x\geq m$, the threshold $\log(x/m)$ is nonnegative and $X>x$ if and only if $Y>\log(x/m)$. Using the exponential CDF,
 
 $$ \label{eq:par-exp-reverse}
-\Pr(m e^Y>x)=\Pr\bigl(Y>\log(x/m)\bigr)=e^{-a\log(x/m)}=(m/x)^a.
+\begin{split}
+\mathrm{Pr}(X>x)
+ &= \mathrm{Pr}\bigl(Y>\log(x/m)\bigr)\\
+ &= 1-F_Y\bigl(\log(x/m)\bigr)\\
+ &= \exp[-a\log(x/m)]\\
+ &= (m/x)^a.
+\end{split}
 $$
 
-For $x<m$ its survival probability is $1$. These probabilities identify the Type I Pareto law, including the endpoint $x=m$.
+These two cases give the Type I Pareto survival function, including at $x=m$.
