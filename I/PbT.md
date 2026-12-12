@@ -19,6 +19,7 @@ title: "Proof by Topic"
 - [Application of Cochran's theorem to two-way analysis of variance](/P/anova2-cochran)
 - [Approximation of log family evidences based on log model evidences](/P/lfe-approx)
 - [Autocorrelation of a first-order moving average process](/P/ma1-acorr)
+- [Autocorrelation of a stationary first-order autoregressive process](/P/ar1-acorr)
 - [Autocovariance of a moving average process](/P/ma-acov)
 
 ### B
@@ -79,6 +80,7 @@ title: "Proof by Topic"
 - [Covariance matrix of the multinomial distribution](/P/mult-cov)
 - [Covariance matrix of the multivariate normal distribution](/P/mvn-cov)
 - [Covariance matrix of the sum of two random vectors](/P/covmat-sum)
+- [Covariance of a stationary first-order autoregressive process with future noise](/P/ar1-covnoise)
 - [Covariance of independent random variables](/P/cov-ind)
 - [Coverage of Bayesian credible sets when averaging over the prior distribution](/P/crs-priorpred)
 - [Cross-covariance matrices of the matrix-normal distribution](/P/matn-ccm)
@@ -176,6 +178,7 @@ title: "Proof by Topic"
 - [Expected value of a finite-population order statistic](/P/mean-fpos)
 - [Expected value of a moving average process](/P/ma-mean)
 - [Expected value of a non-negative random variable](/P/mean-nnrvar)
+- [Expected value of a stationary first-order autoregressive process](/P/ar1-mean)
 - [Expected value of the trace of a matrix](/P/mean-tr)
 - [Expected value of x times ln(x) for a gamma distribution](/P/gam-xlogx)
 - [Exponential distribution is a special case of gamma distribution](/P/exp-gam)
@@ -638,6 +641,7 @@ title: "Proof by Topic"
 - [Value of the probability-generating function for argument one](/P/pgf-one)
 - [Value of the probability-generating function for argument zero](/P/pgf-zero)
 - [Variance of a moving average process](/P/ma-var)
+- [Variance of a stationary first-order autoregressive process](/P/ar1-var)
 - [Variance of constant is zero](/P/var-const)
 - [Variance of parameter estimates for simple linear regression](/P/slr-olsvar)
 - [Variance of the Bernoulli distribution](/P/bern-var)

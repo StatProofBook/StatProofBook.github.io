@@ -264,7 +264,7 @@ title: "Definition by Author"
 - [Scoring rule](/D/sr)
 - [Strictly proper scoring rule](/D/spsr)
 
-### kjpetrykowski (18 definitions)
+### kjpetrykowski (19 definitions)
 
 - [Almost sure statements](/D/almost-sure)
 - [Autocorrelation](/D/acorr)
@@ -274,6 +274,7 @@ title: "Definition by Author"
 - [Convergence in probability](/D/conv-prob)
 - [Covariance stationarity](/D/ts-stat)
 - [Empirical cumulative distribution function](/D/ecdf)
+- [First-order autoregressive process](/D/ar1)
 - [Indicator function and indicator random variable](/D/ind-fct)
 - [Loss function and squared error loss](/D/loss-fct)
 - [Measurable function](/D/meas-fct)

@@ -807,6 +807,11 @@ Templates: **[Proof](/P/-temp-)** – *[Definition](/D/-temp-)*
 - **[Variance of an MA(q) process](/P/ma-var)**
 - **[Autocovariance of an MA(q) process](/P/ma-acov)**
 - **[Autocorrelation of an MA(1) process](/P/ma1-acorr)**
+- *[First-order autoregressive process](/D/ar1)*
+- **[Expected value of a stationary AR(1) process](/P/ar1-mean)**
+- **[Covariance of past observations and current noise in an AR(1) process](/P/ar1-covnoise)**
+- **[Variance of a stationary AR(1) process](/P/ar1-var)**
+- **[Autocorrelation of a stationary AR(1) process](/P/ar1-acorr)**
 ## Multivariate normal data
 ### Multivariate Gaussian
 - *[Bivariate normally distributed data](/D/bvn-data)*

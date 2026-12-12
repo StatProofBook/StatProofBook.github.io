@@ -989,6 +989,11 @@ title: "Table of Contents"
    &emsp;&ensp; 1.10.9. **[Variance of an MA(q) process](/P/ma-var)** <br>
    &emsp;&ensp; 1.10.10. **[Autocovariance of an MA(q) process](/P/ma-acov)** <br>
    &emsp;&ensp; 1.10.11. **[Autocorrelation of an MA(1) process](/P/ma1-acorr)** <br>
+   &emsp;&ensp; 1.10.12. *[First-order autoregressive process](/D/ar1)* <br>
+   &emsp;&ensp; 1.10.13. **[Expected value of a stationary AR(1) process](/P/ar1-mean)** <br>
+   &emsp;&ensp; 1.10.14. **[Covariance of past observations and current noise in an AR(1) process](/P/ar1-covnoise)** <br>
+   &emsp;&ensp; 1.10.15. **[Variance of a stationary AR(1) process](/P/ar1-var)** <br>
+   &emsp;&ensp; 1.10.16. **[Autocorrelation of a stationary AR(1) process](/P/ar1-acorr)** <br>
 
 2. <p id="Multivariate normal data">Multivariate normal data</p>
    

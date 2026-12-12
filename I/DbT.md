@@ -105,6 +105,7 @@ title: "Definition by Topic"
 - [F-distribution](/D/f)
 - [F-statistic](/D/fstat)
 - [Family evidence](/D/fe)
+- [First-order autoregressive process](/D/ar1)
 - [Flat, hard and soft prior distribution](/D/prior-flat)
 - [Full probability model](/D/fpm)
 - [Full width at half maximum](/D/fwhm)
