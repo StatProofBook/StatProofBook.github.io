@@ -699,6 +699,11 @@ title: "Table of Contents"
    &emsp;&ensp; 3.13.2. **[Relationship to bivariate normal distribution](/P/vm-bvn)** <br>
    &emsp;&ensp; 3.13.3. **[Probability density function](/P/vm-pdf)** <br>
    &emsp;&ensp; 3.13.4. **[Full width at half maximum](/P/vm-fwhm)** <br>
+   
+   <p id="Pareto distribution"></p>
+   3.14. Pareto distribution <br>
+   &emsp;&ensp; 3.14.1. *[Definition](/D/pareto)* <br>
+   &emsp;&ensp; 3.14.2. **[Relationship to the exponential distribution](/P/pareto-exp)** <br>
 
 4. <p id="Multivariate continuous distributions">Multivariate continuous distributions</p>
    
@@ -1105,6 +1110,11 @@ title: "Table of Contents"
    &emsp;&ensp; 6.1.1. *[Definition](/D/logreg)* <br>
    &emsp;&ensp; 6.1.2. **[Probability and log-odds](/P/logreg-pnlo)** <br>
    &emsp;&ensp; 6.1.3. **[Log-odds and probability](/P/logreg-lonp)** <br>
+   
+   <p id="Probit model"></p>
+   6.2. Probit model <br>
+   &emsp;&ensp; 6.2.1. *[Definition](/D/probit)* <br>
+   &emsp;&ensp; 6.2.2. **[Maximum likelihood estimation](/P/probit-mle)** <br>
 
 
 <br>

@@ -591,3 +591,5 @@ title: "Proof by Number"
 | P583 | slrbem-popls | [Population least squares under the Berkson error model in simple linear regression](/P/slrbem-popls) | kjpetrykowski | 2026-11-24 |
 | P584 | slr-meanci | [Point-wise confidence interval for the regression line in simple linear regression](/P/slr-meanci) | yuyu-yu-yu | 2026-11-29 |
 | P585 | orthreg-ols | [Ordinary least squares for orthogonal regression](/P/orthreg-ols) | yuyu-yu-yu | 2026-11-29 |
+| P586 | pareto-exp | [Relationship between the Pareto and exponential distributions](/P/pareto-exp) | 916daigo | 2026-11-30 |
+| P587 | probit-mle | [Maximum likelihood estimation for the probit model](/P/probit-mle) | 916daigo | 2026-11-30 |

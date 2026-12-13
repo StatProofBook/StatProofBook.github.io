@@ -4,6 +4,11 @@ title: "Proof by Author"
 ---
 
 
+### 916daigo (2 proofs)
+
+- [Maximum likelihood estimation for the probit model](/P/probit-mle)
+- [Relationship between the Pareto and exponential distributions](/P/pareto-exp)
+
 ### adkipnis (1 proof)
 
 - [Covariance matrix of the multinomial distribution](/P/mult-cov)
