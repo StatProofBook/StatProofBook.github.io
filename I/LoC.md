@@ -321,6 +321,11 @@ Templates: **[Proof](/P/-temp-)** – *[Definition](/D/-temp-)*
 - **[Distribution of p-value under null hypothesis](/P/pval-h0)**
 - *[Minimum detectable effect](/D/mde)*
 - *[Minimum required sample size](/D/mrss)*
+- **[Neyman-Pearson lemma](/P/test-np)**
+- **[Discrete and randomized p-values](/P/pval-discrete)**
+- **[Validity of a permutation test](/P/test-perm)**
+- **[Holm's procedure](/P/test-holm)**
+- **[Benjamini-Hochberg procedure](/P/test-bh)**
 ## Bayesian statistics
 ### Probabilistic modeling
 - *[Generative model](/D/gm)*
