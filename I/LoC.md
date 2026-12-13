@@ -765,6 +765,10 @@ Templates: **[Proof](/P/-temp-)** – *[Definition](/D/-temp-)*
 - **[Akaike information criterion](/P/mlr-aic)**
 - **[Bayesian information criterion](/P/mlr-bic)**
 - **[Corrected Akaike information criterion](/P/mlr-aicc)**
+- **[Linearly restricted least squares](/P/mlr-restr)**
+- **[Appending observations](/P/mlr-append)**
+- **[Omitted variable bias and risk](/P/mlr-omit)**
+- **[Equality of ordinary and generalized least squares](/P/mlr-olsgls)**
 ### Bayesian linear regression
 - **[Conjugate prior distribution](/P/blr-prior)**
 - **[Posterior distribution](/P/blr-post)**
