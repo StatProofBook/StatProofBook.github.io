@@ -273,6 +273,10 @@ Templates: **[Proof](/P/-temp-)** – *[Definition](/D/-temp-)*
 - **[Invariance under parameter transformation](/P/kl-inv)**
 - **[Relation to discrete entropy](/P/kl-ent)**
 - **[Relation to differential entropy](/P/kl-dent)**
+- **[Loss under grouping](/P/kl-coarse)**
+- **[Pinsker's inequality](/P/kl-pinsker)**
+- **[Optimal common approximation](/P/kl-js)**
+- **[Variational formula](/P/kl-tilt)**
 ## Estimation theory
 ### Basic concepts of estimation
 - *[Sufficiency and completeness](/D/stat-suff)*
