@@ -21,7 +21,7 @@ sources:
     pages: "vol. 12, no. 1, pp. 55-67"
     url: "https://homepages.math.uic.edu/~lreyzin/papers/ridge.pdf"
 
-def_id: "D255"
+def_id: "D259"
 shortcut: "ridge"
 username: "theyounganimation-rgb"
 ---
