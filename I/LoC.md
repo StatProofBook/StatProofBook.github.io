@@ -63,6 +63,7 @@ Templates: **[Proof](/P/-temp-)** – *[Definition](/D/-temp-)*
 - **[Probability of exhaustive events](/P/prob-exh)** (1) 
 - **[Probability of exhaustive events](/P/prob-exh2)** (2) 
 ### Probability distributions
+- *[Total variation distance](/D/tv)*
 - *[Probability distribution](/D/dist)*
 - *[Joint distribution](/D/dist-joint)*
 - *[Marginal distribution](/D/dist-marg)*
@@ -365,6 +366,7 @@ Templates: **[Proof](/P/-temp-)** – *[Definition](/D/-temp-)*
 - **[Free energy is lower bound on log model evidence](/P/fren-lme)**
 ## Machine learning
 ### Scoring rules
+- *[Spherical scoring rule](/D/sphsr)*
 - *[Scoring rule](/D/sr)*
 - *[Proper scoring rule](/D/psr)*
 - *[Strictly proper scoring rule](/D/spsr)*
@@ -372,11 +374,15 @@ Templates: **[Proof](/P/-temp-)** – *[Definition](/D/-temp-)*
 - **[Log probability is strictly proper scoring rule](/P/lpsr-spsr)**
 - *[Brier scoring rule](/D/bsr)*
 - **[Brier scoring rule is strictly proper scoring rule](/P/bsr-spsr)**
+- **[Reliability and resolution](/P/bsr-decomp)**
+- **[Strict propriety of the spherical score](/P/sphsr-spsr)**
+- **[Value of finer information](/P/psr-refine)**
 ### Cross-validation
 - **[Importance weights for cross-validation](/P/cv-iw)**
 - **[Leave-one-out predictive density](/P/cv-loo)**
 ### Bayes classification
 - **[Decision threshold under asymmetric error costs](/P/bc-thr)**
+- **[Minimum error and total variation](/P/bc-tv)**
 
 # Chapter II: Probability Distributions
 ## Univariate discrete distributions
