@@ -600,6 +600,9 @@ Templates: **[Proof](/P/-temp-)** – *[Definition](/D/-temp-)*
 - **[Conditions for independence](/P/mvn-ind)**
 - **[Independence of products](/P/mvn-indprod)**
 - **[Drawing samples](/P/mvn-samp)**
+- **[Gaussian integration by parts](/P/mvn-stein)**
+- **[Isserlis' theorem](/P/mvn-isserlis)**
+- **[Covariance of two quadratic forms](/P/mvn-covqf)**
 ### Bivariate normal distribution
 - *[Definition](/D/bvn)*
 - **[Probability density function](/P/bvn-pdf)**
@@ -607,6 +610,7 @@ Templates: **[Proof](/P/-temp-)** – *[Definition](/D/-temp-)*
 - **[Construction from standard normal distributions](/P/bvn-snorm)**
 - **[Mutual information](/P/bvn-mi)**
 - **[Linear combination](/P/bvn-lincomb)**
+- **[Quadrant probability](/P/bvn-orthant)**
 ### Multivariate t-distribution
 - *[Definition](/D/mvt)*
 - **[Relationship to F-distribution](/P/mvt-f)**
