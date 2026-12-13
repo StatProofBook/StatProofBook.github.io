@@ -400,6 +400,7 @@ Templates: **[Proof](/P/-temp-)** – *[Definition](/D/-temp-)*
 - **[Kullback-Leibler divergence](/P/bin-kl)**
 - **[Conditional binomial](/P/bin-margcond)**
 - **[Normal approximation](/P/bin-norm)**
+- **[Chernoff bounds](/P/bin-chernoff)**
 ### Beta-binomial distribution
 - *[Definition](/D/betabin)*
 - **[Probability mass function](/P/betabin-pmf)**
@@ -411,6 +412,9 @@ Templates: **[Proof](/P/-temp-)** – *[Definition](/D/-temp-)*
 - **[Mean](/P/poiss-mean)**
 - **[Variance](/P/poiss-var)**
 - **[Shannon entropy](/P/poiss-ent)**
+- **[Characterization by independent thinning](/P/poiss-thin)**
+- **[Chen-Stein identity](/P/poiss-stein)**
+- **[Le Cam's inequality](/P/poiss-lecam)**
 ## Multivariate discrete distributions
 ### Categorical distribution
 - *[Definition](/D/cat)*
