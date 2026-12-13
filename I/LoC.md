@@ -401,6 +401,7 @@ Templates: **[Proof](/P/-temp-)** – *[Definition](/D/-temp-)*
 - **[Conditional binomial](/P/bin-margcond)**
 - **[Normal approximation](/P/bin-norm)**
 - **[Chernoff bounds](/P/bin-chernoff)**
+- **[Residue probabilities](/P/bin-residue)**
 ### Beta-binomial distribution
 - *[Definition](/D/betabin)*
 - **[Probability mass function](/P/betabin-pmf)**
@@ -430,6 +431,9 @@ Templates: **[Proof](/P/-temp-)** – *[Definition](/D/-temp-)*
 - **[Covariance](/P/mult-cov)**
 - **[Shannon entropy](/P/mult-ent)**
 - **[Marginal distributions](/P/mult-marg)**
+- **[Grouping and conditioning](/P/mult-group)**
+- **[Joint factorial moments](/P/mult-fact)**
+- **[Number of unobserved categories](/P/mult-empty)**
 ## Univariate continuous distributions
 ### Continuous uniform distribution
 - *[Definition](/D/cuni)*
