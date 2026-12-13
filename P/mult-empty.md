@@ -31,7 +31,7 @@ $$ \label{eq:mult-empty-moments}
 \end{split}
 $$
 
-**Proof:** Put $I_i=\mathbf{1}_{\{X_i=0\}}$. In one trial category $i$ is avoided with probability $1-p_i$. Two distinct categories $i,j$ are both avoided with probability $1-p_i-p_j$ because their outcomes are [mutually exclusive](/D/exc). Multiplying over [independent trials](/P/prob-ind) yields
+**Proof:** Put $I_i=\mathbf{1}_{\lbrace X_i=0\rbrace}$. In one trial category $i$ is avoided with probability $1-p_i$. Two distinct categories $i,j$ are both avoided with probability $1-p_i-p_j$ because their outcomes are [mutually exclusive](/D/exc). Multiplying over [independent trials](/P/prob-ind) yields
 
 $$ \label{eq:mult-empty-events}
 \begin{split}

@@ -46,7 +46,7 @@ $$
 
 Absolute convergence follows from boundedness of $f$ and the finite first moment. Taking $f=1$ gives $\mathrm{E}(X)=\lambda$. Subtracting $\lambda \mathrm{E}[f(X)]$ from both sides proves the covariance formula by the [product expectation identity](/P/cov-mean).
 
-Conversely take $f(x)=\mathbf{1}_{\{x=k\}}$ for each integer $k\ge1$. With $a_k=\mathrm{Pr}(X=k)$, \eqref{eq:poiss-stein-shift} gives
+Conversely take $f(x)=\mathbf{1}_{\lbrace x=k\rbrace}$ for each integer $k\ge1$. With $a_k=\mathrm{Pr}(X=k)$, \eqref{eq:poiss-stein-shift} gives
 
 $$ \label{eq:poiss-stein-recursion}
 k a_k=\lambda a_{k-1} \; .
