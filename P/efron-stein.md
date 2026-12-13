@@ -27,7 +27,7 @@ username: "theyounganimation-rgb"
 ---
 
 
-**Theorem:** Let $X=(X_1,\ldots,X_n)$ have [independent](/D/ind) coordinates and let $Z=f(X)$ have finite second moment. Replace $X_i$ by an independent copy $X_i'$ independent of $X$, keeping the other coordinates unchanged, and denote the resulting output by $Z^{(i)}$. Then
+**Theorem:** Let $X=(X_1,\ldots,X_n)$ have [independent](/D/ind) coordinates and let $Z=f(X)$ have finite second moment. Replace $X_i$ by an independent copy $X_i^{\prime}$ independent of $X$, keeping the other coordinates unchanged, and denote the resulting output by $Z^{(i)}$. Then
 
 $$ \label{eq:efron-stein-bound}
 \mathrm{Var}(Z)\le \frac12\sum_{i=1}^n \mathrm{E}[(Z-Z^{(i)})^2] \; .

@@ -33,7 +33,7 @@ $$ \label{eq:pz-ineq-lower}
 \mathrm{Pr}(X>\theta\mu)\ge \frac{d^2}{\mathrm{Var}(X)+d^2} \ge \frac{(1-\theta)^2\mu^2}{\mathrm{E}(X^2)} \; .
 $$
 
-**Proof:** Write $A=\{X>\theta\mu\}$ and $p=\mathrm{Pr}(A)$. On the complement of $A$, $X-\theta\mu\le0$. Splitting the [expectation](/D/mean) at the threshold thus gives
+**Proof:** Write $A=\lbrace X>\theta\mu\rbrace$ and $p=\mathrm{Pr}(A)$. On the complement of $A$, $X-\theta\mu\le0$. Splitting the [expectation](/D/mean) at the threshold thus gives
 
 $$ \label{eq:pz-ineq-split}
 \begin{split}

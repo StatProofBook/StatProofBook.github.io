@@ -33,7 +33,7 @@ $$ \label{eq:hoeff-lem-mgf}
 \mathrm{E}\left[e^{s(X-\mathrm{E}(X))}\right]\le \exp\left(\frac{s^2(b-a)^2}{8}\right) \; .
 $$
 
-**Proof:** Put $M(u)=\mathrm{E}(e^{uX})$ and $g(u)=\log M(u)$. On every bounded interval of $u$, the integrand and its first two derivatives are uniformly bounded since $X$ is bounded. Differentiating under the expectation gives $M'(u)=\mathrm{E}(Xe^{uX})$ and $M''(u)=\mathrm{E}(X^2e^{uX})$.
+**Proof:** Put $M(u)=\mathrm{E}(e^{uX})$ and $g(u)=\log M(u)$. On every bounded interval of $u$, the integrand and its first two derivatives are uniformly bounded since $X$ is bounded. Differentiating under the expectation gives $M^{\prime}(u)=\mathrm{E}(Xe^{uX})$ and $M^{\prime\prime}(u)=\mathrm{E}(X^2e^{uX})$.
 
 For fixed $u$, give each outcome weight $e^{uX}/M(u)$. This is positive and has mean one, so the weighted expectation $\mathrm{E}_u(Y)=\mathrm{E}(Ye^{uX})/M(u)$ corresponds to a probability law. The range of $X$ is unchanged. Thus
 
@@ -45,7 +45,7 @@ g''(u)&=\frac{M''(u)}{M(u)}-\left(\frac{M'(u)}{M(u)}\right)^2 \\
 \end{split}
 $$
 
-where the last line uses the [variance bound for a bounded variable](/P/var-bd) under the weighted law. Since $g(0)=0$ and $g'(0)=\mathrm{E}(X)$, Taylor's formula with integral remainder applied to $v\mapsto g(vs)$ on $[0,1]$ yields
+where the last line uses the [variance bound for a bounded variable](/P/var-bd) under the weighted law. Since $g(0)=0$ and $g^{\prime}(0)=\mathrm{E}(X)$, Taylor's formula with integral remainder applied to $v\mapsto g(vs)$ on $[0,1]$ yields
 
 $$ \label{eq:hoeff-lem-integral}
 \begin{split}
