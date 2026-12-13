@@ -274,14 +274,19 @@ Templates: **[Proof](/P/-temp-)** – *[Definition](/D/-temp-)*
 - **[Relation to differential entropy](/P/kl-dent)**
 ## Estimation theory
 ### Basic concepts of estimation
+- *[Sufficiency and completeness](/D/stat-suff)*
 - *[Estimator](/D/est)*
 - *[Biased vs. unbiased](/D/est-bias)*
 - *[Loss function](/D/loss-fct)*
 - *[Risk function](/D/risk-fct)*
+- **[Basu's theorem](/P/stat-basu)**
 ### Point estimates
 - *[Mean squared error](/D/mse)*
 - **[Partition of the mean squared error into bias and variance](/P/mse-bnv)**
 - **[Finite-population correction for the variance of a sample mean](/P/meansamp-varcorr)**
+- **[Cramér-Rao inequality](/P/est-cr)**
+- **[Rao-Blackwell theorem](/P/est-rb)**
+- **[Lehmann-Scheffé theorem](/P/est-ls)**
 ### Interval estimates
 - *[Confidence interval](/D/ci)*
 - **[Construction of confidence intervals using Wilks' theorem](/P/ci-wilks)**
