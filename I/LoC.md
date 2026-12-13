@@ -784,11 +784,14 @@ Templates: **[Proof](/P/-temp-)** – *[Definition](/D/-temp-)*
 - **[Posterior credibility region excluding null hypothesis](/P/blr-pcr)**
 - **[Combined posterior distribution from independent data sets](/P/blr-postind)**
 - **[Log Bayes factor for comparison of two regression models](/P/blr-lbf)**
+- **[Joint posterior prediction](/P/blr-pred)**
 ### Bayesian linear regression with known covariance
 - **[Conjugate prior distribution](/P/blrkc-prior)**
 - **[Posterior distribution](/P/blrkc-post)**
 - **[Log model evidence](/P/blrkc-lme)**
 - **[Accuracy and complexity](/P/blrkc-anc)**
+- **[Prediction with correlated errors](/P/blrkc-pred)**
+- **[Entropy reduction from one observation](/P/blrkc-gain)**
 ### Ridge regression
 - *[Definition](/D/ridge)*
 - **[Tikhonov regularization](/P/ridge-tikreg)**
@@ -881,6 +884,7 @@ Templates: **[Proof](/P/-temp-)** – *[Definition](/D/-temp-)*
 - **[Posterior distribution](/P/poissexp-post)**
 - **[Posterior predictive distribution](/P/poissexp-postpred)**
 - **[Log model evidence](/P/poissexp-lme)**
+- **[Joint predictive mass and dependence](/P/poissexp-jointpred)**
 ## Frequency data
 ### Beta-distributed data
 - *[Definition](/D/beta-data)*
