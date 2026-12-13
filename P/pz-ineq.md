@@ -21,7 +21,7 @@ sources:
     pages: "retrieved on 2026-12-13"
     url: "https://en.wikipedia.org/wiki/Paley%E2%80%93Zygmund_inequality"
 
-proof_id: "P587"
+proof_id: "P644"
 shortcut: "pz-ineq"
 username: "theyounganimation-rgb"
 ---

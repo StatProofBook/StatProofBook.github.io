@@ -21,7 +21,7 @@ sources:
     pages: "retrieved on 2026-12-13"
     url: "https://en.wikipedia.org/wiki/Cantelli%27s_inequality"
 
-proof_id: "P586"
+proof_id: "P643"
 shortcut: "cantelli-ineq"
 username: "theyounganimation-rgb"
 ---
