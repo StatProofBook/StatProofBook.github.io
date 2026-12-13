@@ -892,6 +892,10 @@ Templates: **[Proof](/P/-temp-)** – *[Definition](/D/-temp-)*
 - *[Definition](/D/logreg)*
 - **[Probability and log-odds](/P/logreg-pnlo)**
 - **[Log-odds and probability](/P/logreg-lonp)**
+- **[Existence and uniqueness of the maximum likelihood estimate](/P/logreg-exist)**
+- **[Iteratively reweighted least squares](/P/logreg-irls)**
+- **[Outcome-dependent sampling](/P/logreg-selection)**
+- **[Conditional likelihood for matched pairs](/P/logreg-pair)**
 
 # Chapter IV: Model Selection
 ## Goodness-of-fit measures
