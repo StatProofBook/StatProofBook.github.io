@@ -95,7 +95,7 @@ v^\mathrm{T} \nabla^2\ell(\beta)v
 \end{split}
 $$
 
-For each non-zero $v$, full column rank ensures that $x_i^\mathrm{T} v\neq 0$ for some $i$. Multiplication by $2y_i-1 \in \left\lbrace -1,1 \left\lbrace$ preserves that non-zero product. The quadratic form is therefore strictly negative, proving strict concavity and the characterization of the unique maximum whenever it exists.
+For each non-zero $v$, full column rank ensures that $x_i^\mathrm{T} v\neq 0$ for some $i$. Multiplication by $2y_i-1 \in \right\rbrace -1,1 \left\lbrace$ preserves that non-zero product. The quadratic form is therefore strictly negative, proving strict concavity and the characterization of the unique maximum whenever it exists.
 
 It remains to show when the log-likelihood attains its maximum. First suppose that some non-zero $d$ satisfies $z_i^\mathrm{T} d\geq 0$ for all $i$. At least one of these products is positive by full column rank. On the ray $\beta+t d$, every term $\ln \Phi(z_i^\mathrm{T} \beta+t z_i^\mathrm{T} d)$ is nondecreasing in $t$, and the term with positive product is strictly increasing. Thus, every finite candidate can be improved.
 
