@@ -41,7 +41,7 @@ $$ \label{eq:logreg-exist-objective}
 L(\beta)=\sum_{i=1}^n h(s_i x_i\beta) \; ,\qquad h(u)=\log(1+e^{-u}) \; .
 $$
 
-Here $h'(u)=-1/(1+e^u)<0$ and $h''(u)=e^u/(1+e^u)^2>0$. If nonzero $v$ satisfies \eqref{eq:logreg-exist-condition}, at least one inequality is strict because $Xv\ne0$. Moving from any $\beta$ to $\beta+tv$, $t>0$, decreases at least one term and increases none. No finite minimum exists.
+Here $h^{\prime}(u)=-1/(1+e^u)<0$ and $h^{\prime\prime}(u)=e^u/(1+e^u)^2>0$. If nonzero $v$ satisfies \eqref{eq:logreg-exist-condition}, at least one inequality is strict because $Xv\ne0$. Moving from any $\beta$ to $\beta+tv$, $t>0$, decreases at least one term and increases none. No finite minimum exists.
 
 Otherwise every unit direction $v$ has at least one strictly negative signed projection. The continuous function $g(v)=\max_i(-s_i x_i v)$ is then positive on the compact unit sphere. It has a strictly positive minimum $c$. For any nonzero $\beta$, choose a row attaining this maximum at $v=\beta/\lVert\beta\rVert$. Since all terms are nonnegative and $h(u)\ge -u$,
 

@@ -50,4 +50,4 @@ $$ \label{eq:logreg-selection-bayes}
 \end{split}
 $$
 
-Taking the ratio cancels $d(x)$ and multiplies the population odds by $a_1/a_0$. Taking logs adds $\log(a_1/a_0)$ to the population log odds, proving \eqref{eq:logreg-selection-selected}. In particular, when comparing two covariate values $x$ and $x'$, the factor $a_1/a_0$ cancels in the ratio of the two sampled odds. The resulting odds ratio is $\exp((x-x')^\mathrm{T}\beta)$ in either population.
+Taking the ratio cancels $d(x)$ and multiplies the population odds by $a_1/a_0$. Taking logs adds $\log(a_1/a_0)$ to the population log odds, proving \eqref{eq:logreg-selection-selected}. In particular, when comparing two covariate values $x$ and $x^{\prime}$, the factor $a_1/a_0$ cancels in the ratio of the two sampled odds. The resulting odds ratio is $\exp((x-x^{\prime})^\mathrm{T}\beta)$ in either population.
