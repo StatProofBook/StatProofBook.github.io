@@ -662,6 +662,7 @@ Templates: **[Proof](/P/-temp-)** – *[Definition](/D/-temp-)*
 - **[Accuracy and complexity](/P/ug-anc)**
 - **[Cross-validated log model evidence](/P/ug-cvlme)**
 - **[Cross-validated log Bayes factor](/P/ug-cvlbf)**
+- **[Bias correction for the sample standard deviation](/P/ug-std)**
 ### Univariate Gaussian with known variance
 - *[Definition](/D/ugkv)*
 - **[Maximum likelihood estimation](/P/ugkv-mle)**
@@ -726,6 +727,8 @@ Templates: **[Proof](/P/-temp-)** – *[Definition](/D/-temp-)*
 - **[Conditional expectation and variance under Berkson error model](/P/slrbem-meanvar)**
 - **[Population least squares under the Berkson error model](/P/slrbem-popls)**
 - **[Least-squares regression line for orthogonal regression](/P/orthreg-ols)**
+- **[Attenuation under measurement error](/P/slr-atten)**
+- **[Slope as an average of pairwise slopes](/P/slr-pairs)**
 ### Multiple linear regression
 - *[Definition](/D/mlr)*
 - **[Special case of general linear model](/P/mlr-glm)**
@@ -787,7 +790,9 @@ Templates: **[Proof](/P/-temp-)** – *[Definition](/D/-temp-)*
 - **[Log model evidence](/P/blrkc-lme)**
 - **[Accuracy and complexity](/P/blrkc-anc)**
 ### Ridge regression
+- *[Definition](/D/ridge)*
 - **[Tikhonov regularization](/P/ridge-tikreg)**
+- **[Squared error risk](/P/ridge-risk)**
 ### Linear mixed model
 - *[Definition](/D/lmm)*
 ## Multivariate normal data
