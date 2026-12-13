@@ -4,6 +4,11 @@ title: "Definition by Author"
 ---
 
 
+### 916daigo (2 definitions)
+
+- [Probit model](/D/probit)
+- [Type I Pareto distribution](/D/pareto)
+
 ### adkipnis (1 definition)
 
 - [Linear mixed model](/D/lmm)

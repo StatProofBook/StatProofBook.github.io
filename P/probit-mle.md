@@ -2,12 +2,12 @@
 layout: proof
 mathjax: true
 
-author: "Codex (AI agent)"
+author: "916daigo with Codex (AI agent)"
 affiliation: ""
 e_mail: ""
 date: 2026-11-30 05:36:40
 
-title: "Maximum likelihood estimation for the binary probit model"
+title: "Maximum likelihood estimation for the probit model"
 chapter: "Statistical Models"
 section: "Categorical data"
 topic: "Probit model"
@@ -31,23 +31,23 @@ username: "916daigo"
 ---
 
 
-**Theorem:** Consider a [binary probit regression model](/D/probit) with observed responses $y_i$. Let $z_i = (2y_i - 1) x_i$ and $\lambda(t) = \phi(t)/\Phi(t)$, where $\phi$ and $\Phi$ are the density and cumulative distribution function of the [standard normal distribution](/D/snorm), respectively. Any finite maximum likelihood estimate satisfies
+**Theorem:** Consider a [binary probit regression model](/D/probit) with [observed responses](/D/data) $y_i$. Let $z_i = (2y_i - 1) x_i$ and $\lambda(t) = \phi(t)/\Phi(t)$, where $\phi$ and $\Phi$ are the [density](/D/pdf) and [cumulative distribution function](/D/cdf) of the [standard normal distribution](/D/snorm), respectively. Any finite [maximum likelihood estimate](/D/mle) satisfies
 
 $$ \label{eq:probit-mle-score}
-\sum_{i = 1}^{n} z_i \lambda(z_i^\mathrm{T} \hat{\beta}) = 0_{p \times 1} \; .
+\sum_{i = 1}^{n} z_i \, \lambda(z_i^\mathrm{T} \hat{\beta}) = 0_{p \times 1} \; .
 $$
 
-If the design matrix $X$ has full column rank, any solution is the unique maximum. Under the same rank assumption, a finite maximum exists if and only if for every nonzero $d\in\mathbb{R}^p$ at least one $i$ has $z_i^\mathrm{T} d<0$.
+If the design matrix $X$ has full column rank, any solution is the unique maximum. Under the same rank assumption, a finite maximum exists, if and only if, for every non-zero $d\in\mathbb{R}^p$, at least one $i$ has $z_i^\mathrm{T} d<0$.
 
 
-**Proof:** Conditional independence and the Bernoulli probabilities give the likelihood
+**Proof:** [Conditional independence](/D/ind-cond) and the [Bernoulli probabilities](/P/bern-pmf) give the [likelihood function](/D/lf)
 
 $$
 L(\beta) = \prod_{i = 1}^{n} \Phi(x_i^\mathrm{T} \beta)^{y_i}
-          [1-\Phi(x_i^\mathrm{T} \beta)]^{1-y_i}.
+           [1-\Phi(x_i^\mathrm{T} \beta)]^{1-y_i} \; .
 $$
 
-For $y_i=1$ the factor is $\Phi(x_i^\mathrm{T} \beta)=\Phi(z_i^\mathrm{T} \beta)$. For $y_i=0$, the identity $1-\Phi(t)=\Phi(-t)$ gives the factor $\Phi(-x_i^\mathrm{T} \beta)=\Phi(z_i^\mathrm{T} \beta)$. Thus
+For $y_i=1$ the factor is $\Phi(x_i^\mathrm{T} \beta)=\Phi(z_i^\mathrm{T} \beta)$. For $y_i=0$, the identity $1-\Phi(t)=\Phi(-t)$ gives the factor $\Phi(-x_i^\mathrm{T} \beta)=\Phi(z_i^\mathrm{T} \beta)$. Thus,
 
 $$
 \begin{split}
@@ -56,7 +56,7 @@ $$
  &= \sum_{i = 1}^{n} \ln \Phi(z_i^\mathrm{T} \beta),\\
 \nabla\ell(\beta)
  &= \sum_{i = 1}^{n} \frac{\phi(z_i^\mathrm{T} \beta)}{\Phi(z_i^\mathrm{T} \beta)} z_i\\
- &= \sum_{i = 1}^{n} z_i \lambda(z_i^\mathrm{T} \beta).
+ &= \sum_{i = 1}^{n} z_i \lambda(z_i^\mathrm{T} \beta) \; .
 \end{split}
 $$
 
@@ -67,7 +67,7 @@ $$
 \lambda'(t)
  &= \frac{\phi'(t)\Phi(t)-\phi(t)\Phi'(t)}{\Phi(t)^2}\\
  &= \frac{-t\phi(t)\Phi(t)-\phi(t)^2}{\Phi(t)^2}\\
- &= -\lambda(t)[t+\lambda(t)].
+ &= -\lambda(t)[t+\lambda(t)] \; .
 \end{split}
 $$
 
@@ -89,18 +89,17 @@ $$
 \begin{split}
 \nabla^2\ell(\beta)
  &= \sum_{i = 1}^{n} \lambda'(z_i^\mathrm{T} \beta)z_i z_i^\mathrm{T} \\
- &= -\sum_{i = 1}^{n} w(z_i^\mathrm{T} \beta)z_i z_i^\mathrm{T} ,\\
+ &= -\sum_{i = 1}^{n} w(z_i^\mathrm{T} \beta)z_i z_i^\mathrm{T} \; ,\\
 v^\mathrm{T} \nabla^2\ell(\beta)v
- &= -\sum_{i = 1}^{n} w(z_i^\mathrm{T} \beta)(z_i^\mathrm{T} v)^2.
+ &= -\sum_{i = 1}^{n} w(z_i^\mathrm{T} \beta)(z_i^\mathrm{T} v)^2 \; .
 \end{split}
 $$
 
-For each nonzero $v$, full column rank ensures that $x_i^\mathrm{T} v\neq 0$ for some $i$. Multiplication by $2y_i-1\in\{-1,1\}$ preserves that nonzero product. The quadratic form is therefore strictly negative, proving strict concavity and the characterization of the unique maximum whenever it exists.
+For each non-zero $v$, full column rank ensures that $x_i^\mathrm{T} v\neq 0$ for some $i$. Multiplication by $2y_i-1 \in \left\lbrace -1,1 \left\lbrace$ preserves that non-zero product. The quadratic form is therefore strictly negative, proving strict concavity and the characterization of the unique maximum whenever it exists.
 
+It remains to show when the log-likelihood attains its maximum. First suppose that some non-zero $d$ satisfies $z_i^\mathrm{T} d\geq 0$ for all $i$. At least one of these products is positive by full column rank. On the ray $\beta+t d$, every term $\ln \Phi(z_i^\mathrm{T} \beta+t z_i^\mathrm{T} d)$ is nondecreasing in $t$, and the term with positive product is strictly increasing. Thus, every finite candidate can be improved.
 
-It remains to show when the log-likelihood attains its maximum. First suppose that some nonzero $d$ satisfies $z_i^\mathrm{T} d\geq 0$ for all $i$. At least one of these products is positive by full column rank. On the ray $\beta+t d$, every term $\ln \Phi(z_i^\mathrm{T} \beta+t z_i^\mathrm{T} d)$ is nondecreasing in $t$, and the term with positive product is strictly increasing. Thus every finite candidate can be improved.
-
-Conversely, assume every nonzero direction has a negative product with at least one $z_i$. Write $K=\{\beta:\ell(\beta)\geq\ell(0)\}$. If $K$ were unbounded, we could choose $\beta_k\in K$ with $\|\beta_k\|\to\infty$. The unit sphere is compact, so along a subsequence the directions $\beta_k/\|\beta_k\|$ converge to some unit vector $d$. Choose an index $i$ for which $z_i^\mathrm{T} d<0$ and set $c=-z_i^\mathrm{T} d/2>0$. For all sufficiently large $k$ in that subsequence,
+Conversely, assume every non-zero direction has a negative product with at least one $z_i$. Write $K=\{\beta:\ell(\beta)\geq\ell(0)\}$. If $K$ were unbounded, we could choose $\beta_k\in K$ with $\|\beta_k\|\to\infty$. The unit sphere is compact, so along a subsequence the directions $\beta_k/\|\beta_k\|$ converge to some unit vector $d$. Choose an index $i$ for which $z_i^\mathrm{T} d<0$ and set $c=-z_i^\mathrm{T} d/2>0$. For all sufficiently large $k$ in that subsequence,
 
 $$
 z_i^\mathrm{T} \beta_k\leq -c\|\beta_k\|\longrightarrow -\infty .
@@ -116,9 +115,7 @@ $$ \label{eq:probit-newton}
 (Z^\mathrm{T} WZ) \Delta = Z^\mathrm{T} r \; .
 $$
 
-The next iterate is $\beta + \Delta$.
-
-For an intercept alone, let $\bar{y} = \frac{1}{n} \sum_{i = 1}^{n} y_i$. Using $\phi(-t)=\phi(t)$ and $\Phi(-t)=1-\Phi(t)$, the score is
+The next iterate is $\beta + \Delta$. For an intercept alone, let $\bar{y} = \frac{1}{n} \sum_{i = 1}^{n} y_i$. Using $\phi(-t)=\phi(t)$ and $\Phi(-t)=1-\Phi(t)$, the score is
 
 $$
 \begin{split}

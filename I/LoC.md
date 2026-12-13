@@ -563,6 +563,9 @@ Templates: **[Proof](/P/-temp-)** – *[Definition](/D/-temp-)*
 - **[Relationship to bivariate normal distribution](/P/vm-bvn)**
 - **[Probability density function](/P/vm-pdf)**
 - **[Full width at half maximum](/P/vm-fwhm)**
+### Pareto distribution
+- *[Definition](/D/pareto)*
+- **[Relationship to the exponential distribution](/P/pareto-exp)**
 ## Multivariate continuous distributions
 ### Multivariate normal distribution
 - *[Definition](/D/mvn)*
@@ -892,6 +895,9 @@ Templates: **[Proof](/P/-temp-)** – *[Definition](/D/-temp-)*
 - *[Definition](/D/logreg)*
 - **[Probability and log-odds](/P/logreg-pnlo)**
 - **[Log-odds and probability](/P/logreg-lonp)**
+### Probit model
+- *[Definition](/D/probit)*
+- **[Maximum likelihood estimation](/P/probit-mle)**
 
 # Chapter IV: Model Selection
 ## Goodness-of-fit measures

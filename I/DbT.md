@@ -231,6 +231,7 @@ title: "Definition by Topic"
 - [Probability mass function](/D/pmf)
 - [Probability space](/D/prob-spc)
 - [Probability-generating function](/D/pgf)
+- [Probit model](/D/probit)
 - [Projection matrix](/D/pmat)
 - [Proper scoring rule](/D/psr)
 
@@ -302,6 +303,7 @@ title: "Definition by Topic"
 - [Transformed general linear model](/D/tglm)
 - [Treatment sum of squares](/D/trss)
 - [Two-way analysis of variance](/D/anova2)
+- [Type I Pareto distribution](/D/pareto)
 
 ### U
 

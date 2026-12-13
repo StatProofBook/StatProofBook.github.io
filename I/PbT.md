@@ -304,6 +304,7 @@ title: "Proof by Topic"
 - [Maximum likelihood estimation for simple linear regression](/P/slr-mle2)
 - [Maximum likelihood estimation for the general linear model](/P/glm-mle)
 - [Maximum likelihood estimation for the Poisson distribution with exposure values](/P/poissexp-mle)
+- [Maximum likelihood estimation for the probit model](/P/probit-mle)
 - [Maximum likelihood estimation for the univariate Gaussian](/P/ug-mle)
 - [Maximum likelihood estimation for the univariate Gaussian with known variance](/P/ugkv-mle)
 - [Maximum likelihood estimation for univariate von Mises data](/P/vm-mle)
@@ -562,6 +563,7 @@ title: "Proof by Topic"
 - [Relationship between residual variance and sample variance in simple linear regression](/P/slr-resvar)
 - [Relationship between signal-to-noise ratio and maximum log-likelihood](/P/snr-mll)
 - [Relationship between signal-to-noise ratio and R²](/P/snr-rsq)
+- [Relationship between the Pareto and exponential distributions](/P/pareto-exp)
 - [Reparametrization for one-way analysis of variance](/P/anova1-repara)
 
 ### S

@@ -2,7 +2,7 @@
 layout: definition
 mathjax: true
 
-author: "Codex (AI agent)"
+author: "916daigo with Codex (AI agent)"
 affiliation: ""
 e_mail: ""
 date: 2026-12-12 02:00:00
@@ -26,7 +26,7 @@ username: "916daigo"
 ---
 
 
-**Definition:** A [random variable](/D/rvar) $X$ has the Type I Pareto distribution with lower endpoint $m > 0$ and shape $a > 0$ if and only if its survival function is
+**Definition:** A [random variable](/D/rvar) $X$ has the Type I Pareto distribution with lower endpoint $m > 0$ and shape $a > 0$, if and only if its [survival function](/D/sf) is
 
 $$ \label{eq:pareto-survival}
 \mathrm{Pr}(X > x) = \left\{
