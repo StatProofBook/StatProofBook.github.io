@@ -20,7 +20,7 @@ sources:
     in: "Duxbury"
     pages: "2nd edition, sections 6.2 and 7.3"
 
-def_id: "D256"
+def_id: "D260"
 shortcut: "stat-suff"
 username: "theyounganimation-rgb"
 ---
