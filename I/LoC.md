@@ -111,6 +111,7 @@ Templates: **[Proof](/P/-temp-)** – *[Definition](/D/-temp-)*
 - **[Moment-generating function of arbitrary function](/P/mgf-fct)**
 - **[Moment-generating function of linear transformation](/P/mgf-ltt)**
 - **[Moment-generating function of linear combination](/P/mgf-lincomb)**
+- **[Hoeffding's lemma](/P/hoeff-lem)**
 ### Probability-generating function
 - *[Definition](/D/pgf)*
 - **[Probability-generating function in terms of expected value](/P/pgf-mean)**
@@ -149,6 +150,11 @@ Templates: **[Proof](/P/-temp-)** – *[Definition](/D/-temp-)*
 - **[Expectation of a bilinear form](/P/mean-blf)**
 - *[Expected value of a random matrix](/D/mean-rmat)*
 - **[Expectation of a trace](/P/mean-tr)**
+- **[Cantelli's inequality](/P/cantelli-ineq)**
+- **[Paley-Zygmund inequality](/P/pz-ineq)**
+- **[Hoeffding's inequality](/P/hoeff-ineq)**
+- **[Bernstein's inequality](/P/bern-ineq)**
+- **[McDiarmid's inequality](/P/mcdiarmid-ineq)**
 ### Variance
 - *[Definition](/D/var)*
 - *[Sample variance](/D/var-samp)*
@@ -163,6 +169,8 @@ Templates: **[Proof](/P/-temp-)** – *[Definition](/D/-temp-)*
 - **[Additivity under independence](/P/var-add)**
 - **[Law of total variance](/P/var-tot)**
 - *[Precision](/D/prec)*
+- **[Bhatia-Davis inequality](/P/var-bd)**
+- **[Efron-Stein inequality](/P/efron-stein)**
 ### Skewness
 - *[Definition](/D/skew)*
 - *[Sample skewness](/D/skew-samp)*
