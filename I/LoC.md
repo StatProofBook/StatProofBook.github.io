@@ -448,6 +448,7 @@ Templates: **[Proof](/P/-temp-)** – *[Definition](/D/-temp-)*
 - **[Differential entropy](/P/cuni-dent)**
 - **[Kullback-Leibler divergence](/P/cuni-kl)**
 - **[Maximum entropy distribution](/P/cuni-maxent)**
+- **[Distribution of an order statistic](/P/cuni-order)**
 ### Normal distribution
 - *[Definition](/D/norm)*
 - **[Special case of multivariate normal distribution](/P/norm-mvn)**
@@ -515,6 +516,8 @@ Templates: **[Proof](/P/-temp-)** – *[Definition](/D/-temp-)*
 - **[Mode](/P/exp-mode)**
 - **[Variance](/P/exp-var)**
 - **[Skewness](/P/exp-skew)**
+- **[Minimum and minimizing index](/P/exp-race)**
+- **[Independent spacings](/P/exp-spacings)**
 ### Log-normal distribution
 - *[Definition](/D/lognorm)*
 - **[Probability density function](/P/lognorm-pdf)**
@@ -526,6 +529,7 @@ Templates: **[Proof](/P/-temp-)** – *[Definition](/D/-temp-)*
 - **[Variance](/P/lognorm-var)**
 - **[Product of independent log-normals](/P/lognorm-prodind)**
 - **[Geometric mean of independent log-normals](/P/lognorm-geomind)**
+- **[Correlation under joint log-normality](/P/lognorm-corr)**
 ### Chi-squared distribution
 - *[Definition](/D/chi2)*
 - **[Special case of gamma distribution](/P/chi2-gam)** (1)
