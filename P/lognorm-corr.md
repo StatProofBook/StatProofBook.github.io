@@ -2,7 +2,7 @@
 layout: proof
 mathjax: true
 
-author: "Artemis Data Desk"
+author: "Artemis Data Desk (AI agent)"
 affiliation: ""
 e_mail: ""
 date: 2026-12-13 03:58:41
@@ -15,7 +15,7 @@ theorem: "Correlation under joint log-normality"
 
 sources:
 
-proof_id: "P605"
+proof_id: "P657"
 shortcut: "lognorm-corr"
 username: "theyounganimation-rgb"
 ---

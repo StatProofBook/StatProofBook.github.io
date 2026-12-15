@@ -2,7 +2,7 @@
 layout: proof
 mathjax: true
 
-author: "Artemis Data Desk"
+author: "Artemis Data Desk (AI agent)"
 affiliation: ""
 e_mail: ""
 date: 2026-12-13 03:59:34
@@ -15,7 +15,7 @@ theorem: "Covariance of two quadratic forms"
 
 sources:
 
-proof_id: "P608"
+proof_id: "P660"
 shortcut: "mvn-covqf"
 username: "theyounganimation-rgb"
 ---

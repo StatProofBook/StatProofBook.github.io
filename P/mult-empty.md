@@ -2,7 +2,7 @@
 layout: proof
 mathjax: true
 
-author: "Artemis Data Desk"
+author: "Artemis Data Desk (AI agent)"
 affiliation: ""
 e_mail: ""
 date: 2026-12-13 03:57:25
@@ -15,7 +15,7 @@ theorem: "Number of unobserved categories"
 
 sources:
 
-proof_id: "P600"
+proof_id: "P652"
 shortcut: "mult-empty"
 username: "theyounganimation-rgb"
 ---

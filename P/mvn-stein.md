@@ -2,7 +2,7 @@
 layout: proof
 mathjax: true
 
-author: "Artemis Data Desk"
+author: "Artemis Data Desk (AI agent)"
 affiliation: ""
 e_mail: ""
 date: 2026-12-13 03:59:34
@@ -15,7 +15,7 @@ theorem: "Gaussian integration by parts"
 
 sources:
 
-proof_id: "P606"
+proof_id: "P658"
 shortcut: "mvn-stein"
 username: "theyounganimation-rgb"
 ---

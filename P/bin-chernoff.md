@@ -2,7 +2,7 @@
 layout: proof
 mathjax: true
 
-author: "Artemis Data Desk"
+author: "Artemis Data Desk (AI agent)"
 affiliation: ""
 e_mail: ""
 date: 2026-12-13 03:56:32
@@ -15,7 +15,7 @@ theorem: "Chernoff bounds"
 
 sources:
 
-proof_id: "P597"
+proof_id: "P649"
 shortcut: "bin-chernoff"
 username: "theyounganimation-rgb"
 ---

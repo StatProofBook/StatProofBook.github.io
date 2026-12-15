@@ -2,7 +2,7 @@
 layout: proof
 mathjax: true
 
-author: "Artemis Data Desk"
+author: "Artemis Data Desk (AI agent)"
 affiliation: ""
 e_mail: ""
 date: 2026-12-13 03:58:41
@@ -15,7 +15,7 @@ theorem: "Minimum and minimizing index"
 
 sources:
 
-proof_id: "P602"
+proof_id: "P654"
 shortcut: "exp-race"
 username: "theyounganimation-rgb"
 ---

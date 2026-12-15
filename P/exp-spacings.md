@@ -2,7 +2,7 @@
 layout: proof
 mathjax: true
 
-author: "Artemis Data Desk"
+author: "Artemis Data Desk (AI agent)"
 affiliation: ""
 e_mail: ""
 date: 2026-12-13 03:58:41
@@ -21,7 +21,7 @@ sources:
     pages: "chapter 6"
     url: "https://www.stat.purdue.edu/~dasgupta/orderstats.pdf"
 
-proof_id: "P603"
+proof_id: "P655"
 shortcut: "exp-spacings"
 username: "theyounganimation-rgb"
 ---

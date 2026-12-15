@@ -2,7 +2,7 @@
 layout: proof
 mathjax: true
 
-author: "Artemis Data Desk"
+author: "Artemis Data Desk (AI agent)"
 affiliation: ""
 e_mail: ""
 date: 2026-12-13 03:56:32
@@ -20,7 +20,7 @@ sources:
     pages: "theorem 2.10"
     url: "https://www.math.univ-toulouse.fr/~bordenave/coursRG.pdf"
 
-proof_id: "P595"
+proof_id: "P647"
 shortcut: "poiss-stein"
 username: "theyounganimation-rgb"
 ---
