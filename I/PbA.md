@@ -7,7 +7,7 @@ title: "Proof by Author"
 ### 916daigo (2 proofs)
 
 - [Maximum likelihood estimation for the probit model](/P/probit-mle)
-- [Relationship between the Pareto and exponential distributions](/P/pareto-exp)
+- [Relationship between the Pareto and exponential distribution](/P/pareto-exp)
 
 ### adkipnis (1 proof)
 
@@ -22,6 +22,11 @@ title: "Proof by Author"
 - [Importance weights for cross-validation](/P/cv-iw)
 - [Leave-one-out posterior predictive density is harmonic mean of the likelihood](/P/cv-loo)
 - [Posterior predictive distribution is a marginal distribution of the joint likelihood](/P/postpred-jl)
+
+### apolmig (2 proofs)
+
+- [Expected number of draws to collect every coupon type](/P/coupon-mean)
+- [Probability of a shared birthday](/P/bday-prob)
 
 ### AtticKnight (4 proofs)
 

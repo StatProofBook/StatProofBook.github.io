@@ -169,6 +169,7 @@ title: "Proof by Topic"
 - [Expectation of the cross-validated log Bayes factor for the univariate Gaussian with known variance](/P/ugkv-cvlbfmean)
 - [Expectation of the log Bayes factor for the univariate Gaussian with known variance](/P/ugkv-lbfmean)
 - [Expected log-determinant of a Wishart random matrix](/P/wish-logdetmean)
+- [Expected number of draws to collect every coupon type](/P/coupon-mean)
 - [Expected value of a non-negative random variable](/P/mean-nnrvar)
 - [Expected value of the trace of a matrix](/P/mean-tr)
 - [Expected value of x times ln(x) for a gamma distribution](/P/gam-xlogx)
@@ -498,6 +499,7 @@ title: "Proof by Topic"
 - [Probability mass function of the discrete uniform distribution](/P/duni-pmf)
 - [Probability mass function of the multinomial distribution](/P/mult-pmf)
 - [Probability mass function of the Poisson distribution](/P/poiss-pmf)
+- [Probability of a shared birthday](/P/bday-prob)
 - [Probability of exhaustive events](/P/prob-exh)
 - [Probability of exhaustive events](/P/prob-exh2)
 - [Probability of normal random variable being within standard deviations from its mean](/P/norm-probstd)
@@ -563,7 +565,7 @@ title: "Proof by Topic"
 - [Relationship between residual variance and sample variance in simple linear regression](/P/slr-resvar)
 - [Relationship between signal-to-noise ratio and maximum log-likelihood](/P/snr-mll)
 - [Relationship between signal-to-noise ratio and R²](/P/snr-rsq)
-- [Relationship between the Pareto and exponential distributions](/P/pareto-exp)
+- [Relationship between the Pareto and exponential distribution](/P/pareto-exp)
 - [Reparametrization for one-way analysis of variance](/P/anova1-repara)
 
 ### S

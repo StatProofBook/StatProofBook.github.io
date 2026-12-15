@@ -21,13 +21,13 @@ sources:
     pages: "Section 3.1, Example 3.3, pp. 77-78"
     url: "https://math.dartmouth.edu/~prob/prob/OLD/prob.pdf#page=85"
 
-proof_id: "P581"
+proof_id: "P588"
 shortcut: "bday-prob"
 username: "apolmig"
 ---
 
 
-**Theorem:** Suppose that $n$ people have [independent](/D/ind) birthdays, each uniformly distributed over the same $m$ possible dates, where $m \geq 1$ and $n \geq 0$ are integers. Let $B_n$ be the event that at least two people share a birthday. Then
+**Theorem:** Suppose that $n$ people have [independent](/D/ind) birthdays, each uniformly distributed over the same $m$ possible dates, where $m \geq 1$ and $n \geq 0$ are integers. Let $B_n$ be the event that at least two people have the same birthday. Then,
 
 $$ \label{eq:bday-prob}
 p(B_n) =
@@ -38,7 +38,7 @@ p(B_n) =
 $$
 
 
-**Proof:** For $n \leq m$, consider the [complement](/P/prob-comp) of $B_n$. It consists of the ordered lists of $n$ birthdays in which every date is different. Independence and uniformity give each of the $m^n$ ordered lists the same probability.
+**Proof:** For $n \leq m$, consider the [complement](/P/prob-comp) of $B_n$, denoted as $\overline{B_n}$. It consists of the ordered lists of $n$ birthdays in which every date is different. Independence and uniformity give each of the $m^n$ ordered lists the same probability.
 
 After $j$ distinct dates have been assigned, there are $m-j$ choices for the next date that keep all birthdays distinct. Multiplying the numbers of choices gives
 
@@ -50,6 +50,6 @@ p(\overline{B_n})
 \end{split}
 $$
 
-For $n=0$ the product is empty and equals one. Taking the complement gives the first case of \eqref{eq:bday-prob}. For $n>m$ there are more people than dates, so a shared birthday is certain.
+For $n=0$, the product is empty and equals one. Taking the complement gives the first case of \eqref{eq:bday-prob}. For $n>m$, there are more people than dates, so a shared birthday [is certain](/D/almost-sure).
 
-For example, with $m=365$, the probabilities for 22 and 23 people are approximately $0.4757$ and $0.5073$. A shared birthday persists when another person joins the group, so 23 is the smallest group size for which the probability exceeds one half under this model.
+For example, with $m=365$ as well as $n=22$ and $n=23$, we have $p(B_{22}) \approx 0.4757$ and $p(B_{23}) \approx 0.5073$. A shared birthday persists when another person joins the group, so 23 is the smallest group size for which the probability exceeds $1/2$ under this model.
