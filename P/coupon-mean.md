@@ -44,6 +44,7 @@ p(W_j>0) &= 1 \\
 p(W_j>r) &=(j/m)^r
 \quad \text{for} \quad
 r = 1,2,\ldots \; .
+\end{split}
 $$
 
 Since $j/m<1$, this tail tends to zero and the stage ends [almost surely](/D/almost-sure). For a positive integer waiting time, count one for each $r=0,\ldots,W_j-1$ using the [indicator function](/D/ind-fct):
