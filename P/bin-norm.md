@@ -2,7 +2,7 @@
 layout: proof
 mathjax: true
 
-author: "AtticKnight"
+author: "OpenAI Codex on behalf of AtticKnight"
 affiliation: ""
 e_mail: ""
 date: 2026-11-23 08:05:00

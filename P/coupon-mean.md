@@ -70,8 +70,8 @@ $$ \label{eq:coupon-sum}
 \mathrm{E}(T_m)
 &= \sum_{j=0}^{m-1}\mathrm{E}(W_j) \\
 &= \sum_{j=0}^{m-1}\frac{m}{m-j} \\
-&= m\sum_{k=1}^{m}\frac{1}{k} \; ,
+&= m\sum_{k=1}^{m}\frac{1}{k} \; .
 \end{split}
 $$
 
-which proves \eqref{eq:coupon-mean}. For example, for $m=3$ types of coupons, the stages take an average of $1$, $3/2$, and $3$ draws, giving $\mathrm{E}(T_m) = 11/2$ draws in total.
+This proves \eqref{eq:coupon-mean}. For example, for $m=3$ types of coupons, the stages take an average of $1$, $3/2$, and $3$ draws, giving $\mathrm{E}(T_m) = 11/2$ draws in total.
