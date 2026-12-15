@@ -2,7 +2,7 @@
 layout: proof
 mathjax: true
 
-author: "Ljx000888"
+author: "Ljx000888 (AI-assisted)"
 affiliation: ""
 e_mail: ""
 date: 2026-11-25 10:06:00

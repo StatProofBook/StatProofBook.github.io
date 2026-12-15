@@ -7,7 +7,7 @@ affiliation: ""
 e_mail: ""
 date: 2026-11-30 01:03:00
 
-title: "Relationship between the Pareto and exponential distributions"
+title: "Relationship between the Pareto and exponential distribution"
 chapter: "Probability Distributions"
 section: "Univariate continuous distributions"
 topic: "Pareto distribution"

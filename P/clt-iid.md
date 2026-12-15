@@ -2,7 +2,7 @@
 layout: proof
 mathjax: true
 
-author: "AtticKnight"
+author: "OpenAI Codex on behalf of AtticKnight"
 affiliation: ""
 e_mail: ""
 date: 2026-11-25 11:48:00
@@ -30,7 +30,7 @@ username: "AtticKnight"
 **Theorem:** Let $X_1,X_2,\ldots$ be [independent and identically distributed](/D/iid) real [random variables](/D/rvar) with [mean](/D/mean) $\mu \in \mathbb{R}$ and [variance](/D/var) $0 < \sigma^2 < \infty$. Let $\bar{X}_n$ denote their [sample mean](/D/mean-samp) and let $\Phi$ be the [standard normal](/D/snorm) [distribution function](/D/cdf). For every real $x$, it then holds that
 
 $$ \label{eq:clt-iid}
-\lim_{n \to \infty} \Pr\!\left( \frac{\sqrt{n}(\bar{X}_n-\mu)}{\sigma} \leq x \right) = \Phi(x) \; .
+\lim_{n \to \infty} \mathrm{Pr}\!\left( \frac{\sqrt{n}(\bar{X}_n-\mu)}{\sigma} \leq x \right) = \Phi(x) \; .
 $$
 
 

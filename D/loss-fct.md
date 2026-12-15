@@ -32,7 +32,7 @@ $$ \label{eq:loss-fct}
 L: \mathcal{A} \times \Theta \to [0,\infty), \quad (a,\theta) \mapsto L(a,\theta) \; .
 $$
 
-When $a$ is an estimate of a real parameter $\theta$, the squared error loss function is defined as
+When $a$ is an [estimate](/D/est) of a real parameter $\theta$, the squared error loss function is defined as
 
 $$ \label{eq:loss-sqerr}
 L(a,\theta) = (a-\theta)^2 \; .

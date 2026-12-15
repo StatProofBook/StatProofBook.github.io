@@ -888,6 +888,9 @@ Templates: **[Proof](/P/-temp-)** – *[Definition](/D/-temp-)*
 - **[Posterior predictive distribution](/P/poissexp-postpred)**
 - **[Log model evidence](/P/poissexp-lme)**
 - **[Joint predictive mass and dependence](/P/poissexp-jointpred)**
+### Other data sets
+- **[Birthday problem](/P/bday-prob)**
+- **[Coupon collector's problem](/P/coupon-mean)**
 ## Frequency data
 ### Beta-distributed data
 - *[Definition](/D/beta-data)*
