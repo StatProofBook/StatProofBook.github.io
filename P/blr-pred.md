@@ -2,7 +2,7 @@
 layout: proof
 mathjax: true
 
-author: "Artemis Data Desk"
+author: "Artemis Data Desk (AI agent)"
 affiliation: ""
 e_mail: ""
 date: 2026-12-13 04:06:38
@@ -15,7 +15,7 @@ theorem: "Joint posterior prediction"
 
 sources:
 
-proof_id: "P623"
+proof_id: "P675"
 shortcut: "blr-pred"
 username: "theyounganimation-rgb"
 ---

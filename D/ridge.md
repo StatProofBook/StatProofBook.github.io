@@ -2,7 +2,7 @@
 layout: definition
 mathjax: true
 
-author: "Artemis Data Desk"
+author: "Artemis Data Desk (AI agent)"
 affiliation: ""
 e_mail: ""
 date: 2026-12-13 04:05:20
@@ -21,7 +21,7 @@ sources:
     pages: "vol. 12, no. 1, pp. 55-67"
     url: "https://homepages.math.uic.edu/~lreyzin/papers/ridge.pdf"
 
-def_id: "D259"
+def_id: "D263"
 shortcut: "ridge"
 username: "theyounganimation-rgb"
 ---

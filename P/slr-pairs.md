@@ -2,7 +2,7 @@
 layout: proof
 mathjax: true
 
-author: "Artemis Data Desk"
+author: "Artemis Data Desk (AI agent)"
 affiliation: ""
 e_mail: ""
 date: 2026-12-13 04:05:20
@@ -15,7 +15,7 @@ theorem: "Slope as an average of pairwise slopes"
 
 sources:
 
-proof_id: "P619"
+proof_id: "P671"
 shortcut: "slr-pairs"
 username: "theyounganimation-rgb"
 ---

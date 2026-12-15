@@ -2,7 +2,7 @@
 layout: proof
 mathjax: true
 
-author: "Artemis Data Desk"
+author: "Artemis Data Desk (AI agent)"
 affiliation: ""
 e_mail: ""
 date: 2026-12-13 04:03:14
@@ -15,7 +15,7 @@ theorem: "Conditional likelihood for matched pairs"
 
 sources:
 
-proof_id: "P613"
+proof_id: "P665"
 shortcut: "logreg-pair"
 username: "theyounganimation-rgb"
 ---

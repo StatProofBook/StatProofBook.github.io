@@ -2,7 +2,7 @@
 layout: proof
 mathjax: true
 
-author: "Artemis Data Desk"
+author: "Artemis Data Desk (AI agent)"
 affiliation: ""
 e_mail: ""
 date: 2026-12-13 04:04:08
@@ -15,7 +15,7 @@ theorem: "Equality of ordinary and generalized least squares"
 
 sources:
 
-proof_id: "P617"
+proof_id: "P669"
 shortcut: "mlr-olsgls"
 username: "theyounganimation-rgb"
 ---

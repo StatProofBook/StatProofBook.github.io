@@ -2,7 +2,7 @@
 layout: proof
 mathjax: true
 
-author: "Artemis Data Desk"
+author: "Artemis Data Desk (AI agent)"
 affiliation: ""
 e_mail: ""
 date: 2026-12-13 04:05:20
@@ -15,7 +15,7 @@ theorem: "Bias correction for the sample standard deviation"
 
 sources:
 
-proof_id: "P620"
+proof_id: "P672"
 shortcut: "ug-std"
 username: "theyounganimation-rgb"
 ---

@@ -2,7 +2,7 @@
 layout: proof
 mathjax: true
 
-author: "Artemis Data Desk"
+author: "Artemis Data Desk (AI agent)"
 affiliation: ""
 e_mail: ""
 date: 2026-12-13 04:06:38
@@ -15,7 +15,7 @@ theorem: "Joint predictive mass and dependence"
 
 sources:
 
-proof_id: "P625"
+proof_id: "P677"
 shortcut: "poissexp-jointpred"
 username: "theyounganimation-rgb"
 ---

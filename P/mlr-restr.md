@@ -2,7 +2,7 @@
 layout: proof
 mathjax: true
 
-author: "Artemis Data Desk"
+author: "Artemis Data Desk (AI agent)"
 affiliation: ""
 e_mail: ""
 date: 2026-12-13 04:04:08
@@ -15,7 +15,7 @@ theorem: "Linearly restricted least squares"
 
 sources:
 
-proof_id: "P614"
+proof_id: "P666"
 shortcut: "mlr-restr"
 username: "theyounganimation-rgb"
 ---
