@@ -2,7 +2,7 @@
 layout: proof
 mathjax: true
 
-author: "Artemis Data Desk"
+author: "Artemis Data Desk (AI agent)"
 affiliation: ""
 e_mail: ""
 date: 2026-12-13 03:51:36
@@ -21,7 +21,7 @@ sources:
     pages: "retrieved on 2026-12-13"
     url: "https://en.wikipedia.org/wiki/Paley%E2%80%93Zygmund_inequality"
 
-proof_id: "P644"
+proof_id: "P639"
 shortcut: "pz-ineq"
 username: "theyounganimation-rgb"
 ---

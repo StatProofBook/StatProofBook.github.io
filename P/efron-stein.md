@@ -2,7 +2,7 @@
 layout: proof
 mathjax: true
 
-author: "Artemis Data Desk"
+author: "Artemis Data Desk (AI agent)"
 affiliation: ""
 e_mail: ""
 date: 2026-12-13 03:52:55
@@ -21,7 +21,7 @@ sources:
     pages: "lecture 10"
     url: "https://psdey.web.illinois.edu/math595fa19/lec10.pdf"
 
-proof_id: "P592"
+proof_id: "P644"
 shortcut: "efron-stein"
 username: "theyounganimation-rgb"
 ---

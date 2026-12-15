@@ -2,7 +2,7 @@
 layout: proof
 mathjax: true
 
-author: "Artemis Data Desk"
+author: "Artemis Data Desk (AI agent)"
 affiliation: ""
 e_mail: ""
 date: 2026-12-13 03:52:55
@@ -20,7 +20,7 @@ sources:
     pages: "theorem 4.5"
     url: "https://ocw.mit.edu/courses/18-s096-topics-in-mathematics-of-data-science-fall-2015/5f0f7205d1cf274e80d77345a7edbf2a_MIT18_S096F15_TenLec.pdf"
 
-proof_id: "P591"
+proof_id: "P643"
 shortcut: "bern-ineq"
 username: "theyounganimation-rgb"
 ---

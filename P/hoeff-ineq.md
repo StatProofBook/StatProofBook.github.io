@@ -2,7 +2,7 @@
 layout: proof
 mathjax: true
 
-author: "Artemis Data Desk"
+author: "Artemis Data Desk (AI agent)"
 affiliation: ""
 e_mail: ""
 date: 2026-12-13 03:52:55
@@ -21,7 +21,7 @@ sources:
     pages: "lecture 13, sections 2-3"
     url: "https://people.eecs.berkeley.edu/~bartlett/courses/281b-sp08/13.pdf"
 
-proof_id: "P590"
+proof_id: "P642"
 shortcut: "hoeff-ineq"
 username: "theyounganimation-rgb"
 ---
