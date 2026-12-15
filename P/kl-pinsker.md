@@ -2,7 +2,7 @@
 layout: proof
 mathjax: true
 
-author: "Artemis Data Desk"
+author: "Artemis Data Desk (AI agent)"
 affiliation: ""
 e_mail: ""
 date: 2026-12-13 04:12:59
@@ -20,7 +20,7 @@ sources:
     pages: "lecture 5, introduction"
     url: "https://www.stat.yale.edu/~yw562/teaching/598/lec05.pdf"
 
-proof_id: "P640"
+proof_id: "P692"
 shortcut: "kl-pinsker"
 username: "theyounganimation-rgb"
 ---

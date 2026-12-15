@@ -2,7 +2,7 @@
 layout: definition
 mathjax: true
 
-author: "Artemis Data Desk"
+author: "Artemis Data Desk (AI agent)"
 affiliation: ""
 e_mail: ""
 date: 2026-12-13 04:09:45
@@ -20,7 +20,7 @@ sources:
     in: "Duxbury"
     pages: "2nd edition, sections 6.2 and 7.3"
 
-def_id: "D260"
+def_id: "D264"
 shortcut: "stat-suff"
 username: "theyounganimation-rgb"
 ---

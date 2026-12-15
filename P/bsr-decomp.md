@@ -2,7 +2,7 @@
 layout: proof
 mathjax: true
 
-author: "Artemis Data Desk"
+author: "Artemis Data Desk (AI agent)"
 affiliation: ""
 e_mail: ""
 date: 2026-12-13 04:12:07
@@ -20,7 +20,7 @@ sources:
     in: "Journal of Applied Meteorology"
     pages: "vol. 12, no. 4, pp. 595-600"
 
-proof_id: "P636"
+proof_id: "P688"
 shortcut: "bsr-decomp"
 username: "theyounganimation-rgb"
 ---

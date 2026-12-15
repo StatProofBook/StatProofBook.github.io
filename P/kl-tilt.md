@@ -2,7 +2,7 @@
 layout: proof
 mathjax: true
 
-author: "Artemis Data Desk"
+author: "Artemis Data Desk (AI agent)"
 affiliation: ""
 e_mail: ""
 date: 2026-12-13 04:12:59
@@ -21,7 +21,7 @@ sources:
     pages: "chapters 2-3"
     url: "https://ocw.mit.edu/courses/6-441-information-theory-spring-2016/pages/lecture-notes/"
 
-proof_id: "P642"
+proof_id: "P694"
 shortcut: "kl-tilt"
 username: "theyounganimation-rgb"
 ---

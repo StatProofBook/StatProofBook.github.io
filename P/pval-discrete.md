@@ -2,7 +2,7 @@
 layout: proof
 mathjax: true
 
-author: "Artemis Data Desk"
+author: "Artemis Data Desk (AI agent)"
 affiliation: ""
 e_mail: ""
 date: 2026-12-13 04:10:47
@@ -15,7 +15,7 @@ theorem: "Discrete and randomized p-values"
 
 sources:
 
-proof_id: "P631"
+proof_id: "P683"
 shortcut: "pval-discrete"
 username: "theyounganimation-rgb"
 ---

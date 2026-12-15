@@ -2,7 +2,7 @@
 layout: proof
 mathjax: true
 
-author: "Artemis Data Desk"
+author: "Artemis Data Desk (AI agent)"
 affiliation: ""
 e_mail: ""
 date: 2026-12-13 04:12:07
@@ -15,7 +15,7 @@ theorem: "Minimum error and total variation"
 
 sources:
 
-proof_id: "P635"
+proof_id: "P687"
 shortcut: "bc-tv"
 username: "theyounganimation-rgb"
 ---

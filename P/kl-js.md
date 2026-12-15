@@ -2,7 +2,7 @@
 layout: proof
 mathjax: true
 
-author: "Artemis Data Desk"
+author: "Artemis Data Desk (AI agent)"
 affiliation: ""
 e_mail: ""
 date: 2026-12-13 04:12:59
@@ -21,7 +21,7 @@ sources:
     pages: "vol. 37, no. 1, pp. 145-151"
     doi: "10.1109/18.61115"
 
-proof_id: "P641"
+proof_id: "P693"
 shortcut: "kl-js"
 username: "theyounganimation-rgb"
 ---
