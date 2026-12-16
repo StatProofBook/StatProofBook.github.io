@@ -14,46 +14,70 @@ topic: "Poisson distribution with exposure values"
 theorem: "Conditional allocation given the total"
 
 sources:
-  - authors: "Katsevich E"
+  - authors: "Eugene Katsevich"
     year: 2022
     title: "STAT 9610 Lecture Notes"
     in: "University of Pennsylvania"
     pages: "Chapter 5, Poisson regression and the multinomial-Poisson connection"
     url: "https://katsevich-teaching.github.io/stat-9610-fall-2022/assets/lecture-notes.pdf"
 
-proof_id: "P573"
+proof_id: "P590"
 shortcut: "poissexp-condtotal"
 username: "15959130337-cmd"
 ---
 
-**Theorem:** Suppose $Y_1,\ldots,Y_k$ are independent [Poisson counts with fixed exposures](/D/poissexp) $x_i>0$ and common rate $\lambda>0$. Put $S=\sum_i Y_i$ and $E=\sum_i x_i$. For each nonnegative integer $s$, the allocation of the $s$ events among the $k$ counts has a [multinomial distribution](/D/mult):
+
+**Theorem:** Consider independent [Poisson counts with exposure values](/D/poissexp)
+
+$$ \label{eq:poiss-exposure}
+Y_i \sim \mathrm{Poiss}(\lambda x_i), \quad i=1,\ldots,n \; ,
+$$
+
+where the exposures $x_i>0$ are fixed and $\lambda>0$ is their common rate. Put $S=\sum_{i=1}^{n}Y_i$ and $E=\sum_{i=1}^{n}x_i$. For every non-negative integer $s$, the conditional distribution of the counts given their total is [multinomial](/D/mult):
 
 $$ \label{eq:condalloc}
-(Y_1,\ldots,Y_k)\mid S=s
-\sim \mathrm{Mult}\!\left(s,\left[\frac{x_1}{E},\ldots,\frac{x_k}{E}\right]\right).
+(Y_1,\ldots,Y_n)^{\mathrm{T}}\mid S=s
+\sim \mathrm{Mult}(s,p), \quad \text{with} \quad p=\left(x_1/E,\ldots,x_n/E\right)^{\mathrm{T}} \; .
 $$
 
-In particular, the common rate affects the total but not its allocation.
 
-**Proof:** For nonnegative integers $y_1,\ldots,y_k$ summing to $s$, independence and the [Poisson mass function](/P/poiss-pmf) give
+**Proof:** For non-negative integers $y_1,\ldots,y_n$ with $\sum_{i=1}^{n} y_i=s$, independence and the [Poisson mass function](/P/poiss-pmf) give
 
 $$ \label{eq:joint}
-\Pr(Y_1=y_1,\ldots,Y_k=y_k)
-=e^{-\lambda E}\lambda^s\prod_{i=1}^k\frac{x_i^{y_i}}{y_i!}.
+\begin{split}
+\mathrm{Pr}(Y_1=y_1,\ldots,Y_n=y_n)
+&=\prod_{i=1}^{n}\frac{\exp[-\lambda x_i](\lambda x_i)^{y_i}}{y_i!} \\
+&=\exp[-\lambda E]\lambda^s\prod_{i=1}^{n}\frac{x_i^{y_i}}{y_i!} \; .
+\end{split}
 $$
 
-To find the mass of $S$ at $s$, sum over all such allocations. By the multinomial theorem,
+To obtain the mass of $S$ at $s$, sum over all non-negative integer allocations with total $s$. The multinomial theorem gives
 
 $$ \label{eq:normalizer}
-\sum_{y_1+\cdots+y_k=s}\prod_{i=1}^k\frac{x_i^{y_i}}{y_i!}
-=\frac{(x_1+\cdots+x_k)^s}{s!}.
+\begin{split}
+\sum_{y_1+\cdots+y_n=s}\prod_{i=1}^{n}\frac{x_i^{y_i}}{y_i!}
+&=\frac{1}{s!}\sum_{y_1+\cdots+y_n=s}\frac{s!}{\prod_{i=1}^{n}y_i!}\prod_{i=1}^{n}x_i^{y_i} \\
+&=\frac{\left(x_1+\cdots+x_n\right)^s}{s!} \\
+&=\frac{E^s}{s!} \; .
+\end{split}
 $$
 
-Thus $\Pr(S=s)=e^{-\lambda E}(\lambda E)^s/s!>0$. For an allocation summing to $s$, the joint event in \eqref{eq:joint} already implies $S=s$, so division by this probability gives
+Thus, the total has positive probability
+
+$$ \label{eq:total}
+\mathrm{Pr}(S=s)=\exp[-\lambda E]\lambda^s\frac{E^s}{s!}=\frac{\exp[-\lambda E](\lambda E)^s}{s!}>0 \; .
+$$
+
+For an allocation summing to $s$, the joint event in \eqref{eq:joint} implies $S=s$. Therefore,
 
 $$ \label{eq:condmass}
-\Pr(Y_1=y_1,\ldots,Y_k=y_k\mid S=s)
-=\frac{s!}{\prod_i y_i!}\prod_{i=1}^k\left(\frac{x_i}{E}\right)^{y_i}.
+\begin{split}
+\mathrm{Pr}(Y_1=y_1,\ldots,Y_n=y_n\mid S=s)
+&=\frac{\mathrm{Pr}(Y_1=y_1,\ldots,Y_n=y_n)}{\mathrm{Pr}(S=s)} \\
+&=\frac{\exp[-\lambda E]\lambda^s\prod_{i=1}^{n}\frac{x_i^{y_i}}{y_i!}}
+        {\exp[-\lambda E]\lambda^s E^s/s!} \\
+&=\frac{s!}{\prod_{i=1}^{n}y_i!}\prod_{i=1}^{n}\left(\frac{x_i}{E}\right)^{y_i} \; .
+\end{split}
 $$
 
-For an allocation not summing to $s$ the conditional probability is zero. These are exactly the multinomial probabilities in \eqref{eq:condalloc}, including $s=0$, when the all-zero allocation has probability one.
+The conditional mass is zero outside the non-negative integer allocations summing to $s$. This is the multinomial mass function in \eqref{eq:condalloc}; in particular, the common rate $\lambda$ cancels. If $s=0$, the only possible allocation is the all-zero vector.
