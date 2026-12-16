@@ -45,6 +45,7 @@ title: "Proof by Topic"
 - [Combined posterior distribution for Bayesian linear regression when analyzing conditionally independent data sets](/P/blr-postind)
 - [Combined posterior distributions in terms of individual posterior distributions obtained from conditionally independent data](/P/post-indcond)
 - [Concavity of the Shannon entropy](/P/ent-conc)
+- [Conditional allocation of Poisson counts, given total count](/P/poissexp-condtot)
 - [Conditional correlation of random variables which are jointly multivariate normally distributed](/P/mvn-corrcond)
 - [Conditional distributions of the multivariate normal distribution](/P/mvn-cond)
 - [Conditional distributions of the normal-gamma distribution](/P/ng-cond)

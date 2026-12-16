@@ -595,3 +595,4 @@ title: "Proof by Number"
 | P587 | probit-mle | [Maximum likelihood estimation for the probit model](/P/probit-mle) | 916daigo | 2026-11-30 |
 | P588 | bday-prob | [Probability of a shared birthday](/P/bday-prob) | apolmig | 2026-11-30 |
 | P589 | coupon-mean | [Expected number of draws to collect every coupon type](/P/coupon-mean) | apolmig | 2026-11-30 |
+| P590 | poissexp-condtot | [Conditional allocation of Poisson counts, given total count](/P/poissexp-condtot) | 15959130337-cmd | 2026-11-30 |

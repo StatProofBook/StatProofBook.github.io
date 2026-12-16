@@ -7,11 +7,11 @@ affiliation: ""
 e_mail: ""
 date: 2026-11-30 12:00:00
 
-title: "Conditional allocation of Poisson counts given their total"
+title: "Conditional allocation of Poisson counts, given total count"
 chapter: "Statistical Models"
 section: "Count data"
 topic: "Poisson distribution with exposure values"
-theorem: "Conditional allocation given the total"
+theorem: "Conditional allocation given total"
 
 sources:
   - authors: "Eugene Katsevich"
@@ -22,26 +22,26 @@ sources:
     url: "https://katsevich-teaching.github.io/stat-9610-fall-2022/assets/lecture-notes.pdf"
 
 proof_id: "P590"
-shortcut: "poissexp-condtotal"
+shortcut: "poissexp-condtot"
 username: "15959130337-cmd"
 ---
 
 
-**Theorem:** Consider independent [Poisson counts with exposure values](/D/poissexp)
+**Theorem:** Consider [independent Poisson counts with exposure values](/D/poissexp)
 
 $$ \label{eq:poiss-exposure}
 Y_i \sim \mathrm{Poiss}(\lambda x_i), \quad i=1,\ldots,n \; ,
 $$
 
-where the exposures $x_i>0$ are fixed and $\lambda>0$ is their common rate. Put $S=\sum_{i=1}^{n}Y_i$ and $E=\sum_{i=1}^{n}x_i$. For every non-negative integer $s$, the conditional distribution of the counts given their total is [multinomial](/D/mult):
+where the exposures $x_i>0$ are fixed and $\lambda>0$ is their common rate. Let $S=\sum_{i=1}^{n}Y_i$ and $E=\sum_{i=1}^{n}x_i$. For every non-negative integer $s$, the [conditional distribution](/D/dist-cond) of the counts given their total is [multinomial](/D/mult):
 
 $$ \label{eq:condalloc}
 (Y_1,\ldots,Y_n)^{\mathrm{T}}\mid S=s
-\sim \mathrm{Mult}(s,p), \quad \text{with} \quad p=\left(x_1/E,\ldots,x_n/E\right)^{\mathrm{T}} \; .
+\sim \mathrm{Mult}(s,p) \quad \text{with} \quad p = \left( \frac{x_1}{E}, \ldots , \frac{x_n}{E} \right) \; .
 $$
 
 
-**Proof:** For non-negative integers $y_1,\ldots,y_n$ with $\sum_{i=1}^{n} y_i=s$, independence and the [Poisson mass function](/P/poiss-pmf) give
+**Proof:** For non-negative integers $y_1,\ldots,y_n$ with $\sum_{i=1}^{n} y_i=s$, [independence](/D/ind) and the [Poisson mass function](/P/poiss-pmf) give
 
 $$ \label{eq:joint}
 \begin{split}
@@ -62,22 +62,21 @@ $$ \label{eq:normalizer}
 \end{split}
 $$
 
-Thus, the total has positive probability
+Thus, the total has [positive probability](/D/prob-ax)
 
 $$ \label{eq:total}
 \mathrm{Pr}(S=s)=\exp[-\lambda E]\lambda^s\frac{E^s}{s!}=\frac{\exp[-\lambda E](\lambda E)^s}{s!}>0 \; .
 $$
 
-For an allocation summing to $s$, the joint event in \eqref{eq:joint} implies $S=s$. Therefore,
+For an allocation summing to $s$, the joint event in \eqref{eq:joint} implies $S=s$. Therefore, we get
 
 $$ \label{eq:condmass}
 \begin{split}
 \mathrm{Pr}(Y_1=y_1,\ldots,Y_n=y_n\mid S=s)
 &=\frac{\mathrm{Pr}(Y_1=y_1,\ldots,Y_n=y_n)}{\mathrm{Pr}(S=s)} \\
-&=\frac{\exp[-\lambda E]\lambda^s\prod_{i=1}^{n}\frac{x_i^{y_i}}{y_i!}}
-        {\exp[-\lambda E]\lambda^s E^s/s!} \\
+&=\frac{\exp[-\lambda E]\lambda^s\prod_{i=1}^{n}\frac{x_i^{y_i}}{y_i!}}{\exp[-\lambda E]\lambda^s E^s/s!} \\
 &=\frac{s!}{\prod_{i=1}^{n}y_i!}\prod_{i=1}^{n}\left(\frac{x_i}{E}\right)^{y_i} \; .
 \end{split}
 $$
 
-The conditional mass is zero outside the non-negative integer allocations summing to $s$. This is the multinomial mass function in \eqref{eq:condalloc}; in particular, the common rate $\lambda$ cancels. If $s=0$, the only possible allocation is the all-zero vector.
+The conditional mass is zero outside the non-negative integer allocations summing to $s$. Thus, \eqref{eq:condmass} corresponds to the multinomial mass function of the distribution in \eqref{eq:condalloc}. In particular, the common rate $\lambda$ cancels out. If $s=0$, the only possible allocation is the all-zero vector.

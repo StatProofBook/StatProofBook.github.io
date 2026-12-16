@@ -1077,6 +1077,7 @@ title: "Table of Contents"
    &emsp;&ensp; 3.6.4. **[Posterior distribution](/P/poissexp-post)** <br>
    &emsp;&ensp; 3.6.5. **[Posterior predictive distribution](/P/poissexp-postpred)** <br>
    &emsp;&ensp; 3.6.6. **[Log model evidence](/P/poissexp-lme)** <br>
+   &emsp;&ensp; 3.6.7. **[Conditional allocation given total](/P/poissexp-condtot)** <br>
    
    <p id="Other data sets"></p>
    3.7. Other data sets <br>
