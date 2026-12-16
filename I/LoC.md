@@ -139,6 +139,7 @@ Templates: **[Proof](/P/-temp-)** – *[Definition](/D/-temp-)*
 - **[Markov's inequality](/P/mark-ineq)**
 - **[Chebyshev's inequality](/P/cheb-ineq)**
 - **[Weak law of large numbers](/P/mean-wlln)**
+- **[Strong law of large numbers](/P/mean-slln)**
 - **[Expected value minimizes squared error](/P/mean-mse)**
 - *[Sample mean](/D/mean-samp)*
 - **[Linearity of the sample mean](/P/meansamp-lin)**
