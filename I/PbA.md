@@ -43,6 +43,10 @@ title: "Proof by Author"
 
 - [Differential entropy of the arcsine distribution](/P/arcsin-dent)
 
+### fkaleo (1 proof)
+
+- [Mode of the von Mises distribution](/P/vm-mode)
+
 ### jdonland (1 proof)
 
 - [Maximum likelihood estimation of number of trials from binomial observations](/P/bin-mlen)

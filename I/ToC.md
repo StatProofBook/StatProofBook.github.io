@@ -698,7 +698,8 @@ title: "Table of Contents"
    &emsp;&ensp; 3.13.1. *[Definition](/D/vm)* <br>
    &emsp;&ensp; 3.13.2. **[Relationship to bivariate normal distribution](/P/vm-bvn)** <br>
    &emsp;&ensp; 3.13.3. **[Probability density function](/P/vm-pdf)** <br>
-   &emsp;&ensp; 3.13.4. **[Full width at half maximum](/P/vm-fwhm)** <br>
+   &emsp;&ensp; 3.13.4. **[Mode](/P/vm-mode)** <br>
+   &emsp;&ensp; 3.13.5. **[Full width at half maximum](/P/vm-fwhm)** <br>
    
    <p id="Pareto distribution"></p>
    3.14. Pareto distribution <br>

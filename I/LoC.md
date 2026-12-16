@@ -562,6 +562,7 @@ Templates: **[Proof](/P/-temp-)** – *[Definition](/D/-temp-)*
 - *[Definition](/D/vm)*
 - **[Relationship to bivariate normal distribution](/P/vm-bvn)**
 - **[Probability density function](/P/vm-pdf)**
+- **[Mode](/P/vm-mode)**
 - **[Full width at half maximum](/P/vm-fwhm)**
 ### Pareto distribution
 - *[Definition](/D/pareto)*

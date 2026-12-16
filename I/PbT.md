@@ -357,6 +357,7 @@ title: "Proof by Topic"
 - [Mode of the log-normal distribution](/P/lognorm-mode)
 - [Mode of the multivariate normal distribution](/P/mvn-mode)
 - [Mode of the normal distribution](/P/norm-mode)
+- [Mode of the von Mises distribution](/P/vm-mode)
 - [Moment in terms of moment-generating function](/P/mom-mgf)
 - [Moment-generating function of a function of a random variable](/P/mgf-fct)
 - [Moment-generating function of a sum of independent random variables](/P/mgf-sumind)
