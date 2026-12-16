@@ -3,8 +3,8 @@ layout: proof
 mathjax: true
 
 author: "fkaleo"
-affiliation:
-e_mail:
+affiliation: ""
+e_mail: ""
 date: 2026-11-30 10:02:09
 
 title: "Mode of the von Mises distribution"
@@ -15,23 +15,34 @@ theorem: "Mode"
 
 sources:
 
-proof_id: "P603"
+proof_id: "P592"
 shortcut: "vm-mode"
 username: "fkaleo"
 ---
 
 
-**Theorem:** Let $X$ follow a [von Mises distribution](/D/vm) with $\mu \in \mathbb{R}$ and $\kappa > 0$. Its unique [mode](/D/mode) is the direction of $\mu$. On the [angular interval](/D/rvar-circ) $[0,2\pi)$, its representative is
+**Theorem:** Let $X$ be a [circular random variable](/D/rvar-circ) following a [von Mises distribution](/D/vm) with circular mean $\mu \in \mathbb{R}$ and reciprocal dispersion $\kappa > 0$:
+
+$$ \label{eq:vm}
+X \sim \mathrm{vM}(\mu,\kappa) \; .
+$$
+
+Its unique [mode](/D/mode) in $[0,2\pi)$ is
 
 $$ \label{eq:vm-mode}
-m = \mu - 2\pi \left\lfloor \frac{\mu}{2\pi} \right\rfloor .
+m = \mu - 2\pi \left\lfloor \frac{\mu}{2\pi} \right\rfloor \; .
 $$
 
 
-**Proof:** Since $m$ differs from $\mu$ by a multiple of $2\pi$, $\cos(m-\mu)=1$. The [von Mises density](/P/vm-pdf) therefore gives, for every $x \in [0,2\pi)$,
+**Proof:** The angle $m$ lies in $[0,2\pi)$ by the defining property of the floor function. Since $m-\mu$ is an integer multiple of $2\pi$, we have $\cos(m-\mu) = 1$. For any $x \in [0,2\pi)$, the [von Mises density](/P/vm-pdf) therefore, gives
 
 $$ \label{eq:vm-mode-ratio}
-\frac{f_X(x)}{f_X(m)} = \exp\!\left(\kappa [\cos(x-\mu)-1]\right) \leq 1 .
+\begin{split}
+\frac{f_X(x)}{f_X(m)}
+&= \frac{\exp[\kappa \cos(x-\mu)]}{\exp[\kappa \cos(m-\mu)]} \\
+&= \exp[\kappa(\cos(x-\mu)-1)] \\
+&\leq 1 \; .
+\end{split}
 $$
 
-Because $\kappa>0$, equality holds exactly when $\cos(x-\mu)=1$, that is, when $x=\mu+2\pi k$ for some $k\in\mathbb{Z}$. Exactly one such angle lies in $[0,2\pi)$, namely $m$. In particular, when $\mu$ is a multiple of $2\pi$, the maximizing angle in this interval is $0$. The excluded endpoint $2\pi$ represents the same direction.
+Because $\kappa > 0$, equality holds, if and only, if $\cos(x-\mu) = 1$, or equivalently $x = \mu + 2\pi k$ for some integer $k$. The interval $[0,2\pi)$ contains exactly one such representative, namely $m$. In particular, if $\mu$ is a multiple of $2\pi$, the maximizing representative is $0$.
