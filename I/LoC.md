@@ -562,6 +562,7 @@ Templates: **[Proof](/P/-temp-)** – *[Definition](/D/-temp-)*
 - *[Definition](/D/vm)*
 - **[Relationship to bivariate normal distribution](/P/vm-bvn)**
 - **[Probability density function](/P/vm-pdf)**
+- **[Mode](/P/vm-mode)**
 - **[Full width at half maximum](/P/vm-fwhm)**
 ### Pareto distribution
 - *[Definition](/D/pareto)*
@@ -886,8 +887,9 @@ Templates: **[Proof](/P/-temp-)** – *[Definition](/D/-temp-)*
 - **[Conjugate prior distribution](/P/poissexp-prior)**
 - **[Posterior distribution](/P/poissexp-post)**
 - **[Posterior predictive distribution](/P/poissexp-postpred)**
-- **[Log model evidence](/P/poissexp-lme)**
 - **[Joint predictive mass and dependence](/P/poissexp-jointpred)**
+- **[Log model evidence](/P/poissexp-lme)**
+- **[Conditional allocation given total](/P/poissexp-condtot)**
 ### Other data sets
 - **[Birthday problem](/P/bday-prob)**
 - **[Coupon collector's problem](/P/coupon-mean)**

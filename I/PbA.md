@@ -4,6 +4,10 @@ title: "Proof by Author"
 ---
 
 
+### 15959130337-cmd (1 proof)
+
+- [Conditional allocation of Poisson counts, given total count](/P/poissexp-condtot)
+
 ### 916daigo (2 proofs)
 
 - [Maximum likelihood estimation for the probit model](/P/probit-mle)
@@ -38,6 +42,10 @@ title: "Proof by Author"
 ### Emptybiu (1 proof)
 
 - [Differential entropy of the arcsine distribution](/P/arcsin-dent)
+
+### fkaleo (1 proof)
+
+- [Mode of the von Mises distribution](/P/vm-mode)
 
 ### jdonland (1 proof)
 

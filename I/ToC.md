@@ -698,7 +698,8 @@ title: "Table of Contents"
    &emsp;&ensp; 3.13.1. *[Definition](/D/vm)* <br>
    &emsp;&ensp; 3.13.2. **[Relationship to bivariate normal distribution](/P/vm-bvn)** <br>
    &emsp;&ensp; 3.13.3. **[Probability density function](/P/vm-pdf)** <br>
-   &emsp;&ensp; 3.13.4. **[Full width at half maximum](/P/vm-fwhm)** <br>
+   &emsp;&ensp; 3.13.4. **[Mode](/P/vm-mode)** <br>
+   &emsp;&ensp; 3.13.5. **[Full width at half maximum](/P/vm-fwhm)** <br>
    
    <p id="Pareto distribution"></p>
    3.14. Pareto distribution <br>
@@ -1077,6 +1078,7 @@ title: "Table of Contents"
    &emsp;&ensp; 3.6.4. **[Posterior distribution](/P/poissexp-post)** <br>
    &emsp;&ensp; 3.6.5. **[Posterior predictive distribution](/P/poissexp-postpred)** <br>
    &emsp;&ensp; 3.6.6. **[Log model evidence](/P/poissexp-lme)** <br>
+   &emsp;&ensp; 3.6.7. **[Conditional allocation given total](/P/poissexp-condtot)** <br>
    
    <p id="Other data sets"></p>
    3.7. Other data sets <br>
