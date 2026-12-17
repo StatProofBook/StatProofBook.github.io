@@ -253,6 +253,7 @@ title: "Definition by Topic"
 - [Random matrix](/D/rmat)
 - [Random variable](/D/rvar)
 - [Random vector](/D/rvec)
+- [Random walk without drift](/D/rw)
 - [Random-effects Bayesian model selection](/D/bmsrfx)
 - [Rate parameter](/D/para-rate)
 - [Raw moment](/D/mom-raw)

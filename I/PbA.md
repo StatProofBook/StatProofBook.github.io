@@ -584,13 +584,14 @@ title: "Proof by Author"
 - [Brier scoring rule is strictly proper scoring rule](/P/bsr-spsr)
 - [The log probability scoring rule is a strictly proper scoring rule](/P/lpsr-spsr)
 
-### kjpetrykowski (20 proofs)
+### kjpetrykowski (21 proofs)
 
 - [Autocorrelation of a first-order moving average process](/P/ma1-acorr)
 - [Autocorrelation of a stationary first-order autoregressive process](/P/ar1-acorr)
 - [Autocovariance of a moving average process](/P/ma-acov)
 - [Chi-squared distribution is a special case of gamma distribution](/P/chi2-gam)
 - [Conditional expectation and variance under Berkson error model in simple linear regression](/P/slrbem-meanvar)
+- [Covariance of a random walk without drift](/P/rw-cov)
 - [Covariance of a stationary first-order autoregressive process with future noise](/P/ar1-covnoise)
 - [Coverage of Bayesian credible sets when averaging over the prior distribution](/P/crs-priorpred)
 - [Decision threshold for Bayes classification under asymmetric error costs](/P/bc-thr)

@@ -812,6 +812,8 @@ Templates: **[Proof](/P/-temp-)** – *[Definition](/D/-temp-)*
 - **[Covariance of past observations and current noise in an AR(1) process](/P/ar1-covnoise)**
 - **[Variance of a stationary AR(1) process](/P/ar1-var)**
 - **[Autocorrelation of a stationary AR(1) process](/P/ar1-acorr)**
+- *[Random walk without drift](/D/rw)*
+- **[Covariance of a random walk](/P/rw-cov)**
 ## Multivariate normal data
 ### Multivariate Gaussian
 - *[Bivariate normally distributed data](/D/bvn-data)*

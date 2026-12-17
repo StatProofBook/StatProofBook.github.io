@@ -272,3 +272,4 @@ title: "Definition by Number"
 | D263 | wn | [White noise](/D/wn) | kjpetrykowski | 2026-12-08 |
 | D264 | ma | [Moving average process](/D/ma) | kjpetrykowski | 2026-12-08 |
 | D265 | ar1 | [First-order autoregressive process](/D/ar1) | kjpetrykowski | 2026-12-12 |
+| D266 | rw | [Random walk without drift](/D/rw) | kjpetrykowski | 2026-12-17 |

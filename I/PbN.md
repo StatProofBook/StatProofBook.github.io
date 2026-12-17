@@ -608,3 +608,4 @@ title: "Proof by Number"
 | P629 | ar1-covnoise | [Covariance of a stationary first-order autoregressive process with future noise](/P/ar1-covnoise) | kjpetrykowski | 2026-12-12 |
 | P630 | ar1-var | [Variance of a stationary first-order autoregressive process](/P/ar1-var) | kjpetrykowski | 2026-12-12 |
 | P631 | ar1-acorr | [Autocorrelation of a stationary first-order autoregressive process](/P/ar1-acorr) | kjpetrykowski | 2026-12-12 |
+| P632 | rw-cov | [Covariance of a random walk without drift](/P/rw-cov) | kjpetrykowski | 2026-12-17 |

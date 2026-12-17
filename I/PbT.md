@@ -80,6 +80,7 @@ title: "Proof by Topic"
 - [Covariance matrix of the multinomial distribution](/P/mult-cov)
 - [Covariance matrix of the multivariate normal distribution](/P/mvn-cov)
 - [Covariance matrix of the sum of two random vectors](/P/covmat-sum)
+- [Covariance of a random walk without drift](/P/rw-cov)
 - [Covariance of a stationary first-order autoregressive process with future noise](/P/ar1-covnoise)
 - [Covariance of independent random variables](/P/cov-ind)
 - [Coverage of Bayesian credible sets when averaging over the prior distribution](/P/crs-priorpred)
