@@ -18,36 +18,47 @@ sources:
     year: "????"
     title: "The Arcsine Distribution"
     in: "Probability, Mathematical Statistics, and Stochastic Processes"
-    pages: "Standard Arcsine Distribution, Moments, retrieved on 2026-12-01"
+    pages: "retrieved on 2026-12-01"
     url: "https://www.randomservices.org/random/special/Arcsine.html"
 
-proof_id: "P594"
-shortcut: "arcsin-mom"
+proof_id: "P593"
+shortcut: "arcsin-momraw"
 username: "saschascherpf-bot"
 ---
 
 
-**Theorem:** Let $X$ have the standard arcsine distribution, that is, the [beta distribution](/D/beta) with both shape parameters equal to $1/2$. Its [density](/P/arcsin-cdf) is $f_X(x) = 1/[\pi\sqrt{x(1-x)}]$ for $0 < x < 1$ and zero outside that interval. For every non-negative integer $k$, the expectation is
+**Theorem:** Let $X$ have the standard arcsine distribution, i.e. the [beta distribution](/D/beta) with both shape parameters equal to $1/2$. Then, for every non-negative integer $k$, the expectation of $X^k$ is
 
 $$ \label{eq:arcsin-moment}
 \mathrm{E}(X^k) = 4^{-k}\binom{2k}{k} \; .
 $$
 
-For $k\geq1$, this is the [raw moment](/D/mom-raw) of order $k$; for $k=0$, it is the zeroth moment.
+For $k \geq 1$, this is the [raw moment](/D/mom-raw) of order $k$; for $k=0$, it is the zeroth moment.
 
 
-**Proof:** Since $0<X<1$ almost surely, $0\leq X^k\leq1$ for every $k\geq0$, so the expectations in this theorem are finite. For $k=0$, both sides of \eqref{eq:arcsin-moment} equal $1$. For the rest of the proof, let $k\geq1$. In the expectation integral, set $x=\sin^2 u$. For $0<u<\pi/2$, both sine and cosine are positive, so $\sqrt{x(1-x)}=\sin u \cos u$ and $\mathrm{d}x=2\sin u \cos u\,\mathrm{d}u$. Apply this substitution first on closed subintervals strictly inside $(0,1)$. The transformed integrand $\sin^{2k} u$ extends continuously to $[0,\pi/2]$, so the endpoint limits give
+**Proof:** The [probability density function of the arcsine distribution](/P/arcsin-pdf) is
+
+$$ \label{eq:arcsin-pdf}
+f_X(x) = 1/[\pi\sqrt{x(1-x)}]
+\quad \text{for} \quad
+0 < x < 1
+$$ 
+
+and zero outside that interval. Since $0<X<1$ [almost surely](/D/almost-sure), $0 \leq X^k \leq 1$ for every $k \geq 0$, so the expectations in this theorem are finite. For $k=0$, both sides of \eqref{eq:arcsin-moment} equal $1$. For the rest of the proof, let $k \geq 1$.
+
+In the expectation integral, set $x=\sin^2 u$. For $0<u<\pi/2$, both sine and cosine are positive, so $\sqrt{x(1-x)}=\sin u \cos u$ and $\mathrm{d}x=2\sin u \cos u\,\mathrm{d}u$. Apply this substitution first on closed subintervals strictly inside $(0,1)$. The transformed integrand $\sin^{2k} u$ extends continuously to $[0,\pi/2]$, so the endpoint limits give
 
 $$ \label{eq:arcsin-integral}
 \begin{split}
-\mathrm{E}(X^k) &= \int_0^1 \frac{x^k}{\pi\sqrt{x(1-x)}}\,\mathrm{d}x
+\mathrm{E}(X^k)
+&= \int_0^1 \frac{x^k}{\pi\sqrt{x(1-x)}}\,\mathrm{d}x \\
 &= \frac{2}{\pi} \int_0^{\pi/2} \sin^{2k} u \,\mathrm{d}u \\
-&= \frac{2}{\pi} I_k \quad \text{with} \quad
-I_j = \int_0^{\pi/2} \sin^{2j} u \,\mathrm{d}u \quad \left(j \geq 0\right) \; .
+&= \frac{2}{\pi} I_k \\ \text{with} \quad I_j
+ = \int_0^{\pi/2} \sin^{2j} u \,\mathrm{d}u \quad \left( j \geq 0 \right) \; .
 \end{split}
 $$
 
-For $k\geq1$, integration by parts on $[0,\pi/2]$ is valid because the functions involved are smooth there. Let $g(u)=\sin^{2k-1} u$ and $h'(u)=\sin u$, so $g'(u)=(2k-1)\sin^{2k-2} u \cos u$ and $h(u)=-\cos u$. The boundary term has value zero at each endpoint:
+For $k \geq 1$, integration by parts on $[0,\pi/2]$ is valid, because the functions involved are smooth there. Let $g(u)=\sin^{2k-1} u$ and $h'(u)=\sin u$, so $g'(u)=(2k-1)\sin^{2k-2} u \cos u$ and $h(u)=-\cos u$. The boundary term has value zero at each endpoint:
 
 $$ \label{eq:arcsin-boundary}
 \begin{split}
@@ -58,7 +69,7 @@ $$ \label{eq:arcsin-boundary}
 \end{split}
 $$
 
-At $u=0$, the second product is zero because $2k-1\geq1$; at $u=\pi/2$, the first product is zero because $\cos(\pi/2)=0$. Integration by parts and $\cos^2 u=1-\sin^2 u$ therefore give
+At $u=0$, the second product is zero, because $2k-1 \geq 1$; at $u=\pi/2$, the first product is zero, because $\cos(\pi/2)=0$. Integration by parts and $\cos^2 u=1-\sin^2 u$ therefore give
 
 $$ \label{eq:arcsin-parts}
 \begin{split}
@@ -85,7 +96,7 @@ The even factors from $2$ through $2k$ multiply to $2^k k!$. Since $(2k)!$ is th
 
 $$ \label{eq:arcsin-factorial}
 \mathrm{E}(X^k) = \frac{(2k)!}{4^k(k!)^2}
-                = 4^{-k}\binom{2k}{k} \; ,
+                = 4^{-k}\binom{2k}{k}
 $$
 
 which proves \eqref{eq:arcsin-moment}.

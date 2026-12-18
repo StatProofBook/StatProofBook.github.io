@@ -140,6 +140,7 @@ Templates: **[Proof](/P/-temp-)** – *[Definition](/D/-temp-)*
 - **[Chebyshev's inequality](/P/cheb-ineq)**
 - **[Weak law of large numbers](/P/mean-wlln)**
 - **[Expected value minimizes squared error](/P/mean-mse)**
+- **[Finite-population order statistic](/P/mean-fpos)**
 - *[Sample mean](/D/mean-samp)*
 - **[Linearity of the sample mean](/P/meansamp-lin)**
 - *[Circular expected value](/D/mean-circ)*
@@ -355,7 +356,7 @@ Templates: **[Proof](/P/-temp-)** – *[Definition](/D/-temp-)*
 - **[Free energy is lower bound on log model evidence](/P/fren-lme)**
 ### Markov chains
 - *[Markov chain Monte Carlo](/D/mcmc)*
-- *[Gibbs sampling](/D/gibbs-samp)*
+- *[Gibbs sampling](/D/gs)*
 ## Machine learning
 ### Scoring rules
 - *[Scoring rule](/D/sr)*
@@ -544,6 +545,7 @@ Templates: **[Proof](/P/-temp-)** – *[Definition](/D/-temp-)*
 - **[Variance](/P/beta-var)**
 ### Arcsine distribution
 - **[Cumulative distribution function](/P/arcsin-cdf)**
+- **[Raw moments](/P/arcsin-momraw)**
 - **[Differential entropy](/P/arcsin-dent)**
 ### Wald distribution
 - *[Definition](/D/wald)*

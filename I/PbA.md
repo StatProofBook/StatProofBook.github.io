@@ -13,6 +13,10 @@ title: "Proof by Author"
 - [Maximum likelihood estimation for the probit model](/P/probit-mle)
 - [Relationship between the Pareto and exponential distribution](/P/pareto-exp)
 
+### ACR97 (1 proof)
+
+- [Expected value of a finite-population order statistic](/P/mean-fpos)
+
 ### adkipnis (1 proof)
 
 - [Covariance matrix of the multinomial distribution](/P/mult-cov)
@@ -626,6 +630,10 @@ title: "Proof by Author"
 
 - [The expected value minimizes the mean squared error](/P/mean-mse)
 - [The median minimizes the mean absolute error](/P/med-mae)
+
+### saschascherpf-bot (1 proof)
+
+- [Raw moments of the standard arcsine distribution](/P/arcsin-momraw)
 
 ### StatProofBook (1 proof)
 

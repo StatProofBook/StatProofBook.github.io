@@ -20,7 +20,7 @@ title: "Definition by Author"
 
 ### aloctavodia (4 definitions)
 
-- [Gibbs sampling](/D/gibbs-samp)
+- [Gibbs sampling](/D/gs)
 - [Markov chain Monte Carlo](/D/mcmc)
 - [Posterior predictive distribution](/D/post-pred)
 - [Prior predictive distribution](/D/prior-pred)

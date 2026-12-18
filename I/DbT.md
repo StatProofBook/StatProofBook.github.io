@@ -112,7 +112,7 @@ title: "Definition by Topic"
 - [General contingency table](/D/ct)
 - [General linear model](/D/glm)
 - [Generative model](/D/gm)
-- [Gibbs sampling](/D/gibbs-samp)
+- [Gibbs sampling](/D/gs)
 - [Group Bayes factor](/D/gbf)
 - [Group log Bayes factor](/D/glbf)
 

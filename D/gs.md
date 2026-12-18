@@ -23,12 +23,12 @@ sources:
     doi: "10.1080/00031305.1992.10475878"
 
 def_id: "D258"
-shortcut: "gibbs-samp"
+shortcut: "gs"
 username: "aloctavodia"
 ---
 
 
-**Definition:** Consider a [posterior distribution](/D/post) over [model parameters](/D/para) $\theta = \left(\theta_1, \ldots, \theta_J\right)$, based on [measured data](/D/data) $y$. Gibbs sampling is a [Markov chain Monte Carlo](/D/mcmc) algorithm that leaves the joint posterior $p(\theta \vert y)$ invariant by sampling each parameter from its [conditional distribution](/D/dist-cond) given the most recent values of the other parameters.
+**Definition:** Consider a [posterior distribution](/D/post) over [model parameters](/D/para) $\theta = \left(\theta_1, \ldots, \theta_J\right)$, based on [measured data](/D/data) $y$. Gibbs sampling is a [Markov chain Monte Carlo](/D/mcmc) algorithm that leaves the joint posterior $p(\theta \vert y)$ invariant by sampling each parameter from its [conditional distribution](/D/dist-cond), given the most recent values of the other parameters.
 
 Let $\theta^{(0)} = \left(\theta_1^{(0)}, \ldots, \theta_J^{(0)}\right)$ be the initial values. In a fixed-order Gibbs sampler, transition $t$ updates the coordinates in order $j = 1, \ldots, J$, with
 

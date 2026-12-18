@@ -26,25 +26,22 @@ username: "aloctavodia"
 ---
 
 
-**Definition:** Consider a [probability distribution](/D/dist) $p(\theta \vert y)$ over [model parameters](/D/para) $\theta \in \Theta$, from which direct sampling is difficult, e.g. a [posterior distribution](/D/post) whose [marginal likelihood](/D/ml) is not analytically tractable. Markov chain Monte Carlo (MCMC) is a class of algorithms that construct a Markov chain
+**Definition:** Consider a [probability distribution](/D/dist) over [model parameters](/D/para) $\theta \in \Theta$, from which direct sampling is difficult, e.g. a [posterior distribution](/D/post) $p(\theta \vert y)$ whose [marginal likelihood](/D/ml) $p(y)$ is not analytically tractable. Markov chain Monte Carlo (MCMC) is a class of algorithms that construct a Markov chain
 
 $$ \label{eq:mcmc-chain}
 \theta^{(0)} \rightarrow \theta^{(1)} \rightarrow \theta^{(2)} \rightarrow \ldots
 $$
 
-on the parameter space $\Theta$ with $p(\theta \vert y)$ as a stationary distribution. If the transition kernel has density $K_y(\theta \mid \theta')$, this means that
+on the parameter space $\Theta$ with $p(\theta \vert y)$ as a [stationary distribution](/D/dist-stat) of the chain. If the transition distribution has the [density](/D/pdf) $p_y(\theta \vert \theta')$, [this means that](/D/prob-marg)
 
 $$ \label{eq:mcmc-stationary}
-\int_\Theta K_y(\theta \mid \theta') \, p(\theta' \vert y) \, \mathrm{d}\theta'
-= p(\theta \vert y) \; .
+\int_\Theta p_y(\theta \vert \theta') \, p(\theta' \vert y) \, \mathrm{d}\theta' = p(\theta \vert y) \; .
 $$
 
-Stationarity alone does not ensure that a chain started away from the target will converge to it. If the chain is positive Harris recurrent, then for any function $f$ that is integrable under the target distribution,
+Under regularity conditions, e.g. irreducibility and aperiodicity of the Markov chain, the samples $\theta^{(t)}$ can be used to approximate expectations of a function $f(\theta)$ with finite expectation, such that
 
 $$ \label{eq:mcmc-mc}
-\frac{1}{T} \sum_{t=1}^{T} f\left(\theta^{(t)}\right)
-\xrightarrow[T \to \infty]{\mathrm{a.s.}}
-\mathrm{E}\left(f(\theta) \mid y\right) \; .
+\frac{1}{T} \sum_{t=1}^{T} f\left(\theta^{(t)}\right) \rightarrow \mathrm{E}\left[ f(\theta) \vert y \right] \quad \text{for} \quad T \to \infty \; .
 $$
 
-MCMC methods include the Metropolis-Hastings algorithm and [Gibbs sampling](/D/gibbs-samp).
+MCMC methods include a variety of algorithms, such as the [Metropolis-Hastings algorithm](/D/mha) and [Gibbs sampling](/D/gs).

@@ -173,15 +173,16 @@ title: "Table of Contents"
    &emsp;&ensp; 1.14.12. **[Chebyshev's inequality](/P/cheb-ineq)** <br>
    &emsp;&ensp; 1.14.13. **[Weak law of large numbers](/P/mean-wlln)** <br>
    &emsp;&ensp; 1.14.14. **[Expected value minimizes squared error](/P/mean-mse)** <br>
-   &emsp;&ensp; 1.14.15. *[Sample mean](/D/mean-samp)* <br>
-   &emsp;&ensp; 1.14.16. **[Linearity of the sample mean](/P/meansamp-lin)** <br>
-   &emsp;&ensp; 1.14.17. *[Circular expected value](/D/mean-circ)* <br>
-   &emsp;&ensp; 1.14.18. **[Circular sample mean](/P/meancirc-samp)** <br>
-   &emsp;&ensp; 1.14.19. *[Expected value of a random vector](/D/mean-rvec)* <br>
-   &emsp;&ensp; 1.14.20. **[Expectation of a quadratic form](/P/mean-qf)** <br>
-   &emsp;&ensp; 1.14.21. **[Expectation of a bilinear form](/P/mean-blf)** <br>
-   &emsp;&ensp; 1.14.22. *[Expected value of a random matrix](/D/mean-rmat)* <br>
-   &emsp;&ensp; 1.14.23. **[Expectation of a trace](/P/mean-tr)** <br>
+   &emsp;&ensp; 1.14.15. **[Finite-population order statistic](/P/mean-fpos)** <br>
+   &emsp;&ensp; 1.14.16. *[Sample mean](/D/mean-samp)* <br>
+   &emsp;&ensp; 1.14.17. **[Linearity of the sample mean](/P/meansamp-lin)** <br>
+   &emsp;&ensp; 1.14.18. *[Circular expected value](/D/mean-circ)* <br>
+   &emsp;&ensp; 1.14.19. **[Circular sample mean](/P/meancirc-samp)** <br>
+   &emsp;&ensp; 1.14.20. *[Expected value of a random vector](/D/mean-rvec)* <br>
+   &emsp;&ensp; 1.14.21. **[Expectation of a quadratic form](/P/mean-qf)** <br>
+   &emsp;&ensp; 1.14.22. **[Expectation of a bilinear form](/P/mean-blf)** <br>
+   &emsp;&ensp; 1.14.23. *[Expected value of a random matrix](/D/mean-rmat)* <br>
+   &emsp;&ensp; 1.14.24. **[Expectation of a trace](/P/mean-tr)** <br>
    
    <p id="Variance"></p>
    1.15. Variance <br>
@@ -440,7 +441,7 @@ title: "Table of Contents"
    <p id="Markov chains"></p>
    5.4. Markov chains <br>
    &emsp;&ensp; 5.4.1. *[Markov chain Monte Carlo](/D/mcmc)* <br>
-   &emsp;&ensp; 5.4.2. *[Gibbs sampling](/D/gibbs-samp)* <br>
+   &emsp;&ensp; 5.4.2. *[Gibbs sampling](/D/gs)* <br>
 
 6. <p id="Machine learning">Machine learning</p>
    
@@ -676,7 +677,8 @@ title: "Table of Contents"
    <p id="Arcsine distribution"></p>
    3.10. Arcsine distribution <br>
    &emsp;&ensp; 3.10.1. **[Cumulative distribution function](/P/arcsin-cdf)** <br>
-   &emsp;&ensp; 3.10.2. **[Differential entropy](/P/arcsin-dent)** <br>
+   &emsp;&ensp; 3.10.2. **[Raw moments](/P/arcsin-momraw)** <br>
+   &emsp;&ensp; 3.10.3. **[Differential entropy](/P/arcsin-dent)** <br>
    
    <p id="Wald distribution"></p>
    3.11. Wald distribution <br>
