@@ -263,3 +263,5 @@ title: "Definition by Number"
 | D254 | sig-alg | [Sigma-algebra](/D/sig-alg) | kjpetrykowski | 2026-11-11 |
 | D255 | pareto | [Type I Pareto distribution](/D/pareto) | 916daigo | 2026-12-12 |
 | D256 | probit | [Probit model](/D/probit) | 916daigo | 2026-12-12 |
+| D257 | gibbs-samp | [Gibbs sampling](/D/gibbs-samp) | aloctavodia | 2026-12-01 |
+| D258 | mcmc | [Markov chain Monte Carlo](/D/mcmc) | aloctavodia | 2026-12-01 |
