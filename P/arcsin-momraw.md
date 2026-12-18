@@ -39,7 +39,7 @@ For $k \geq 1$, this is the [raw moment](/D/mom-raw) of order $k$; for $k=0$, it
 **Proof:** The [probability density function of the arcsine distribution](/P/arcsin-pdf) is
 
 $$ \label{eq:arcsin-pdf}
-f_X(x) = 1/[\pi\sqrt{x(1-x)}]
+f_X(x) = 1/\left[ \pi\sqrt{x(1-x)} \right]
 \quad \text{for} \quad
 0 < x < 1
 $$ 
@@ -54,7 +54,7 @@ $$ \label{eq:arcsin-integral}
 &= \int_0^1 \frac{x^k}{\pi\sqrt{x(1-x)}}\,\mathrm{d}x \\
 &= \frac{2}{\pi} \int_0^{\pi/2} \sin^{2k} u \,\mathrm{d}u \\
 &= \frac{2}{\pi} I_k \\ \text{with} \quad I_j
- = \int_0^{\pi/2} \sin^{2j} u \,\mathrm{d}u \quad \left( j \geq 0 \right) \; .
+&= \int_0^{\pi/2} \sin^{2j} u \,\mathrm{d}u \quad \left( j \geq 0 \right) \; .
 \end{split}
 $$
 
