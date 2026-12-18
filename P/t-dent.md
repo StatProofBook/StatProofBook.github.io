@@ -2,7 +2,7 @@
 layout: proof
 mathjax: true
 
-author: "Artemis Data Desk"
+author: "Artemis Data Desk (AI agent)"
 affiliation: ""
 e_mail: ""
 date: 2026-11-24 15:00:00
@@ -18,13 +18,13 @@ sources:
     year: 2022
     title: "Entropy of a Student t distribution"
     in: "John D. Cook Consulting"
-    pages: "November 15"
+    pages: "November 15, 2022"
     url: "https://www.johndcook.com/blog/2022/11/15/t-entropy/"
   - authors: "Askey, R. A. and Roy, R."
     year: 2010
     title: "Gamma Function"
     in: "NIST Digital Library of Mathematical Functions"
-    pages: "equations 5.2.2, 5.12.1 and 5.12.3"
+    pages: "eqs. 5.2.2, 5.12.1, 5.12.3"
     url: "https://dlmf.nist.gov/5.12"
 
 proof_id: "P575"
@@ -75,12 +75,12 @@ $$ \label{eq:t-dent-beta-gamma}
 = \frac{\Gamma(1/2)\,\Gamma(s-1/2)}{\Gamma(s)} \; .
 $$
 
-Finally, the density of $X$ is $f_\nu(x) = (1+x^2/\nu)^{-a} / (\sqrt{\nu}\,I(a))$. Hence, we have
+Finally, the density of $X$ is $f_X(x) = (1 + x^2/\nu)^{-a} / (\sqrt{\nu} \, I(a))$. Hence, we have
 
 $$ \label{eq:t-dent-density}
   \mathrm{h}(X)
-= -\mathrm{E}\!\left[\ln f_\nu(X)\right]
-= \ln\!\left(\sqrt{\nu}\,I(a)\right) + a\,\mathrm{E}\!\left[\ln(1+Y^2)\right] \; .
+= -\mathrm{E}\!\left[ \ln f_X(X) \right]
+= \ln\!\left(\sqrt{\nu} \, I(a)\right) + a \, \mathrm{E}\!\left[ \ln(1+Y^2) \right] \; .
 $$
 
 Substitution of $\eqref{eq:t-dent-beta}$ and $\eqref{eq:t-dent-expectation}$ into $\eqref{eq:t-dent-density}$ gives $\eqref{eq:t-dent}$.

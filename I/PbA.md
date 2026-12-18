@@ -4,6 +4,15 @@ title: "Proof by Author"
 ---
 
 
+### 15959130337-cmd (1 proof)
+
+- [Conditional allocation of Poisson counts, given total count](/P/poissexp-condtot)
+
+### 916daigo (2 proofs)
+
+- [Maximum likelihood estimation for the probit model](/P/probit-mle)
+- [Relationship between the Pareto and exponential distribution](/P/pareto-exp)
+
 ### adkipnis (1 proof)
 
 - [Covariance matrix of the multinomial distribution](/P/mult-cov)
@@ -18,9 +27,25 @@ title: "Proof by Author"
 - [Leave-one-out posterior predictive density is harmonic mean of the likelihood](/P/cv-loo)
 - [Posterior predictive distribution is a marginal distribution of the joint likelihood](/P/postpred-jl)
 
+### apolmig (2 proofs)
+
+- [Expected number of draws to collect every coupon type](/P/coupon-mean)
+- [Probability of a shared birthday](/P/bday-prob)
+
+### AtticKnight (4 proofs)
+
+- [Central limit theorem for independent and identically distributed observations](/P/clt-iid)
+- [Fisher transformation of the sample correlation coefficient](/P/corrsamp-fisher)
+- [Maximum likelihood estimation for beta-distributed data](/P/beta-mle)
+- [Normal approximation to the binomial distribution](/P/bin-norm)
+
 ### Emptybiu (1 proof)
 
 - [Differential entropy of the arcsine distribution](/P/arcsin-dent)
+
+### fkaleo (1 proof)
+
+- [Mode of the von Mises distribution](/P/vm-mode)
 
 ### jdonland (1 proof)
 
@@ -555,7 +580,7 @@ title: "Proof by Author"
 - [Brier scoring rule is strictly proper scoring rule](/P/bsr-spsr)
 - [The log probability scoring rule is a strictly proper scoring rule](/P/lpsr-spsr)
 
-### kjpetrykowski (10 proofs)
+### kjpetrykowski (11 proofs)
 
 - [Chi-squared distribution is a special case of gamma distribution](/P/chi2-gam)
 - [Conditional expectation and variance under Berkson error model in simple linear regression](/P/slrbem-meanvar)
@@ -563,6 +588,7 @@ title: "Proof by Author"
 - [Decision threshold for Bayes classification under asymmetric error costs](/P/bc-thr)
 - [Expectation and variance of the sample mean obtained from a finite population](/P/meansamp-varcorr)
 - [Moments and point-wise consistency of the empirical cumulative distribution function](/P/ecdf-mompwc)
+- [Population least squares under the Berkson error model in simple linear regression](/P/slrbem-popls)
 - [Posterior mean optimality under squared error loss](/P/post-meansqr)
 - [Posterior predictive covariance and correlation of future Bernoulli observations based on observed binomial data](/P/bin-postpredcorr)
 - [Posterior predictive distribution of future data point based on observed Poisson data with exposures](/P/poissexp-postpred)
@@ -574,6 +600,12 @@ title: "Proof by Author"
 - [Linear transformation theorem for the multivariate t-distribution](/P/mvt-ltt)
 - [Mean and covariance of the multivariate t-distribution](/P/mvt-cov)
 - [Mean of the Wishart distribution](/P/wish-mean)
+
+### Ljx000888 (3 proofs)
+
+- [Exact confidence interval for the success probability of binomial observations](/P/bin-ci)
+- [Law of total cumulance](/P/cum-tot)
+- [Tikhonov regularization for ridge regression](/P/ridge-tikreg)
 
 ### majapavlo (8 proofs)
 
@@ -629,3 +661,8 @@ title: "Proof by Author"
 - [Transitivity of Bayes Factors](/P/bf-trans)
 - [Variance of the ex-Gaussian distribution](/P/exg-var)
 - [Variance of the Wald distribution](/P/wald-var)
+
+### yuyu-yu-yu (2 proofs)
+
+- [Ordinary least squares for orthogonal regression](/P/orthreg-ols)
+- [Point-wise confidence interval for the regression line in simple linear regression](/P/slr-meanci)

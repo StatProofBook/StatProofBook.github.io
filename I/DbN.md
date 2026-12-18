@@ -250,5 +250,18 @@ title: "Definition by Number"
 | D241 | rr | [Relative risk](/D/rr) | JoramSoch | 2026-09-11 |
 | D242 | ct | [General contingency table](/D/ct) | JoramSoch | 2026-09-18 |
 | D243 | lmm | [Linear mixed model](/D/lmm) | adkipnis | 2026-10-21 |
-| D244 | gibbs-samp | [Gibbs sampling](/D/gibbs-samp) | aloctavodia | 2026-12-01 |
-| D245 | mcmc | [Markov chain Monte Carlo](/D/mcmc) | aloctavodia | 2026-12-01 |
+| D244 | post-loss | [Posterior expected loss](/D/post-loss) | kjpetrykowski | 2026-10-28 |
+| D245 | risk-fct | [Risk function and Bayes risk](/D/risk-fct) | kjpetrykowski | 2026-10-28 |
+| D246 | crs | [Bayesian credible set](/D/crs) | kjpetrykowski | 2026-10-28 |
+| D247 | ind-fct | [Indicator function and indicator random variable](/D/ind-fct) | kjpetrykowski | 2026-10-28 |
+| D248 | ecdf | [Empirical cumulative distribution function](/D/ecdf) | kjpetrykowski | 2026-11-07 |
+| D249 | conv-prob | [Convergence in probability](/D/conv-prob) | kjpetrykowski | 2026-11-07 |
+| D250 | samp-srs | [Simple random sampling without replacement](/D/samp-srs) | kjpetrykowski | 2026-11-07 |
+| D251 | almost-sure | [Almost sure statements](/D/almost-sure) | kjpetrykowski | 2026-11-07 |
+| D252 | loss-fct | [Loss function and squared error loss](/D/loss-fct) | kjpetrykowski | 2026-11-07 |
+| D253 | meas-fct | [Measurable function](/D/meas-fct) | kjpetrykowski | 2026-11-11 |
+| D254 | sig-alg | [Sigma-algebra](/D/sig-alg) | kjpetrykowski | 2026-11-11 |
+| D255 | pareto | [Type I Pareto distribution](/D/pareto) | 916daigo | 2026-12-12 |
+| D256 | probit | [Probit model](/D/probit) | 916daigo | 2026-12-12 |
+| D257 | gibbs-samp | [Gibbs sampling](/D/gibbs-samp) | aloctavodia | 2026-12-01 |
+| D258 | mcmc | [Markov chain Monte Carlo](/D/mcmc) | aloctavodia | 2026-12-01 |

@@ -581,3 +581,19 @@ title: "Proof by Number"
 | P573 | mlr-fwl | [Frisch-Waugh-Lovell theorem for multiple linear regression](/P/mlr-fwl) | theyounganimation-rgb | 2026-11-24 |
 | P574 | mlr-blue | [Gauss-Markov theorem for ordinary least squares](/P/mlr-blue) | theyounganimation-rgb | 2026-11-24 |
 | P575 | t-dent | [Differential entropy of the t-distribution](/P/t-dent) | theyounganimation-rgb | 2026-11-24 |
+| P576 | bin-ci | [Exact confidence interval for the success probability of binomial observations](/P/bin-ci) | Ljx000888 | 2026-11-24 |
+| P577 | cum-tot | [Law of total cumulance](/P/cum-tot) | Ljx000888 | 2026-11-24 |
+| P578 | ridge-tikreg | [Tikhonov regularization for ridge regression](/P/ridge-tikreg) | Ljx000888 | 2026-11-25 |
+| P579 | beta-mle | [Maximum likelihood estimation for beta-distributed data](/P/beta-mle) | AtticKnight | 2026-11-23 |
+| P580 | bin-norm | [Normal approximation to the binomial distribution](/P/bin-norm) | AtticKnight | 2026-11-23 |
+| P581 | clt-iid | [Central limit theorem for independent and identically distributed observations](/P/clt-iid) | AtticKnight | 2026-11-25 |
+| P582 | corrsamp-fisher | [Fisher transformation of the sample correlation coefficient](/P/corrsamp-fisher) | AtticKnight | 2026-11-25 |
+| P583 | slrbem-popls | [Population least squares under the Berkson error model in simple linear regression](/P/slrbem-popls) | kjpetrykowski | 2026-11-24 |
+| P584 | slr-meanci | [Point-wise confidence interval for the regression line in simple linear regression](/P/slr-meanci) | yuyu-yu-yu | 2026-11-29 |
+| P585 | orthreg-ols | [Ordinary least squares for orthogonal regression](/P/orthreg-ols) | yuyu-yu-yu | 2026-11-29 |
+| P586 | pareto-exp | [Relationship between the Pareto and exponential distribution](/P/pareto-exp) | 916daigo | 2026-11-30 |
+| P587 | probit-mle | [Maximum likelihood estimation for the probit model](/P/probit-mle) | 916daigo | 2026-11-30 |
+| P588 | bday-prob | [Probability of a shared birthday](/P/bday-prob) | apolmig | 2026-11-30 |
+| P589 | coupon-mean | [Expected number of draws to collect every coupon type](/P/coupon-mean) | apolmig | 2026-11-30 |
+| P590 | poissexp-condtot | [Conditional allocation of Poisson counts, given total count](/P/poissexp-condtot) | 15959130337-cmd | 2026-11-30 |
+| P591 | vm-mode | [Mode of the von Mises distribution](/P/vm-mode) | fkaleo | 2026-11-30 |
