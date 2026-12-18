@@ -1,13 +1,18 @@
 ---
 layout: proof
 mathjax: true
+
 author: "Alexander Rigsby (AI-assisted contribution)"
+affiliation: ""
+e_mail: ""
 date: 2026-11-30 11:20:00
+
 title: "Expected value of a finite-population order statistic"
 chapter: "Probability Distributions"
 section: "Univariate discrete distributions"
 topic: "Finite-population order statistic"
 theorem: "Expected value"
+
 sources:
   - authors: "B. O’Neill"
     year: 2025
@@ -15,25 +20,54 @@ sources:
     in: "Journal of Statistical Theory and Applications"
     pages: "24: 663–698, Theorem 2"
     doi: "10.1007/s44199-025-00125-y"
-proof_id: "P0"
+
+proof_id: "P592"
 shortcut: "fpos-mean"
 username: "ACR97"
 ---
 
-**Theorem:** Let $N$ and $n$ be integers with $1 \le n \le N$, and choose an $n$-element subset of $\{1,\ldots,N\}$ uniformly at random. Write its elements as $X_{(1)}<\cdots<X_{(n)}$. For $1 \le r \le n$,
+
+**Theorem:** Let $N$ and $n$ be integers with $1 \leq n \leq N$, and draw a [simple random sample without replacement](/D/samp-srs) of size $n$ from $\left\lbrace 1, \ldots, N \right\rbrace$. Write its elements as $X_{(1)} < \cdots < X_{(n)}$. For $1 \leq r \leq n$, the [expected value](/D/mean) of the $r$-th order statistic is
 
 $$ \label{eq:fpos-mean}
-\mathbb{E}[X_{(r)}]=\frac{r(N+1)}{n+1}.
+\mathrm{E}\left(X_{(r)}\right) = \frac{r(N+1)}{n+1} \; .
 $$
 
-**Proof:** Define the gaps by $G_0=X_{(1)}-1$, $G_j=X_{(j+1)}-X_{(j)}-1$ for $1\le j<n$, and $G_n=N-X_{(n)}$. These gaps count all $N-n$ unselected integers. Conversely, for any tuple $(g_0,\ldots,g_n)$ of nonnegative integers summing to $N-n$, the values $x_i=i+\sum_{j=0}^{i-1}g_j$ for $1\le i\le n$ are strictly increasing, satisfy $x_1\ge 1$ and $x_n=N-g_n\le N$, and recover exactly those gaps. This gives a bijection between the equally likely subsets and the gap tuples.
 
-The gap vector is therefore uniform over these tuples. Permuting the coordinates preserves this set and its uniform law, so the coordinates have equal expectations. Since their sum is $N-n$, each has expectation $(N-n)/(n+1)$. Taking expectations of $X_{(r)}=r+\sum_{j=0}^{r-1}G_j$ gives
+**Proof:** Let the gaps between consecutive selected integers and at the two ends of the population be
 
+$$ \label{eq:fpos-gaps}
+G_0 = X_{(1)} - 1 \quad \text{and} \quad
+G_j = X_{(j+1)} - X_{(j)} - 1 \quad \text{for} \quad 1 \leq j < n \quad \text{and} \quad
+G_n = N - X_{(n)} \; .
 $$
-\mathbb{E}[X_{(r)}]=r+r\frac{N-n}{n+1}=\frac{r(N+1)}{n+1},
+
+Together, these gaps count all $N-n$ unselected integers. Conversely, for any tuple $\left(g_0, \ldots, g_n\right)$ of non-negative integers summing to $N-n$, let
+
+$$ \label{eq:fpos-inverse}
+x_{(i)} = i + \sum_{j=0}^{i-1} g_j \quad \text{for} \quad 1 \leq i \leq n \; .
 $$
 
-which proves \eqref{eq:fpos-mean}.
+These values are strictly increasing, satisfy $x_{(1)} \geq 1$ and $x_{(n)} = N-g_n \leq N$, and recover the original gap tuple. This gives a bijection between the equally likely subsets and the gap tuples.
 
-This contribution was drafted and checked with AI assistance.
+Thus, the gap vector is uniform over these tuples. Permuting the coordinates preserves the set and its uniform law, so all gaps have the same expectation. By linearity of expectation,
+
+$$ \label{eq:fpos-gapmean}
+\begin{split}
+(n+1)\,\mathrm{E}(G_0)
+&= \sum_{j=0}^{n} \mathrm{E}(G_j) \\
+&= \mathrm{E}\left(\sum_{j=0}^{n} G_j\right) \\
+&= N-n \; .
+\end{split}
+$$
+
+Therefore, applying \eqref{eq:fpos-inverse} to the random subset gives
+
+$$ \label{eq:fpos-rankmean}
+\begin{split}
+\mathrm{E}\left(X_{(r)}\right)
+&= r + \sum_{j=0}^{r-1} \mathrm{E}(G_j) \\
+&= r + r\,\frac{N-n}{n+1} \\
+&= \frac{r(N+1)}{n+1} \; .
+\end{split}
+$$
