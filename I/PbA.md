@@ -584,7 +584,7 @@ title: "Proof by Author"
 - [Brier scoring rule is strictly proper scoring rule](/P/bsr-spsr)
 - [The log probability scoring rule is a strictly proper scoring rule](/P/lpsr-spsr)
 
-### kjpetrykowski (21 proofs)
+### kjpetrykowski (23 proofs)
 
 - [Autocorrelation of a first-order moving average process](/P/ma1-acorr)
 - [Autocorrelation of a stationary first-order autoregressive process](/P/ar1-acorr)
@@ -607,6 +607,8 @@ title: "Proof by Author"
 - [Symmetry of the autocovariance of a covariance-stationary time series](/P/acov-symm)
 - [Variance of a moving average process](/P/ma-var)
 - [Variance of a stationary first-order autoregressive process](/P/ar1-var)
+- [Variance of the sample mean of a covariance-stationary time series](/P/meansamp-varts)
+- [Weak law of large numbers for a covariance-stationary time series](/P/ts-wlln)
 
 ### leecrossley (4 proofs)
 

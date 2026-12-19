@@ -657,6 +657,7 @@ title: "Proof by Topic"
 - [Variance of the log-normal distribution](/P/lognorm-var)
 - [Variance of the normal distribution](/P/norm-var)
 - [Variance of the Poisson distribution](/P/poiss-var)
+- [Variance of the sample mean of a covariance-stationary time series](/P/meansamp-varts)
 - [Variance of the sum of two random variables](/P/var-sum)
 - [Variance of the Wald distribution](/P/wald-var)
 - [Variational Bayesian estimation of random-effects Bayesian model selection using the mean-field approximation](/P/bmsrfx-vb)
@@ -664,6 +665,7 @@ title: "Proof by Topic"
 ### W
 
 - [Weak law of large numbers](/P/mean-wlln)
+- [Weak law of large numbers for a covariance-stationary time series](/P/ts-wlln)
 - [Weighted least squares for multiple linear regression](/P/mlr-wls)
 - [Weighted least squares for multiple linear regression](/P/mlr-wls2)
 - [Weighted least squares for simple linear regression](/P/slr-wls)

@@ -814,6 +814,8 @@ Templates: **[Proof](/P/-temp-)** – *[Definition](/D/-temp-)*
 - **[Autocorrelation of a stationary AR(1) process](/P/ar1-acorr)**
 - *[Random walk without drift](/D/rw)*
 - **[Covariance of a random walk](/P/rw-cov)**
+- **[Variance of the sample mean of a stationary time series](/P/meansamp-varts)**
+- **[Weak law of large numbers](/P/ts-wlln)**
 ## Multivariate normal data
 ### Multivariate Gaussian
 - *[Bivariate normally distributed data](/D/bvn-data)*

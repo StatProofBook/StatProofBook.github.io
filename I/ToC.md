@@ -996,6 +996,8 @@ title: "Table of Contents"
    &emsp;&ensp; 1.10.16. **[Autocorrelation of a stationary AR(1) process](/P/ar1-acorr)** <br>
    &emsp;&ensp; 1.10.17. *[Random walk without drift](/D/rw)* <br>
    &emsp;&ensp; 1.10.18. **[Covariance of a random walk](/P/rw-cov)** <br>
+   &emsp;&ensp; 1.10.19. **[Variance of the sample mean of a stationary time series](/P/meansamp-varts)** <br>
+   &emsp;&ensp; 1.10.20. **[Weak law of large numbers](/P/ts-wlln)** <br>
 
 2. <p id="Multivariate normal data">Multivariate normal data</p>
    

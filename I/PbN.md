@@ -609,3 +609,5 @@ title: "Proof by Number"
 | P630 | ar1-var | [Variance of a stationary first-order autoregressive process](/P/ar1-var) | kjpetrykowski | 2026-12-12 |
 | P631 | ar1-acorr | [Autocorrelation of a stationary first-order autoregressive process](/P/ar1-acorr) | kjpetrykowski | 2026-12-12 |
 | P632 | rw-cov | [Covariance of a random walk without drift](/P/rw-cov) | kjpetrykowski | 2026-12-17 |
+| P633 | meansamp-varts | [Variance of the sample mean of a covariance-stationary time series](/P/meansamp-varts) | kjpetrykowski | 2026-12-19 |
+| P634 | ts-wlln | [Weak law of large numbers for a covariance-stationary time series](/P/ts-wlln) | kjpetrykowski | 2026-12-20 |
