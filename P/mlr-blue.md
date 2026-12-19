@@ -27,7 +27,7 @@ username: "theyounganimation-rgb"
 ---
 
 
-**Theorem:** Consider the [linear regression model](/D/mlr) $y = X\beta + \varepsilon$ where $X \in \mathbb{R}^{n \times p}$ is fixed and has full column rank. Assume [noise](/D/mlr) [mean](/D/mean-rvec) and [covariance](/D/covmat) as $\mathrm{E}(\varepsilon) = 0_p$ and $\mathrm{Cov}(\varepsilon) = \sigma^2 I_n$ with $\sigma^2 > 0$. In that case, the [ordinary least squares](/P/mlr-ols) estimator $\hat{\beta} = (X^\mathrm{T}X)^{-1} X^\mathrm{T}y$ is the best linear [unbiased estimator](/D/est-bias) of $\beta$. In particular, for any matrix $A \in \mathbb{R}^{p \times n}$, such that $Ay$ is unbiased for every $\beta$, the covariance difference
+**Theorem:** Consider the [linear regression model](/D/mlr) $y = X\beta + \varepsilon$ where $X \in \mathbb{R}^{n \times p}$ is fixed and has full column rank. Assume [noise](/D/mlr) [mean](/D/mean-rvec) and [covariance](/D/covmat) as $\mathrm{E}(\varepsilon) = 0_n$ and $\mathrm{Cov}(\varepsilon) = \sigma^2 I_n$ with $\sigma^2 > 0$. In that case, the [ordinary least squares](/P/mlr-ols) estimator $\hat{\beta} = (X^\mathrm{T}X)^{-1} X^\mathrm{T}y$ is the best linear [unbiased estimator](/D/est-bias) of $\beta$. In particular, for any matrix $A \in \mathbb{R}^{p \times n}$, such that $Ay$ is unbiased for every $\beta$, the covariance difference
 
 $$ \label{eq:gm-order}
 \mathrm{Cov}(Ay)-\mathrm{Cov}(\hat{\beta})
