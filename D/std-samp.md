@@ -39,7 +39,7 @@ $$ \label{eq:var-std}
 \hat{\sigma} = \sqrt{\frac{1}{n} \sum_{i=1}^{n} (x_i - \bar{x})^2}
 $$
 
-and the unbiased sample standard deviation of $x$ is given by
+and the sample standard deviation with divisor $n-1$ (the square root of the [unbiased sample variance](/D/var-samp), [generally biased for the standard deviation](/P/ug-std)) is given by
 
 $$ \label{eq:var-samp-unb}
 s = \sqrt{\frac{1}{n-1} \sum_{i=1}^{n} (x_i - \bar{x})^2}

@@ -671,6 +671,7 @@ Templates: **[Proof](/P/-temp-)** – *[Definition](/D/-temp-)*
 - **[Accuracy and complexity](/P/ug-anc)**
 - **[Cross-validated log model evidence](/P/ug-cvlme)**
 - **[Cross-validated log Bayes factor](/P/ug-cvlbf)**
+- **[Bias correction for the sample standard deviation](/P/ug-std)**
 ### Univariate Gaussian with known variance
 - *[Definition](/D/ugkv)*
 - **[Maximum likelihood estimation](/P/ugkv-mle)**
@@ -735,6 +736,8 @@ Templates: **[Proof](/P/-temp-)** – *[Definition](/D/-temp-)*
 - **[Conditional expectation and variance under Berkson error model](/P/slrbem-meanvar)**
 - **[Population least squares under the Berkson error model](/P/slrbem-popls)**
 - **[Least-squares regression line for orthogonal regression](/P/orthreg-ols)**
+- **[Attenuation under measurement error](/P/slr-atten)**
+- **[Slope as an average of pairwise slopes](/P/slr-pairs)**
 ### Multiple linear regression
 - *[Definition](/D/mlr)*
 - **[Special case of general linear model](/P/mlr-glm)**
@@ -774,6 +777,10 @@ Templates: **[Proof](/P/-temp-)** – *[Definition](/D/-temp-)*
 - **[Akaike information criterion](/P/mlr-aic)**
 - **[Bayesian information criterion](/P/mlr-bic)**
 - **[Corrected Akaike information criterion](/P/mlr-aicc)**
+- **[Linearly restricted least squares](/P/mlr-restr)**
+- **[Appending observations](/P/mlr-append)**
+- **[Omitted variable bias and risk](/P/mlr-omit)**
+- **[Equality of ordinary and generalized least squares](/P/mlr-olsgls)**
 ### Bayesian linear regression
 - **[Conjugate prior distribution](/P/blr-prior)**
 - **[Posterior distribution](/P/blr-post)**
@@ -786,13 +793,18 @@ Templates: **[Proof](/P/-temp-)** – *[Definition](/D/-temp-)*
 - **[Posterior credibility region excluding null hypothesis](/P/blr-pcr)**
 - **[Combined posterior distribution from independent data sets](/P/blr-postind)**
 - **[Log Bayes factor for comparison of two regression models](/P/blr-lbf)**
+- **[Joint posterior prediction](/P/blr-pred)**
 ### Bayesian linear regression with known covariance
 - **[Conjugate prior distribution](/P/blrkc-prior)**
 - **[Posterior distribution](/P/blrkc-post)**
 - **[Log model evidence](/P/blrkc-lme)**
 - **[Accuracy and complexity](/P/blrkc-anc)**
+- **[Prediction with correlated errors](/P/blrkc-pred)**
+- **[Entropy reduction from one observation](/P/blrkc-gain)**
 ### Ridge regression
+- *[Definition](/D/ridge)*
 - **[Tikhonov regularization](/P/ridge-tikreg)**
+- **[Squared error risk](/P/ridge-risk)**
 ### Linear mixed model
 - *[Definition](/D/lmm)*
 ## Multivariate normal data
@@ -880,6 +892,7 @@ Templates: **[Proof](/P/-temp-)** – *[Definition](/D/-temp-)*
 - **[Conjugate prior distribution](/P/poissexp-prior)**
 - **[Posterior distribution](/P/poissexp-post)**
 - **[Posterior predictive distribution](/P/poissexp-postpred)**
+- **[Joint predictive mass and dependence](/P/poissexp-jointpred)**
 - **[Log model evidence](/P/poissexp-lme)**
 - **[Conditional allocation given total](/P/poissexp-condtot)**
 ### Other data sets
@@ -905,6 +918,10 @@ Templates: **[Proof](/P/-temp-)** – *[Definition](/D/-temp-)*
 - *[Definition](/D/logreg)*
 - **[Probability and log-odds](/P/logreg-pnlo)**
 - **[Log-odds and probability](/P/logreg-lonp)**
+- **[Existence and uniqueness of the maximum likelihood estimate](/P/logreg-exist)**
+- **[Iteratively reweighted least squares](/P/logreg-irls)**
+- **[Outcome-dependent sampling](/P/logreg-selection)**
+- **[Conditional likelihood for matched pairs](/P/logreg-pair)**
 ### Probit model
 - *[Definition](/D/probit)*
 - **[Maximum likelihood estimation](/P/probit-mle)**
