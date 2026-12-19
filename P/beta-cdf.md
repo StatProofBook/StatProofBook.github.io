@@ -33,19 +33,19 @@ username: "JoramSoch"
 ---
 
 
-**Theorem:** Let $X$ be a positive [random variable](/D/rvar) following a [beta distribution](/D/gam):
+**Theorem:** Let $X$ be a positive [random variable](/D/rvar) following a [beta distribution](/D/beta):
 
 $$ \label{eq:beta}
 X \sim \mathrm{Bet}(\alpha, \beta) \; .
 $$
 
-Then, the [cumulative distribution function](/D/cdf) of $X$ is
+For $0 \leq x \leq 1$, the [cumulative distribution function](/D/cdf) of $X$ is
 
 $$ \label{eq:beta-cdf}
 F_X(x) = \frac{\mathrm{B}(x; \alpha, \beta)}{\mathrm{B}(\alpha, \beta)}
 $$
 
-where $\mathrm{B}(a,b)$ is the beta function and $\mathrm{B}(x;a,b)$ is the incomplete gamma function.
+where $\mathrm{B}(a,b)$ is the beta function and $\mathrm{B}(x;a,b)$ is the incomplete beta function. Outside this interval, $F_X(x)=0$ for $x<0$ and $F_X(x)=1$ for $x>1$.
 
 
 **Proof:** The [probability density function of the beta distribution](/P/beta-pdf) is:
