@@ -404,6 +404,8 @@ Templates: **[Proof](/P/-temp-)** – *[Definition](/D/-temp-)*
 - **[Kullback-Leibler divergence](/P/bin-kl)**
 - **[Conditional binomial](/P/bin-margcond)**
 - **[Normal approximation](/P/bin-norm)**
+- **[Chernoff bounds](/P/bin-chernoff)**
+- **[Residue probabilities](/P/bin-residue)**
 ### Beta-binomial distribution
 - *[Definition](/D/betabin)*
 - **[Probability mass function](/P/betabin-pmf)**
@@ -415,6 +417,9 @@ Templates: **[Proof](/P/-temp-)** – *[Definition](/D/-temp-)*
 - **[Mean](/P/poiss-mean)**
 - **[Variance](/P/poiss-var)**
 - **[Shannon entropy](/P/poiss-ent)**
+- **[Characterization by independent thinning](/P/poiss-thin)**
+- **[Chen-Stein identity](/P/poiss-stein)**
+- **[Le Cam's inequality](/P/poiss-lecam)**
 ## Multivariate discrete distributions
 ### Categorical distribution
 - *[Definition](/D/cat)*
@@ -430,6 +435,9 @@ Templates: **[Proof](/P/-temp-)** – *[Definition](/D/-temp-)*
 - **[Covariance](/P/mult-cov)**
 - **[Shannon entropy](/P/mult-ent)**
 - **[Marginal distributions](/P/mult-marg)**
+- **[Grouping and conditioning](/P/mult-group)**
+- **[Joint factorial moments](/P/mult-fact)**
+- **[Number of unobserved categories](/P/mult-empty)**
 ## Univariate continuous distributions
 ### Continuous uniform distribution
 - *[Definition](/D/cuni)*
@@ -444,6 +452,7 @@ Templates: **[Proof](/P/-temp-)** – *[Definition](/D/-temp-)*
 - **[Differential entropy](/P/cuni-dent)**
 - **[Kullback-Leibler divergence](/P/cuni-kl)**
 - **[Maximum entropy distribution](/P/cuni-maxent)**
+- **[Distribution of an order statistic](/P/cuni-order)**
 ### Normal distribution
 - *[Definition](/D/norm)*
 - **[Special case of multivariate normal distribution](/P/norm-mvn)**
@@ -511,6 +520,8 @@ Templates: **[Proof](/P/-temp-)** – *[Definition](/D/-temp-)*
 - **[Mode](/P/exp-mode)**
 - **[Variance](/P/exp-var)**
 - **[Skewness](/P/exp-skew)**
+- **[Minimum and minimizing index](/P/exp-race)**
+- **[Independent spacings](/P/exp-spacings)**
 ### Log-normal distribution
 - *[Definition](/D/lognorm)*
 - **[Probability density function](/P/lognorm-pdf)**
@@ -522,6 +533,7 @@ Templates: **[Proof](/P/-temp-)** – *[Definition](/D/-temp-)*
 - **[Variance](/P/lognorm-var)**
 - **[Product of independent log-normals](/P/lognorm-prodind)**
 - **[Geometric mean of independent log-normals](/P/lognorm-geomind)**
+- **[Correlation under joint log-normality](/P/lognorm-corr)**
 ### Chi-squared distribution
 - *[Definition](/D/chi2)*
 - **[Special case of gamma distribution](/P/chi2-gam)** (1)
@@ -597,6 +609,9 @@ Templates: **[Proof](/P/-temp-)** – *[Definition](/D/-temp-)*
 - **[Conditions for independence](/P/mvn-ind)**
 - **[Independence of products](/P/mvn-indprod)**
 - **[Drawing samples](/P/mvn-samp)**
+- **[Gaussian integration by parts](/P/mvn-stein)**
+- **[Isserlis' theorem](/P/mvn-isserlis)**
+- **[Covariance of two quadratic forms](/P/mvn-covqf)**
 ### Bivariate normal distribution
 - *[Definition](/D/bvn)*
 - **[Probability density function](/P/bvn-pdf)**
@@ -604,6 +619,7 @@ Templates: **[Proof](/P/-temp-)** – *[Definition](/D/-temp-)*
 - **[Construction from standard normal distributions](/P/bvn-snorm)**
 - **[Mutual information](/P/bvn-mi)**
 - **[Linear combination](/P/bvn-lincomb)**
+- **[Quadrant probability](/P/bvn-orthant)**
 ### Multivariate t-distribution
 - *[Definition](/D/mvt)*
 - **[Relationship to F-distribution](/P/mvt-f)**
