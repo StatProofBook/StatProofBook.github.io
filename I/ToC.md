@@ -21,9 +21,10 @@ title: "Table of Contents"
    &emsp;&ensp; 1.1.2. *[Event space](/D/eve-spc)* <br>
    &emsp;&ensp; 1.1.3. *[Probability space](/D/prob-spc)* <br>
    &emsp;&ensp; 1.1.4. *[Sigma-algebra](/D/sig-alg)* <br>
-   &emsp;&ensp; 1.1.5. *[Measurable function](/D/meas-fct)* <br>
-   &emsp;&ensp; 1.1.6. *[Indicator function](/D/ind-fct)* <br>
-   &emsp;&ensp; 1.1.7. *[almost surely](/D/almost-sure)* <br>
+   &emsp;&ensp; 1.1.5. *[Borel sigma-algebra](/D/bor-alg)* <br>
+   &emsp;&ensp; 1.1.6. *[Measurable function](/D/meas-fct)* <br>
+   &emsp;&ensp; 1.1.7. *[Indicator function](/D/ind-fct)* <br>
+   &emsp;&ensp; 1.1.8. *[almost surely](/D/almost-sure)* <br>
    
    <p id="Random experiments"></p>
    1.2. Random experiments <br>
@@ -356,7 +357,8 @@ title: "Table of Contents"
    &emsp;&ensp; 3.3.1. *[Confidence interval](/D/ci)* <br>
    &emsp;&ensp; 3.3.2. **[Construction of confidence intervals using Wilks' theorem](/P/ci-wilks)** <br>
    &emsp;&ensp; 3.3.3. *[Bayesian credible set](/D/crs)* <br>
-   &emsp;&ensp; 3.3.4. **[Prior predictive calibration of Bayesian credible sets](/P/crs-priorpred)** <br>
+   &emsp;&ensp; 3.3.4. *[Bayesian credible interval](/D/cri)* <br>
+   &emsp;&ensp; 3.3.5. **[Prior predictive calibration of Bayesian credible sets](/P/crs-priorpred)** <br>
 
 4. <p id="Frequentist statistics">Frequentist statistics</p>
    
@@ -902,9 +904,10 @@ title: "Table of Contents"
    &emsp;&ensp; 1.4.26. **[Residual variance in terms of sample variance](/P/slr-resvar)** <br>
    &emsp;&ensp; 1.4.27. **[Correlation coefficient in terms of slope estimate](/P/slr-corr)** <br>
    &emsp;&ensp; 1.4.28. **[Coefficient of determination in terms of correlation coefficient](/P/slr-rsq)** <br>
-   &emsp;&ensp; 1.4.29. **[Conditional expectation and variance under Berkson error model](/P/slrbem-meanvar)** <br>
-   &emsp;&ensp; 1.4.30. **[Population least squares under the Berkson error model](/P/slrbem-popls)** <br>
-   &emsp;&ensp; 1.4.31. **[Least-squares regression line for orthogonal regression](/P/orthreg-ols)** <br>
+   &emsp;&ensp; 1.4.29. *[Berkson error model](/D/slr-bem)* <br>
+   &emsp;&ensp; 1.4.30. **[Conditional expectation and variance under Berkson error model](/P/slrbem-meanvar)** <br>
+   &emsp;&ensp; 1.4.31. **[Population least squares under the Berkson error model](/P/slrbem-popls)** <br>
+   &emsp;&ensp; 1.4.32. **[Least-squares regression line for orthogonal regression](/P/orthreg-ols)** <br>
    
    <p id="Multiple linear regression"></p>
    1.5. Multiple linear regression <br>

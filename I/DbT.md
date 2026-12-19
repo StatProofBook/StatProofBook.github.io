@@ -15,9 +15,11 @@ title: "Definition by Topic"
 ### B
 
 - [Bayes factor](/D/bf)
+- [Bayesian credible interval](/D/cri)
 - [Bayesian credible set](/D/crs)
 - [Bayesian information criterion](/D/bic)
 - [Bayesian model averaging](/D/bma)
+- [Berkson error model in simple linear regression](/D/slr-bem)
 - [Bernoulli distribution](/D/bern)
 - [Beta distribution](/D/beta)
 - [Beta-binomial data](/D/betabin-data)
@@ -29,6 +31,7 @@ title: "Definition by Topic"
 - [Binomial observations](/D/bin-data)
 - [Bivariate normal distribution](/D/bvn)
 - [Bivariate normally distributed data](/D/bvn-data)
+- [Borel sigma-algebra](/D/bor-alg)
 - [Brier scoring rule](/D/bsr)
 
 ### C

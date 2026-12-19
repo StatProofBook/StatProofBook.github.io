@@ -14,6 +14,7 @@ Templates: **[Proof](/P/-temp-)** – *[Definition](/D/-temp-)*
 - *[Event space](/D/eve-spc)*
 - *[Probability space](/D/prob-spc)*
 - *[Sigma-algebra](/D/sig-alg)*
+- *[Borel sigma-algebra](/D/bor-alg)*
 - *[Measurable function](/D/meas-fct)*
 - *[Indicator function](/D/ind-fct)*
 - *[almost surely](/D/almost-sure)*
@@ -287,6 +288,7 @@ Templates: **[Proof](/P/-temp-)** – *[Definition](/D/-temp-)*
 - *[Confidence interval](/D/ci)*
 - **[Construction of confidence intervals using Wilks' theorem](/P/ci-wilks)**
 - *[Bayesian credible set](/D/crs)*
+- *[Bayesian credible interval](/D/cri)*
 - **[Prior predictive calibration of Bayesian credible sets](/P/crs-priorpred)**
 ## Frequentist statistics
 ### Likelihood theory
@@ -732,6 +734,7 @@ Templates: **[Proof](/P/-temp-)** – *[Definition](/D/-temp-)*
 - **[Residual variance in terms of sample variance](/P/slr-resvar)**
 - **[Correlation coefficient in terms of slope estimate](/P/slr-corr)**
 - **[Coefficient of determination in terms of correlation coefficient](/P/slr-rsq)**
+- *[Berkson error model](/D/slr-bem)*
 - **[Conditional expectation and variance under Berkson error model](/P/slrbem-meanvar)**
 - **[Population least squares under the Berkson error model](/P/slrbem-popls)**
 - **[Least-squares regression line for orthogonal regression](/P/orthreg-ols)**

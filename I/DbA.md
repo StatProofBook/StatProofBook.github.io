@@ -264,12 +264,15 @@ title: "Definition by Author"
 - [Scoring rule](/D/sr)
 - [Strictly proper scoring rule](/D/spsr)
 
-### kjpetrykowski (20 definitions)
+### kjpetrykowski (23 definitions)
 
 - [Almost sure statements](/D/almost-sure)
 - [Autocorrelation](/D/acorr)
 - [Autocovariance](/D/acov)
+- [Bayesian credible interval](/D/cri)
 - [Bayesian credible set](/D/crs)
+- [Berkson error model in simple linear regression](/D/slr-bem)
+- [Borel sigma-algebra](/D/bor-alg)
 - [Chi-squared distribution](/D/chi2)
 - [Convergence in probability](/D/conv-prob)
 - [Covariance stationarity](/D/ts-stat)

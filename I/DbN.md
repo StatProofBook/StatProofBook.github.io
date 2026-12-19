@@ -273,3 +273,6 @@ title: "Definition by Number"
 | D264 | ma | [Moving average process](/D/ma) | kjpetrykowski | 2026-12-08 |
 | D265 | ar1 | [First-order autoregressive process](/D/ar1) | kjpetrykowski | 2026-12-12 |
 | D266 | rw | [Random walk without drift](/D/rw) | kjpetrykowski | 2026-12-17 |
+| D267 | slr-bem | [Berkson error model in simple linear regression](/D/slr-bem) | kjpetrykowski | 2026-12-19 |
+| D268 | bor-alg | [Borel sigma-algebra](/D/bor-alg) | kjpetrykowski | 2026-12-19 |
+| D269 | cri | [Bayesian credible interval](/D/cri) | kjpetrykowski | 2026-12-20 |
