@@ -63,6 +63,7 @@ Templates: **[Proof](/P/-temp-)** – *[Definition](/D/-temp-)*
 - **[Probability of exhaustive events](/P/prob-exh)** (1) 
 - **[Probability of exhaustive events](/P/prob-exh2)** (2) 
 ### Probability distributions
+- *[Total variation distance](/D/tv)*
 - *[Probability distribution](/D/dist)*
 - *[Joint distribution](/D/dist-joint)*
 - *[Marginal distribution](/D/dist-marg)*
@@ -273,16 +274,25 @@ Templates: **[Proof](/P/-temp-)** – *[Definition](/D/-temp-)*
 - **[Invariance under parameter transformation](/P/kl-inv)**
 - **[Relation to discrete entropy](/P/kl-ent)**
 - **[Relation to differential entropy](/P/kl-dent)**
+- **[Loss under grouping](/P/kl-coarse)**
+- **[Pinsker's inequality](/P/kl-pinsker)**
+- **[Optimal common approximation](/P/kl-js)**
+- **[Variational formula](/P/kl-tilt)**
 ## Estimation theory
 ### Basic concepts of estimation
+- *[Sufficiency and completeness](/D/stat-suff)*
 - *[Estimator](/D/est)*
 - *[Biased vs. unbiased](/D/est-bias)*
 - *[Loss function](/D/loss-fct)*
 - *[Risk function](/D/risk-fct)*
+- **[Basu's theorem](/P/stat-basu)**
 ### Point estimates
 - *[Mean squared error](/D/mse)*
 - **[Partition of the mean squared error into bias and variance](/P/mse-bnv)**
 - **[Finite-population correction for the variance of a sample mean](/P/meansamp-varcorr)**
+- **[Cramér-Rao inequality](/P/est-cr)**
+- **[Rao-Blackwell theorem](/P/est-rb)**
+- **[Lehmann-Scheffé theorem](/P/est-ls)**
 ### Interval estimates
 - *[Confidence interval](/D/ci)*
 - **[Construction of confidence intervals using Wilks' theorem](/P/ci-wilks)**
@@ -317,6 +327,11 @@ Templates: **[Proof](/P/-temp-)** – *[Definition](/D/-temp-)*
 - **[Distribution of p-value under null hypothesis](/P/pval-h0)**
 - *[Minimum detectable effect](/D/mde)*
 - *[Minimum required sample size](/D/mrss)*
+- **[Neyman-Pearson lemma](/P/test-np)**
+- **[Discrete and randomized p-values](/P/pval-discrete)**
+- **[Validity of a permutation test](/P/test-perm)**
+- **[Holm's procedure](/P/test-holm)**
+- **[Benjamini-Hochberg procedure](/P/test-bh)**
 ## Bayesian statistics
 ### Probabilistic modeling
 - *[Generative model](/D/gm)*
@@ -359,6 +374,7 @@ Templates: **[Proof](/P/-temp-)** – *[Definition](/D/-temp-)*
 - *[Gibbs sampling](/D/gs)*
 ## Machine learning
 ### Scoring rules
+- *[Spherical scoring rule](/D/sphsr)*
 - *[Scoring rule](/D/sr)*
 - *[Proper scoring rule](/D/psr)*
 - *[Strictly proper scoring rule](/D/spsr)*
@@ -366,11 +382,15 @@ Templates: **[Proof](/P/-temp-)** – *[Definition](/D/-temp-)*
 - **[Log probability is strictly proper scoring rule](/P/lpsr-spsr)**
 - *[Brier scoring rule](/D/bsr)*
 - **[Brier scoring rule is strictly proper scoring rule](/P/bsr-spsr)**
+- **[Reliability and resolution](/P/bsr-decomp)**
+- **[Strict propriety of the spherical score](/P/sphsr-spsr)**
+- **[Value of finer information](/P/psr-refine)**
 ### Cross-validation
 - **[Importance weights for cross-validation](/P/cv-iw)**
 - **[Leave-one-out predictive density](/P/cv-loo)**
 ### Bayes classification
 - **[Decision threshold under asymmetric error costs](/P/bc-thr)**
+- **[Minimum error and total variation](/P/bc-tv)**
 
 # Chapter II: Probability Distributions
 ## Univariate discrete distributions
