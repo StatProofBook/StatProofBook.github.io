@@ -572,6 +572,8 @@ Templates: **[Proof](/P/-temp-)** – *[Definition](/D/-temp-)*
 ### Pareto distribution
 - *[Definition](/D/pareto)*
 - **[Relationship to the exponential distribution](/P/pareto-exp)**
+### Dirac delta distribution
+- *[Definition](/D/dirac)*
 ## Multivariate continuous distributions
 ### Multivariate normal distribution
 - *[Definition](/D/mvn)*

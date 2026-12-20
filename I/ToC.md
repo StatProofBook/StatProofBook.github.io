@@ -712,6 +712,10 @@ title: "Table of Contents"
    3.14. Pareto distribution <br>
    &emsp;&ensp; 3.14.1. *[Definition](/D/pareto)* <br>
    &emsp;&ensp; 3.14.2. **[Relationship to the exponential distribution](/P/pareto-exp)** <br>
+   
+   <p id="Dirac delta distribution"></p>
+   3.15. Dirac delta distribution <br>
+   &emsp;&ensp; 3.15.1. *[Definition](/D/dirac)* <br>
 
 4. <p id="Multivariate continuous distributions">Multivariate continuous distributions</p>
    
