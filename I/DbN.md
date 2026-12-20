@@ -265,3 +265,14 @@ title: "Definition by Number"
 | D256 | probit | [Probit model](/D/probit) | 916daigo | 2026-12-12 |
 | D257 | mcmc | [Markov chain Monte Carlo](/D/mcmc) | aloctavodia | 2026-12-01 |
 | D258 | gs | [Gibbs sampling](/D/gs) | aloctavodia | 2026-12-01 |
+| D259 | ts | [Univariate time series](/D/ts) | kjpetrykowski | 2026-12-06 |
+| D260 | acov | [Autocovariance](/D/acov) | kjpetrykowski | 2026-12-06 |
+| D261 | ts-stat | [Covariance stationarity](/D/ts-stat) | kjpetrykowski | 2026-12-06 |
+| D262 | acorr | [Autocorrelation](/D/acorr) | kjpetrykowski | 2026-12-06 |
+| D263 | wn | [White noise](/D/wn) | kjpetrykowski | 2026-12-08 |
+| D264 | ma | [Moving average process](/D/ma) | kjpetrykowski | 2026-12-08 |
+| D265 | ar1 | [First-order autoregressive process](/D/ar1) | kjpetrykowski | 2026-12-12 |
+| D266 | rw | [Random walk without drift](/D/rw) | kjpetrykowski | 2026-12-17 |
+| D267 | slr-bem | [Berkson error model in simple linear regression](/D/slr-bem) | kjpetrykowski | 2026-12-19 |
+| D268 | bor-alg | [Borel sigma-algebra](/D/bor-alg) | kjpetrykowski | 2026-12-19 |
+| D269 | cri | [Bayesian credible interval](/D/cri) | kjpetrykowski | 2026-12-20 |

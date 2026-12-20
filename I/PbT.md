@@ -18,6 +18,9 @@ title: "Proof by Topic"
 - [Akaike information criterion for multiple linear regression](/P/mlr-aic)
 - [Application of Cochran's theorem to two-way analysis of variance](/P/anova2-cochran)
 - [Approximation of log family evidences based on log model evidences](/P/lfe-approx)
+- [Autocorrelation of a first-order moving average process](/P/ma1-acorr)
+- [Autocorrelation of a stationary first-order autoregressive process](/P/ar1-acorr)
+- [Autocovariance of a moving average process](/P/ma-acov)
 
 ### B
 
@@ -77,6 +80,8 @@ title: "Proof by Topic"
 - [Covariance matrix of the multinomial distribution](/P/mult-cov)
 - [Covariance matrix of the multivariate normal distribution](/P/mvn-cov)
 - [Covariance matrix of the sum of two random vectors](/P/covmat-sum)
+- [Covariance of a random walk without drift](/P/rw-cov)
+- [Covariance of a stationary first-order autoregressive process with future noise](/P/ar1-covnoise)
 - [Covariance of independent random variables](/P/cov-ind)
 - [Coverage of Bayesian credible sets when averaging over the prior distribution](/P/crs-priorpred)
 - [Cross-covariance matrices of the matrix-normal distribution](/P/matn-ccm)
@@ -172,7 +177,9 @@ title: "Proof by Topic"
 - [Expected log-determinant of a Wishart random matrix](/P/wish-logdetmean)
 - [Expected number of draws to collect every coupon type](/P/coupon-mean)
 - [Expected value of a finite-population order statistic](/P/mean-fpos)
+- [Expected value of a moving average process](/P/ma-mean)
 - [Expected value of a non-negative random variable](/P/mean-nnrvar)
+- [Expected value of a stationary first-order autoregressive process](/P/ar1-mean)
 - [Expected value of the trace of a matrix](/P/mean-tr)
 - [Expected value of x times ln(x) for a gamma distribution](/P/gam-xlogx)
 - [Exponential distribution is a special case of gamma distribution](/P/exp-gam)
@@ -597,6 +604,7 @@ title: "Proof by Topic"
 - [Statistical test for intercept parameter in simple linear regression model](/P/slr-tint)
 - [Statistical test for slope parameter in simple linear regression model](/P/slr-tslo)
 - [Sums of squares for simple linear regression](/P/slr-sss)
+- [Symmetry of the autocovariance of a covariance-stationary time series](/P/acov-symm)
 - [Symmetry of the covariance](/P/cov-symm)
 - [Symmetry of the covariance matrix](/P/covmat-symm)
 
@@ -633,6 +641,8 @@ title: "Proof by Topic"
 
 - [Value of the probability-generating function for argument one](/P/pgf-one)
 - [Value of the probability-generating function for argument zero](/P/pgf-zero)
+- [Variance of a moving average process](/P/ma-var)
+- [Variance of a stationary first-order autoregressive process](/P/ar1-var)
 - [Variance of constant is zero](/P/var-const)
 - [Variance of parameter estimates for simple linear regression](/P/slr-olsvar)
 - [Variance of the Bernoulli distribution](/P/bern-var)
@@ -647,6 +657,7 @@ title: "Proof by Topic"
 - [Variance of the log-normal distribution](/P/lognorm-var)
 - [Variance of the normal distribution](/P/norm-var)
 - [Variance of the Poisson distribution](/P/poiss-var)
+- [Variance of the sample mean of a covariance-stationary time series](/P/meansamp-varts)
 - [Variance of the sum of two random variables](/P/var-sum)
 - [Variance of the Wald distribution](/P/wald-var)
 - [Variational Bayesian estimation of random-effects Bayesian model selection using the mean-field approximation](/P/bmsrfx-vb)
@@ -654,6 +665,7 @@ title: "Proof by Topic"
 ### W
 
 - [Weak law of large numbers](/P/mean-wlln)
+- [Weak law of large numbers for a covariance-stationary time series](/P/ts-wlln)
 - [Weighted least squares for multiple linear regression](/P/mlr-wls)
 - [Weighted least squares for multiple linear regression](/P/mlr-wls2)
 - [Weighted least squares for simple linear regression](/P/slr-wls)

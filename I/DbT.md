@@ -9,13 +9,17 @@ title: "Definition by Topic"
 - [Akaike information criterion](/D/aic)
 - [Almost sure statements](/D/almost-sure)
 - [Alternative hypothesis](/D/h1)
+- [Autocorrelation](/D/acorr)
+- [Autocovariance](/D/acov)
 
 ### B
 
 - [Bayes factor](/D/bf)
+- [Bayesian credible interval](/D/cri)
 - [Bayesian credible set](/D/crs)
 - [Bayesian information criterion](/D/bic)
 - [Bayesian model averaging](/D/bma)
+- [Berkson error model in simple linear regression](/D/slr-bem)
 - [Bernoulli distribution](/D/bern)
 - [Beta distribution](/D/beta)
 - [Beta-binomial data](/D/betabin-data)
@@ -27,6 +31,7 @@ title: "Definition by Topic"
 - [Binomial observations](/D/bin-data)
 - [Bivariate normal distribution](/D/bvn)
 - [Bivariate normally distributed data](/D/bvn-data)
+- [Borel sigma-algebra](/D/bor-alg)
 - [Brier scoring rule](/D/bsr)
 
 ### C
@@ -54,6 +59,7 @@ title: "Definition by Topic"
 - [Corresponding forward model](/D/cfm)
 - [Covariance](/D/cov)
 - [Covariance matrix](/D/covmat)
+- [Covariance stationarity](/D/ts-stat)
 - [Critical value](/D/cval)
 - [Cross-covariance matrix](/D/covmat-cross)
 - [Cross-entropy](/D/ent-cross)
@@ -102,6 +108,7 @@ title: "Definition by Topic"
 - [F-distribution](/D/f)
 - [F-statistic](/D/fstat)
 - [Family evidence](/D/fe)
+- [First-order autoregressive process](/D/ar1)
 - [Flat, hard and soft prior distribution](/D/prior-flat)
 - [Full probability model](/D/fpm)
 - [Full width at half maximum](/D/fwhm)
@@ -182,6 +189,7 @@ title: "Definition by Topic"
 - [Model exceedance probability](/D/excprob)
 - [Moment](/D/mom)
 - [Moment-generating function](/D/mgf)
+- [Moving average process](/D/ma)
 - [Multinomial distribution](/D/mult)
 - [Multinomial observations](/D/mult-data)
 - [Multiple linear regression](/D/mlr)
@@ -248,6 +256,7 @@ title: "Definition by Topic"
 - [Random matrix](/D/rmat)
 - [Random variable](/D/rvar)
 - [Random vector](/D/rvec)
+- [Random walk without drift](/D/rw)
 - [Random-effects Bayesian model selection](/D/bmsrfx)
 - [Rate parameter](/D/para-rate)
 - [Raw moment](/D/mom-raw)
@@ -315,6 +324,7 @@ title: "Definition by Topic"
 - [Univariate and multivariate random variable](/D/rvar-uni)
 - [Univariate Gaussian](/D/ug)
 - [Univariate Gaussian with known variance](/D/ugkv)
+- [Univariate time series](/D/ts)
 - [Univariate von Mises](/D/vm-data)
 
 ### V
@@ -327,4 +337,5 @@ title: "Definition by Topic"
 ### W
 
 - [Wald distribution](/D/wald)
+- [White noise](/D/wn)
 - [Wishart distribution](/D/wish)

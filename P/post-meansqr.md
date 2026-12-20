@@ -49,7 +49,7 @@ $$
 The equality $r(\delta)=r(m)$ holds exactly when $\delta(X)=m(X)$ with probability one.
 
 
-**Proof:** First, check that $m(X)$ has a [finite second moment](/D/mom-cent). By the [law of total expectation](/P/mean-tot), the non-negative posterior second moment has average $\mathrm{E}(\theta^2)<\infty$, so it is finite with probability one. By the [variance-mean identity](/P/var-mean), we have
+**Proof:** First, check that $m(X)$ has a [finite second moment](/D/mom-raw). By the [law of total expectation](/P/mean-tot), the non-negative posterior second moment has average $\mathrm{E}(\theta^2)<\infty$, so it is finite with probability one. By the [variance-mean identity](/P/var-mean), we have
 
 $$ \label{eq:posterior-variance-bound}
 0\leq\mathrm{Var}(\theta\mid X)

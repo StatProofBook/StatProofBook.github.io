@@ -26,7 +26,7 @@ username: "kjpetrykowski"
 ---
 
 
-**Theorem:** Let $W$ be the assigned exposure, $U$ the difference between true and assigned exposure, and $\varepsilon$ the outcome [noise](/D/slr). Assume that $W,U,\varepsilon$ are mutually [independent](/D/ind) and have finite variances. Let the [errors](/D/slr) have [means](/D/means) and [variances](/D/var)
+**Theorem:** Let $W$ be the assigned exposure, $U$ the difference between true and assigned exposure, and $\varepsilon$ the outcome [noise](/D/slr). Assume that $W,U,\varepsilon$ are mutually [independent](/D/ind) and have finite variances. Let the [errors](/D/slr) have [means](/D/mean) and [variances](/D/var)
 
 $$ \label{eq:assumptions}
 \begin{gathered}

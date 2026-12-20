@@ -32,7 +32,7 @@ $$ \label{eq:risk}
 R(\theta,\delta) = \mathrm{E}_\theta[L(\delta(X),\theta)]
 $$
 
-where $\mathrm{E}_\theta$ averages over [samples](/D/samp) of $X$ with $\theta$ fixed. Let $\Pi$ be a [prior distribution](/D/prior) on $\Theta$ with [total probability one](/D/pdf). Suppose, the loss is also a random variable](/D/rvar) under the [joint distribution](/D/dist-joint) of $\theta$ and $X$. The Bayes risk is then defined as the average risk over the prior:
+where $\mathrm{E}_\theta$ averages over [samples](/D/samp) of $X$ with $\theta$ fixed. Let $\Pi$ be a [prior distribution](/D/prior) on $\Theta$ with [total probability one](/D/prob-ax). Suppose the loss is also a [random variable](/D/rvar) under the [joint distribution](/D/dist-joint) of $\theta$ and $X$. The Bayes risk is then defined as the average risk over the prior:
 
 $$ \label{eq:bayes-risk}
 r(\delta) = \int_\Theta R(\theta,\delta) \, \Pi(\mathrm{d}\theta) = \mathrm{E}[L(\delta(X),\theta)] \; .

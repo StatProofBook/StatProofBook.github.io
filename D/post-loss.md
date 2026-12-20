@@ -32,13 +32,13 @@ $$ \label{eq:post-loss}
 \rho(a \mid x) = \mathrm{E}[L(a,\theta) \mid X=x] \; .
 $$
 
-This [expectation](/D/mean) averages over $\theta$, with $a$ and $x$ fixed. For a [continuous parameter](/D/rvar-disc) with [posterior density](/D/post) $p(\theta \mid x)$, the posterior expected loss of $C(x)$ is
+This [expectation](/D/mean) averages over $\theta$, with $a$ and $x$ fixed. For a [continuous parameter](/D/rvar-disc) with [posterior density](/D/post) $p(\theta \mid x)$, the posterior expected loss of $a$ is
 
 $$ \label{eq:post-loss-int}
 \rho(a \mid x) = \int_\Theta L(a,\theta) p(\theta \mid x) \, \mathrm{d}\theta
 $$
 
-and for a [discrete parameter](/D/rvar-disc) with [posterior mass](/D/post) $p(\theta \mid x)$, the posterior expected loss of $C(x)$ is
+and for a [discrete parameter](/D/rvar-disc) with [posterior mass](/D/post) $p(\theta \mid x)$, the posterior expected loss of $a$ is
 
 $$ \label{eq:post-loss-sum}
 \rho(a \mid x) = \sum_{\theta \in \Theta} L(a,\theta) p(\theta \mid x) \; .

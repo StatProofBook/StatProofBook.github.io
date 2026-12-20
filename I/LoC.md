@@ -14,6 +14,7 @@ Templates: **[Proof](/P/-temp-)** – *[Definition](/D/-temp-)*
 - *[Event space](/D/eve-spc)*
 - *[Probability space](/D/prob-spc)*
 - *[Sigma-algebra](/D/sig-alg)*
+- *[Borel sigma-algebra](/D/bor-alg)*
 - *[Measurable function](/D/meas-fct)*
 - *[Indicator function](/D/ind-fct)*
 - *[almost surely](/D/almost-sure)*
@@ -287,6 +288,7 @@ Templates: **[Proof](/P/-temp-)** – *[Definition](/D/-temp-)*
 - *[Confidence interval](/D/ci)*
 - **[Construction of confidence intervals using Wilks' theorem](/P/ci-wilks)**
 - *[Bayesian credible set](/D/crs)*
+- *[Bayesian credible interval](/D/cri)*
 - **[Prior predictive calibration of Bayesian credible sets](/P/crs-priorpred)**
 ## Frequentist statistics
 ### Likelihood theory
@@ -732,6 +734,7 @@ Templates: **[Proof](/P/-temp-)** – *[Definition](/D/-temp-)*
 - **[Residual variance in terms of sample variance](/P/slr-resvar)**
 - **[Correlation coefficient in terms of slope estimate](/P/slr-corr)**
 - **[Coefficient of determination in terms of correlation coefficient](/P/slr-rsq)**
+- *[Berkson error model](/D/slr-bem)*
 - **[Conditional expectation and variance under Berkson error model](/P/slrbem-meanvar)**
 - **[Population least squares under the Berkson error model](/P/slrbem-popls)**
 - **[Least-squares regression line for orthogonal regression](/P/orthreg-ols)**
@@ -795,6 +798,27 @@ Templates: **[Proof](/P/-temp-)** – *[Definition](/D/-temp-)*
 - **[Tikhonov regularization](/P/ridge-tikreg)**
 ### Linear mixed model
 - *[Definition](/D/lmm)*
+### Time series models
+- *[Univariate time series](/D/ts)*
+- *[Autocovariance](/D/acov)*
+- *[Covariance stationarity](/D/ts-stat)*
+- *[Autocorrelation](/D/acorr)*
+- **[Symmetry of the autocovariance](/P/acov-symm)**
+- *[White noise](/D/wn)*
+- *[Moving average process](/D/ma)*
+- **[Expected value of an MA(q) process](/P/ma-mean)**
+- **[Variance of an MA(q) process](/P/ma-var)**
+- **[Autocovariance of an MA(q) process](/P/ma-acov)**
+- **[Autocorrelation of an MA(1) process](/P/ma1-acorr)**
+- *[First-order autoregressive process](/D/ar1)*
+- **[Expected value of a stationary AR(1) process](/P/ar1-mean)**
+- **[Covariance of past observations and current noise in an AR(1) process](/P/ar1-covnoise)**
+- **[Variance of a stationary AR(1) process](/P/ar1-var)**
+- **[Autocorrelation of a stationary AR(1) process](/P/ar1-acorr)**
+- *[Random walk without drift](/D/rw)*
+- **[Covariance of a random walk](/P/rw-cov)**
+- **[Variance of the sample mean of a stationary time series](/P/meansamp-varts)**
+- **[Weak law of large numbers](/P/ts-wlln)**
 ## Multivariate normal data
 ### Multivariate Gaussian
 - *[Bivariate normally distributed data](/D/bvn-data)*

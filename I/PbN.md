@@ -599,3 +599,15 @@ title: "Proof by Number"
 | P591 | vm-mode | [Mode of the von Mises distribution](/P/vm-mode) | fkaleo | 2026-11-30 |
 | P592 | mean-fpos | [Expected value of a finite-population order statistic](/P/mean-fpos) | ACR97 | 2026-11-30 |
 | P593 | arcsin-momraw | [Raw moments of the standard arcsine distribution](/P/arcsin-momraw) | saschascherpf-bot | 2026-12-01 |
+| P623 | acov-symm | [Symmetry of the autocovariance of a covariance-stationary time series](/P/acov-symm) | kjpetrykowski | 2026-12-06 |
+| P624 | ma-mean | [Expected value of a moving average process](/P/ma-mean) | kjpetrykowski | 2026-12-08 |
+| P625 | ma-var | [Variance of a moving average process](/P/ma-var) | kjpetrykowski | 2026-12-08 |
+| P626 | ma-acov | [Autocovariance of a moving average process](/P/ma-acov) | kjpetrykowski | 2026-12-08 |
+| P627 | ma1-acorr | [Autocorrelation of a first-order moving average process](/P/ma1-acorr) | kjpetrykowski | 2026-12-08 |
+| P628 | ar1-mean | [Expected value of a stationary first-order autoregressive process](/P/ar1-mean) | kjpetrykowski | 2026-12-12 |
+| P629 | ar1-covnoise | [Covariance of a stationary first-order autoregressive process with future noise](/P/ar1-covnoise) | kjpetrykowski | 2026-12-12 |
+| P630 | ar1-var | [Variance of a stationary first-order autoregressive process](/P/ar1-var) | kjpetrykowski | 2026-12-12 |
+| P631 | ar1-acorr | [Autocorrelation of a stationary first-order autoregressive process](/P/ar1-acorr) | kjpetrykowski | 2026-12-12 |
+| P632 | rw-cov | [Covariance of a random walk without drift](/P/rw-cov) | kjpetrykowski | 2026-12-17 |
+| P633 | meansamp-varts | [Variance of the sample mean of a covariance-stationary time series](/P/meansamp-varts) | kjpetrykowski | 2026-12-19 |
+| P634 | ts-wlln | [Weak law of large numbers for a covariance-stationary time series](/P/ts-wlln) | kjpetrykowski | 2026-12-20 |
