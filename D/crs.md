@@ -43,5 +43,5 @@ and for a [discrete parameter](/D/rvar-disc) with [posterior mass](/D/post) $p(\
 
 $$ \label{eq:crs-prob-disc}
   \mathrm{Pr}(\theta \in C(x) \mid X=x)
-= \sum_{x \in C(x)} p(\theta \mid x) \; .
+= \sum_{\theta \in C(x)} p(\theta \mid x) \; .
 $$

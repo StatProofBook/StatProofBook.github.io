@@ -46,7 +46,7 @@ $$ \label{eq:ecdf-momcons-bound}
 \end{split}
 $$
 
-Consequently, the empircal CDF $F\_n(x)$ [converges in probability](/D/conv-prob) to the true CDF $F(x)$ at each fixed $x$.
+Consequently, the empirical CDF $F\_n(x)$ [converges in probability](/D/conv-prob) to the true CDF $F(x)$ at each fixed $x$.
 
 
 **Proof:** Fix a threshold $x$ and write
@@ -88,7 +88,7 @@ $$ \label{eq:ecdf-momcons-variance}
 \end{split}
 $$
 
-If $F(x)=0$ or $F(x)=1$, each indicator equals $F(x)$ [with probability one](/D/almost-sure). Hence, $F\_n(x)=F(x)$ with probability one, and the error probability in \eqref{eq:ecdf-momcons-bound} is zero for every $\varepsilon>0$ when $n \to \infty$. This proves the bound and convergence in these cases.
+If $F(x)=0$ or $F(x)=1$, each indicator equals $F(x)$ [with probability one](/D/almost-sure). Hence, $F\_n(x)=F(x)$ with probability one, and the error probability in \eqref{eq:ecdf-momcons-bound} is zero for every $\varepsilon>0$ and every $n \geq 1$. This proves the bound and convergence in these cases.
 
 Otherwise, $0<F(x)<1$. In this case, the [standard deviation](/D/std) $\sigma\_n(x)=\sqrt{\mathrm{Var}[F\_n(x)]}$ is positive. For any $\varepsilon>0$, apply [Chebyshev's inequality](/P/cheb-ineq) with $k=\varepsilon/\sigma\_n(x)$, so that its threshold $k\sigma\_n(x)$ equals $\varepsilon$. Using the mean and variance just calculated gives
 

@@ -32,7 +32,7 @@ $$ \label{eq:almost-sure}
 p(E) = 1 \; .
 $$
 
-It may fail only on an event of [probability zero](/P/prob-emp). In particular, [random variables](/D/rvar) $X$ and $Y$ are equal almost surely, if
+The [complement](/P/prob-comp) of $E$ has probability $1-p(E)=0$. In particular, [random variables](/D/rvar) $X$ and $Y$ are equal almost surely, if
 
 $$ \label{eq:almost-sure-equality}
 \mathrm{Pr}(X = Y) = 1 \; .
