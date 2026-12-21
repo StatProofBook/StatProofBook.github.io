@@ -2,7 +2,9 @@
 layout: proof
 mathjax: true
 
-author: "OpenAI Codex for apolmig"
+author: "apolmig"
+affiliation: ""
+e_mail: ""
 date: 2026-11-30 10:04:00
 
 title: "Uniqueness of the moment-generating function"
@@ -25,15 +27,8 @@ sources:
     in: "Advanced Probability, University of Melbourne"
     pages: "section 2"
     url: "https://researchers.ms.unimelb.edu.au/~xgge%40unimelb/Files/Notes/The%20Mathematical%20Theory%20of%20Moment%20Generating%20Functions.pdf"
-  - authors: "C. C. Heyde"
-    year: 1963
-    title: "On a property of the lognormal distribution"
-    in: "Journal of the Royal Statistical Society, Series B"
-    pages: "vol. 25, no. 2, pp. 392-393"
-    doi: "10.1111/j.2517-6161.1963.tb00521.x"
-    url: "https://doi.org/10.1111/j.2517-6161.1963.tb00521.x"
 
-proof_id: "P601"
+proof_id: "P597"
 shortcut: "mgf-uniq"
 username: "apolmig"
 ---
@@ -49,36 +44,68 @@ $$ \label{eq:mgf-uniq-bound}
 \leq \int (e^{ax}+e^{-ax})\,\mathrm{d}\rho(x)<\infty .
 $$
 
-Define $F_\rho(z)=\int e^{zx}\,\mathrm{d}\rho(x)$ on the complex strip $\lvert\mathrm{Re}\,z\rvert\lt a$. On each smaller closed strip $\lvert\mathrm{Re}\,z\rvert\leq b\lt a$, the derivative of the integrand is bounded in absolute value by $\lvert x\rvert e^{b\lvert x\rvert}\leq C_b e^{a\lvert x\rvert}$. Here $C_b=1/[e(a-b)]$ is the maximum of $u e^{-(a-b)u}$ over $u\geq0$. By \eqref{eq:mgf-uniq-bound}, this bound permits complex differentiation under the integral. Thus $F_\rho$ is holomorphic (complex differentiable) throughout the strip. The two functions $F_\mu$ and $F_\lambda$ agree on the real interval $(-a,a)$. The identity theorem for holomorphic functions says that agreement on a set with an accumulation point inside a connected domain gives agreement on that entire domain. Here the real interval has zero as an accumulation point and the strip is connected. On the imaginary axis this gives equality of the [characteristic functions](/D/cf),
+Define $F_\rho(z)=\int e^{zx}\,\mathrm{d}\rho(x)$ for $\lvert\mathrm{Re}\,z\rvert\lt a$. Fix such a $z$ and choose $b$ with $\lvert\mathrm{Re}\,z\rvert\lt b\lt a$. For complex $h$ with $0\lt\lvert h\rvert\lt b-\lvert\mathrm{Re}\,z\rvert$, integrate the derivative of $s\mapsto e^{(z+sh)x}$ from $0$ to $1$. The difference quotient and its pointwise limit are
+
+$$ \label{eq:mgf-quotient}
+\frac{e^{(z+h)x}-e^{zx}}{h}
+=x\int_0^1 e^{(z+sh)x}\,\mathrm{d}s
+\longrightarrow xe^{zx}\qquad(h\to0).
+$$
+
+For $0\leq s\leq1$ we have $\lvert\mathrm{Re}(z+sh)\rvert\leq b$. Thus
+
+$$ \label{eq:mgf-domination}
+\begin{split}
+\left\lvert\frac{e^{(z+h)x}-e^{zx}}{h}\right\rvert
+&\leq \lvert x\rvert e^{b\lvert x\rvert}\\
+&= e^{a\lvert x\rvert}\lvert x\rvert e^{-(a-b)\lvert x\rvert}
+\leq\frac{e^{a\lvert x\rvert}}{e(a-b)} .
+\end{split}
+$$
+
+The last inequality follows by maximizing $u e^{-(a-b)u}$ over $u\geq0$. By $\eqref{eq:mgf-uniq-bound}$ the bound is integrable. Dominated convergence therefore gives
+
+$$ \label{eq:mgf-derivative}
+F_\rho^{\prime}(z)=\lim_{h\to0}\int\frac{e^{(z+h)x}-e^{zx}}{h}\,\mathrm{d}\rho(x)
+=\int xe^{zx}\,\mathrm{d}\rho(x).
+$$
+
+Thus both transforms are holomorphic on the connected strip. They agree on $(-a,a)$, a set with an accumulation point at zero. The identity theorem for holomorphic functions gives equality throughout the strip. In particular, on the imaginary axis the [characteristic functions](/D/cf) agree,
 
 $$ \label{eq:mgf-uniq-fourier}
-\int e^{itx}\,\mathrm{d}\mu(x)=\int e^{itx}\,\mathrm{d}\lambda(x)
+\varphi_\mu(t)=F_\mu(it)=F_\lambda(it)=\varphi_\lambda(t)
 \qquad (t\in\mathbb{R}).
 $$
 
-To recover the laws, smooth each one with the centered normal density $g_\sigma$ of variance $\sigma^2>0$. The Fourier integral for this density and Fubini's theorem give the following density for the smoothed law,
+To recover the laws, let $W$ have law $\rho$ and let $Z$ be an independent standard normal. For $\sigma>0$ the Gaussian Fourier formula is
+
+$$ \label{eq:mgf-kernel}
+g_\sigma(u)=\frac{1}{\sigma\sqrt{2\pi}}e^{-u^2/(2\sigma^2)}
+=\frac{1}{2\pi}\int_{\mathbb{R}}e^{-itu}e^{-\sigma^2t^2/2}\,\mathrm{d}t .
+$$
+
+Indeed, setting $v=\sigma t$ in the integral gives $1/(\sigma\sqrt{2\pi})$ times the standard normal characteristic function at $-u/\sigma$. Given $W=x$, the density of $W+\sigma Z$ is $g_\sigma(y-x)$. Averaging over $W$ and applying $\eqref{eq:mgf-kernel}$ gives the mixture density
 
 $$ \label{eq:mgf-uniq-smooth}
-\int g_\sigma(y-x)\,\mathrm{d}\rho(x)
-=\frac{1}{2\pi}\int_{\mathbb{R}} e^{-ity}e^{-\sigma^2t^2/2}
-  \left(\int e^{itx}\,\mathrm{d}\rho(x)\right)\mathrm{d}t .
+\begin{split}
+f_{\rho,\sigma}(y)
+&=\int g_\sigma(y-x)\,\mathrm{d}\rho(x)\\
+&=\frac{1}{2\pi}\int\left[\int_{\mathbb{R}} e^{-it(y-x)}e^{-\sigma^2t^2/2}\,\mathrm{d}t\right]\mathrm{d}\rho(x)\\
+&=\frac{1}{2\pi}\int_{\mathbb{R}}e^{-ity}e^{-\sigma^2t^2/2}
+\left[\int e^{itx}\,\mathrm{d}\rho(x)\right]\mathrm{d}t\\
+&=\frac{1}{2\pi}\int_{\mathbb{R}}e^{-ity}e^{-\sigma^2t^2/2}\varphi_\rho(t)\,\mathrm{d}t .
+\end{split}
 $$
 
-The integrals can be exchanged because $e^{-\sigma^2t^2/2}$ is integrable and $\rho$ is a probability measure. By \eqref{eq:mgf-uniq-fourier}, the two smoothed densities agree for every $\sigma>0$. Let $Z$ be standard normal and independent of $(X,Y)$. The variables $X+\sigma Z$ and $Y+\sigma Z$ have the two smoothed densities. Their probabilities of lying below a threshold $c$ therefore agree. At a continuity point $c$ of both distribution functions, neither variable $X$ nor $Y$ equals $c$ with positive probability. As $\sigma$ decreases to zero, the indicators of the smoothed variables lying below or at $c$ converge almost surely to the corresponding unsmoothed indicators. Bounded convergence gives
+Fubini's theorem applies because the integral of the absolute value before the factor $1/(2\pi)$ is $\int_{\mathbb{R}}e^{-\sigma^2t^2/2}\,\mathrm{d}t=\sqrt{2\pi}/\sigma$. By $\eqref{eq:mgf-uniq-fourier}$ the densities for $\mu$ and $\lambda$ coincide for every $\sigma>0$.
+
+Take $Z$ independent of $(X,Y)$. At a common continuity point $c$ of the two distribution functions, $X$ and $Y$ each equal $c$ with probability zero. The indicators of $X+\sigma Z\leq c$ and $Y+\sigma Z\leq c$ converge almost surely to the respective indicators for $X$ and $Y$. Bounded convergence yields
 
 $$ \label{eq:mgf-uniq-cdf}
-\Pr(X\leq c)=\lim_{\sigma\downarrow0}\Pr(X+\sigma Z\leq c)
-=\lim_{\sigma\downarrow0}\Pr(Y+\sigma Z\leq c)=\Pr(Y\leq c).
+\begin{split}
+\mathrm{Pr}(X\leq c)&=\lim_{\sigma\downarrow0}\mathrm{Pr}(X+\sigma Z\leq c)\\
+&=\lim_{\sigma\downarrow0}\mathrm{Pr}(Y+\sigma Z\leq c)=\mathrm{Pr}(Y\leq c).
+\end{split}
 $$
 
-A distribution function has at most countably many discontinuities. For any other threshold choose common continuity points decreasing to it. Right continuity then gives equality at every threshold, which proves the two laws agree.
-
-The finiteness hypothesis also explains why matching every integer moment alone can leave the law undetermined. For a standard normal $Z$, let $f$ be the density of $e^Z$. For $\lvert\varepsilon\rvert\lt 1$, set $f_\varepsilon(x)=f(x)[1+\varepsilon\sin(2\pi\log x)]$ on $x>0$. For every nonnegative integer $k$, the change in its $k$th moment is zero because
-
-$$ \label{eq:mgf-uniq-lognormal}
-\mathrm{E}[e^{kZ}\sin(2\pi Z)]
-=\mathrm{Im}\,e^{(k+2\pi i)^2/2}
-=e^{(k^2-4\pi^2)/2}\sin(2\pi k)=0 .
-$$
-
-The case $k=0$ establishes normalization. The densities differ for distinct $\varepsilon$, and each has infinite moment-generating function for $t>0$, since $f_\varepsilon\geq(1-\lvert\varepsilon\rvert)f$ and $\exp(t e^z-z^2/2)$ grows without bound as $z$ increases.
+Each distribution function has at most countably many discontinuities. For any other $c$ choose common continuity points decreasing to $c$. Right continuity gives equality there as well, so the two laws agree.

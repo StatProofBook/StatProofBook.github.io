@@ -2,7 +2,9 @@
 layout: proof
 mathjax: true
 
-author: "OpenAI Codex for apolmig"
+author: "apolmig"
+affiliation: ""
+e_mail: ""
 date: 2026-11-30 01:51:01
 
 title: "Prediction interval for a new response in simple linear regression"
@@ -13,61 +15,114 @@ theorem: "Prediction interval for a new response"
 
 sources:
   - authors: "Penn State Department of Statistics"
-    year: 2026
+    year: "????"
     title: "Prediction Interval for a New Response"
     in: "STAT 501, Regression Methods"
     pages: "Lesson 3.3, accessed 2026-11-30"
     url: "https://online.stat.psu.edu/stat501/Lesson03#prediction-interval-for-a-new-response"
 
-proof_id: "P585"
+proof_id: "P596"
 shortcut: "slr-predint"
 username: "apolmig"
 ---
 
 
-**Theorem:** Consider the [simple linear regression model](/D/slr) $Y_i=\beta_0+\beta_1x_i+\varepsilon_i$ at fixed predictor values $x_1,\ldots,x_n$. Assume $n\geq3$, $S_{xx}=\sum_{i=1}^n(x_i-\bar x)^2>0$, and independent errors with distribution $\mathcal N(0,\sigma^2)$, $\sigma^2>0$. At a prespecified $x_0$, let $Y_0=\beta_0+\beta_1x_0+\varepsilon_0$ be a new response with an independent error from the same distribution.
+**Theorem:** In [simple linear regression](/D/slr), let $y_i=\beta_0+\beta_1 x_i+\varepsilon_i$ for $i=1,\ldots,n$, with $n\geq3$, fixed predictors and independent errors $\varepsilon_i\sim\mathcal{N}(0,\sigma^2)$, $\sigma>0$. At a prespecified $x_0$, let $y_0=\beta_0+\beta_1 x_0+\varepsilon_0$, with $\varepsilon_0$ independent of the training errors and having the same law.
 
-Let $\hat y_0=\hat\beta_0+\hat\beta_1x_0$ be the [least-squares prediction](/P/slr-ols2), and let $s^2$ be the [residual sum of squares](/D/rss) divided by $n-2$. For $0<\alpha<1$, an interval with coverage $1-\alpha$ for $Y_0$ is
+As in the [interval for the mean response](/P/slr-meanci), write $s_x^2=\sum_{i=1}^{n}(x_i-\bar{x})^2>0$. Let $\hat{m}(x)=\hat{\beta}_0+\hat{\beta}_1x$ denote the [least-squares line](/P/slr-ols2) and put
+
+$$ \label{eq:pred-sigma}
+\hat{\sigma}^2=\frac{1}{n-2}\sum_{i=1}^{n}(y_i-\hat{m}(x_i))^2 .
+$$
+
+For $0\lt\alpha\lt1$, a prediction interval with coverage $1-\alpha$ for $y_0$ is
 
 $$ \label{eq:slr-predint}
-\hat y_0 \ \pm\ t_{n-2,\,1-\alpha/2}\,s
-\sqrt{1+\frac{1}{n}+\frac{(x_0-\bar x)^2}{S_{xx}}},
+\hat{m}(x_0)\ \pm\ t_{n-2,1-\alpha/2}\,\hat{\sigma}
+\sqrt{1+\frac{1}{n}+\frac{(x_0-\bar{x})^2}{s_x^2}},
 $$
 
-where $t_{\nu,p}$ is the $p$-quantile of [Student's $t$ distribution](/D/t) with $\nu$ degrees of freedom.
+where $t_{\nu,p}$ denotes the $p$-[quantile](/D/qf) of [Student's $t$ distribution](/D/t) with $\nu$ degrees of freedom.
 
-**Proof:** Put $z_i=x_i-\bar x$ and $z_0=x_0-\bar x$. The least-squares slope is $\sum_i z_iY_i/S_{xx}$ and the fitted line passes through $(\bar x,\bar Y)$. Thus $\hat y_0=\sum_i w_iY_i$, with
 
-$$ \label{eq:slr-predint-weights}
-w_i=\frac{1}{n}+\frac{z_0 z_i}{S_{xx}},
-\qquad
-h_0=\sum_i w_i^2=\frac{1}{n}+\frac{z_0^2}{S_{xx}}.
+**Proof:** Put $d_i=x_i-\bar{x}$, including $d_0=x_0-\bar{x}$. All sums below run over the training observations. Since $\sum_i d_i=0$, the slope is $\hat{\beta}_1=\sum_i d_i(y_i-\bar{y})/s_x^2=\sum_i d_i y_i/s_x^2$. Hence
+
+$$ \label{eq:pred-weights}
+\begin{split}
+\hat{m}(x_0)&=\bar{y}-\hat{\beta}_1\bar{x}+\hat{\beta}_1 x_0\\
+&=\frac{1}{n}\sum_i y_i+\frac{d_0}{s_x^2}\sum_i d_i y_i\\
+&=\sum_i w_i y_i,\qquad w_i=\frac1n+\frac{d_0 d_i}{s_x^2}.
+\end{split}
 $$
 
-The second equality follows by expanding the square and using $\sum_i z_i=0$ and $\sum_i z_i^2=S_{xx}$. These identities likewise give $\sum_i w_i=1$ and $\sum_i w_i x_i=x_0$. Consequently the model means cancel in the prediction error, leaving
+The weights reproduce both columns of the design. Indeed,
 
-$$ \label{eq:slr-predint-error}
-Y_0-\hat y_0=\varepsilon_0-\sum_i w_i\varepsilon_i
-\sim \mathcal N\!\left(0,\sigma^2(1+h_0)\right).
+$$ \label{eq:pred-design}
+\begin{split}
+\sum_i w_i&=1+\frac{d_0}{s_x^2}\sum_i d_i=1,\\
+\sum_i w_i x_i&=\bar{x}+\frac{d_0}{s_x^2}\sum_i d_i(d_i+\bar{x})
+=\bar{x}+\frac{d_0}{s_x^2}s_x^2=x_0,\\
+\sum_i w_i^2&=\frac{n}{n^2}+\frac{2d_0}{n s_x^2}\sum_i d_i+
+\frac{d_0^2}{(s_x^2)^2}\sum_i d_i^2
+=\frac1n+\frac{d_0^2}{s_x^2}.
+\end{split}
 $$
 
-The term $1$ comes from the variance of the independent new error $\varepsilon_0$.
+Write $E=y_0-\hat{m}(x_0)$. Substituting the model and using independence gives
 
-Let $H$ be the orthogonal projection onto the span of the constant vector and $z=(z_1,\ldots,z_n)^\top$. These two vectors are nonzero and orthogonal, so $H$ has rank two. The model mean belongs to this span. Subtracting the fitted values therefore leaves the residual vector $e=(I_n-H)\varepsilon$, where $\varepsilon=(\varepsilon_1,\ldots,\varepsilon_n)^\top$. Since $I_n-H$ is symmetric and idempotent, [Cochran's theorem](/P/snorm-cochran) applied to $H$ and $I_n-H$ gives
-
-$$ \label{eq:slr-predint-residual}
-\frac{(n-2)s^2}{\sigma^2}
-=\frac{e^\top e}{\sigma^2}
-=\frac{\varepsilon^\top(I_n-H)\varepsilon}{\sigma^2}
-\sim \chi^2(n-2).
+$$ \label{eq:pred-error}
+\begin{split}
+E&=\beta_0(1-\sum_i w_i)+\beta_1(x_0-\sum_i w_i x_i)
++\varepsilon_0-\sum_i w_i\varepsilon_i\\
+&=\varepsilon_0-\sum_i w_i\varepsilon_i,\\
+\mathrm{E}(E)&=0-\sum_i w_i\,0=0,\\
+\mathrm{Var}(E)&=\mathrm{Var}(\varepsilon_0)+\sum_i w_i^2\mathrm{Var}(\varepsilon_i)\\
+&=\sigma^2\left(1+\frac1n+\frac{d_0^2}{s_x^2}\right)=\sigma^2 c^2 ,
+\end{split}
 $$
 
-The weight vector $w$ belongs to the range of $H$ by \eqref{eq:slr-predint-weights}. Hence the cross-covariance of $e$ and $w^\top\varepsilon$ is $\sigma^2(I_n-H)w=0$. They are jointly Gaussian and thus independent. The fresh error is independent of the full training sample, so the numerator in \eqref{eq:slr-predint-error} is independent of $s^2$.
+where $c>0$. The extra $1$ in $c^2$ comes from the new observation's own error.
 
-Dividing its standardized normal variable by the square root of the independent chi-squared variable in \eqref{eq:slr-predint-residual} divided by $n-2$ yields
+Let $d$, $w$, $y$ and $\varepsilon$ collect the corresponding training values as column vectors. The vectors $1_n$ and $d$ are nonzero and orthogonal, so the fitted and residual projections are
 
-$$ \label{eq:slr-predint-pivot}
-\frac{Y_0-\hat y_0}{s\sqrt{1+h_0}}\sim t(n-2).
+$$ \label{eq:pred-projection}
+H=\frac{1_n1_n^\mathrm{T}}{n}+\frac{dd^\mathrm{T}}{s_x^2},
+\qquad R=I_n-H,\qquad
+\mathrm{rank}(H)=2,\quad \mathrm{rank}(R)=n-2 .
 $$
 
-The central $1-\alpha$ probability of this symmetric distribution lies between $-t_{n-2,\,1-\alpha/2}$ and $t_{n-2,\,1-\alpha/2}$. Solving these two inequalities for $Y_0$ gives \eqref{eq:slr-predint}.
+Both projections are symmetric and idempotent. Since $R1_n=Rd=0$, the residual vector is $Ry=R\varepsilon$. The two projections sum to $I_n$ and their ranks sum to $n$. Thus Cochran's theorem, or the [residual sum of squares result](/P/mlr-rssdist) with identity weights, yields
+
+$$ \label{eq:pred-chi}
+V=\frac{(n-2)\hat{\sigma}^2}{\sigma^2}
+=\frac{\varepsilon^\mathrm{T}R\varepsilon}{\sigma^2}\sim\chi^2_{n-2}.
+$$
+
+Since $w$ is a linear combination of $1_n$ and $d$,
+
+$$ \label{eq:pred-cov}
+\begin{split}
+\mathrm{Cov}(R\varepsilon,E)
+&=R\,\mathrm{Cov}(\varepsilon,\varepsilon_0)
+-R\,\mathrm{Cov}(\varepsilon,\varepsilon)w\\
+&=0-\sigma^2 Rw=0.
+\end{split}
+$$
+
+The pair $(R\varepsilon,E)$ is jointly Gaussian as a linear transformation of all the errors. Its zero cross-covariance gives independence. In particular $Z=E/(\sigma c)\sim\mathcal{N}(0,1)$ is independent of $V$, a function of $R\varepsilon$. The pivot is therefore
+
+$$ \label{eq:pred-t}
+T=\frac{Z}{\sqrt{V/(n-2)}}=\frac{y_0-\hat{m}(x_0)}{\hat{\sigma}c}\sim t_{n-2}.
+$$
+
+Put $t=t_{n-2,1-\alpha/2}$. Symmetry gives $\mathrm{Pr}(-t\leq T\leq t)=1-\alpha$. Since $\hat{\sigma}c>0$ almost surely,
+
+$$ \label{eq:pred-interval}
+\begin{split}
+-t\leq T\leq t
+&\iff -t\hat{\sigma}c\leq y_0-\hat{m}(x_0)\leq t\hat{\sigma}c\\
+&\iff \hat{m}(x_0)-t\hat{\sigma}c\leq y_0\leq\hat{m}(x_0)+t\hat{\sigma}c .
+\end{split}
+$$
+
+This gives the stated coverage over the training and new responses at the fixed predictor values.
