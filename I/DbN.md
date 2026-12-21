@@ -265,3 +265,4 @@ title: "Definition by Number"
 | D256 | probit | [Probit model](/D/probit) | 916daigo | 2026-12-12 |
 | D257 | mcmc | [Markov chain Monte Carlo](/D/mcmc) | aloctavodia | 2026-12-01 |
 | D258 | gs | [Gibbs sampling](/D/gs) | aloctavodia | 2026-12-01 |
+| D259 | dirac | [Dirac delta distribution](/D/dirac) | aloctavodia | 2026-12-20 |

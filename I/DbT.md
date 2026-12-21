@@ -71,6 +71,7 @@ title: "Definition by Topic"
 - [Deviance information criterion](/D/dic)
 - [Differential cross-entropy](/D/dent-cross)
 - [Differential entropy](/D/dent)
+- [Dirac delta distribution](/D/dirac)
 - [Dirichlet distribution](/D/dir)
 - [Dirichlet-distributed data](/D/dir-data)
 - [Discrete and continuous random variable](/D/rvar-disc)
