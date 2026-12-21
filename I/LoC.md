@@ -9,13 +9,19 @@ Templates: **[Proof](/P/-temp-)** – *[Definition](/D/-temp-)*
 
 # Chapter I: General Theorems
 ## Probability theory
-### Random experiments
-- *[Random experiment](/D/rexp)*
+### Measure theory
 - *[Sample space](/D/samp-spc)*
 - *[Event space](/D/eve-spc)*
 - *[Probability space](/D/prob-spc)*
+- *[Sigma-algebra](/D/sig-alg)*
+- *[Measurable function](/D/meas-fct)*
+- *[Indicator function](/D/ind-fct)*
+- *[almost surely](/D/almost-sure)*
+### Random experiments
+- *[Random experiment](/D/rexp)*
 - *[Measured data](/D/data)*
 - *[Statistical sample](/D/samp)*
+- *[Simple random sampling](/D/samp-srs)*
 - *[Sample size](/D/samp-size)*
 - *[Sample statistic](/D/stat)*
 - *[Descriptive vs. inferential](/D/stat-desc)*
@@ -41,6 +47,7 @@ Templates: **[Proof](/P/-temp-)** – *[Definition](/D/-temp-)*
 - **[Probability under independence](/P/prob-ind)**
 - *[Mutual exclusivity](/D/exc)*
 - **[Probability under exclusivity](/P/prob-exc)**
+- *[Convergence in probability](/D/conv-prob)*
 ### Probability axioms
 - *[Axioms of probability](/D/prob-ax)*
 - **[Monotonicity of probability](/P/prob-mon)** (1) 
@@ -96,6 +103,7 @@ Templates: **[Proof](/P/-temp-)** – *[Definition](/D/-temp-)*
 - **[Inverse transformation method](/P/cdf-itm)**
 - **[Distributional transformation](/P/cdf-dt)**
 - *[Joint cumulative distribution function](/D/cdf-joint)*
+- *[Empirical cumulative distribution function](/D/ecdf)*
 - **[Moments and point-wise consistency of the empirical CDF](/P/ecdf-mompwc)**
 ### Moment-generating function
 - *[Definition](/D/mgf)*
@@ -114,6 +122,9 @@ Templates: **[Proof](/P/-temp-)** – *[Definition](/D/-temp-)*
 - *[Characteristic function](/D/cf)*
 - **[Characteristic function of arbitrary function](/P/cf-fct)**
 - *[Cumulant-generating function](/D/cgf)*
+- **[Law of total cumulance](/P/cum-tot)**
+### Central limit theorems
+- **[Classical central limit theorem](/P/clt-iid)**
 ### Expected value
 - *[Definition](/D/mean)*
 - **[Non-negative random variable](/P/mean-nnrvar)**
@@ -129,6 +140,7 @@ Templates: **[Proof](/P/-temp-)** – *[Definition](/D/-temp-)*
 - **[Chebyshev's inequality](/P/cheb-ineq)**
 - **[Weak law of large numbers](/P/mean-wlln)**
 - **[Expected value minimizes squared error](/P/mean-mse)**
+- **[Finite-population order statistic](/P/mean-fpos)**
 - *[Sample mean](/D/mean-samp)*
 - **[Linearity of the sample mean](/P/meansamp-lin)**
 - *[Circular expected value](/D/mean-circ)*
@@ -189,6 +201,7 @@ Templates: **[Proof](/P/-temp-)** – *[Definition](/D/-temp-)*
 - *[Sample correlation coefficient](/D/corr-samp)*
 - **[Relationship to standard scores](/P/corrsamp-z)**
 - **[Invariance of the sample correlation](/P/corrsamp-inv)**
+- **[Fisher transformation](/P/corrsamp-fisher)**
 - *[Conditional correlation](/D/corr-cond)*
 - *[Partial correlation](/D/corr-part)*
 - *[Correlation matrix](/D/corrmat)*
@@ -264,6 +277,8 @@ Templates: **[Proof](/P/-temp-)** – *[Definition](/D/-temp-)*
 ### Basic concepts of estimation
 - *[Estimator](/D/est)*
 - *[Biased vs. unbiased](/D/est-bias)*
+- *[Loss function](/D/loss-fct)*
+- *[Risk function](/D/risk-fct)*
 ### Point estimates
 - *[Mean squared error](/D/mse)*
 - **[Partition of the mean squared error into bias and variance](/P/mse-bnv)**
@@ -271,6 +286,7 @@ Templates: **[Proof](/P/-temp-)** – *[Definition](/D/-temp-)*
 ### Interval estimates
 - *[Confidence interval](/D/ci)*
 - **[Construction of confidence intervals using Wilks' theorem](/P/ci-wilks)**
+- *[Bayesian credible set](/D/crs)*
 - **[Prior predictive calibration of Bayesian credible sets](/P/crs-priorpred)**
 ## Frequentist statistics
 ### Likelihood theory
@@ -313,10 +329,11 @@ Templates: **[Proof](/P/-temp-)** – *[Definition](/D/-temp-)*
 - **[Joint likelihood is product of likelihood and prior](/P/jl-lfnprior)**
 - *[Posterior distribution](/D/post)*
 - **[Posterior density is proportional to joint likelihood](/P/post-jl)**
-- **[Posterior mean is optimal under squared error loss](/P/post-meansqr)**
 - **[Combined posterior distribution from independent data](/P/post-indcond)**
 - *[Posterior predictive distribution](/D/post-pred)*
 - **[Posterior predictive distribution is marginal of joint likelihood](/P/postpred-jl)**
+- *[Posterior expected loss](/D/post-loss)*
+- **[Posterior mean is optimal under squared error loss](/P/post-meansqr)**
 - *[Maximum-a-posteriori estimation](/D/map)*
 - *[Marginal likelihood](/D/ml)*
 - **[Marginal likelihood is integral of joint likelihood](/P/ml-jl)**
@@ -337,6 +354,9 @@ Templates: **[Proof](/P/-temp-)** – *[Definition](/D/-temp-)*
 - *[Variational Bayes](/D/vb)*
 - **[Decomposition of the free energy](/P/fren-dec)**
 - **[Free energy is lower bound on log model evidence](/P/fren-lme)**
+### Markov chains
+- *[Markov chain Monte Carlo](/D/mcmc)*
+- *[Gibbs sampling](/D/gs)*
 ## Machine learning
 ### Scoring rules
 - *[Scoring rule](/D/sr)*
@@ -382,9 +402,10 @@ Templates: **[Proof](/P/-temp-)** – *[Definition](/D/-temp-)*
 - **[Range of variance](/P/bin-varrange)**
 - **[Variance inequality for independent binomial sums](/P/bin-varsum)**
 - **[Shannon entropy](/P/bin-ent)**
-- **[Approximate Shannon entropy](/P/bin-ent-approx)**
+- **[Approximate Shannon entropy](/P/bin-entapprox)**
 - **[Kullback-Leibler divergence](/P/bin-kl)**
 - **[Conditional binomial](/P/bin-margcond)**
+- **[Normal approximation](/P/bin-norm)**
 ### Beta-binomial distribution
 - *[Definition](/D/betabin)*
 - **[Probability mass function](/P/betabin-pmf)**
@@ -460,6 +481,7 @@ Templates: **[Proof](/P/-temp-)** – *[Definition](/D/-temp-)*
 - *[Non-standardized t-distribution](/D/nst)*
 - **[Relationship to non-standardized t-distribution](/P/nst-t)**
 - **[Probability density function](/P/t-pdf)**
+- **[Differential entropy](/P/t-dent)**
 ### Gamma distribution
 - *[Definition](/D/gam)*
 - **[Special case of Wishart distribution](/P/gam-wish)**
@@ -525,6 +547,7 @@ Templates: **[Proof](/P/-temp-)** – *[Definition](/D/-temp-)*
 - **[Variance](/P/beta-var)**
 ### Arcsine distribution
 - **[Cumulative distribution function](/P/arcsin-cdf)**
+- **[Raw moments](/P/arcsin-momraw)**
 - **[Differential entropy](/P/arcsin-dent)**
 ### Wald distribution
 - *[Definition](/D/wald)*
@@ -546,7 +569,11 @@ Templates: **[Proof](/P/-temp-)** – *[Definition](/D/-temp-)*
 - *[Definition](/D/vm)*
 - **[Relationship to bivariate normal distribution](/P/vm-bvn)**
 - **[Probability density function](/P/vm-pdf)**
+- **[Mode](/P/vm-mode)**
 - **[Full width at half maximum](/P/vm-fwhm)**
+### Pareto distribution
+- *[Definition](/D/pareto)*
+- **[Relationship to the exponential distribution](/P/pareto-exp)**
 ## Multivariate continuous distributions
 ### Multivariate normal distribution
 - *[Definition](/D/mvn)*
@@ -581,10 +608,10 @@ Templates: **[Proof](/P/-temp-)** – *[Definition](/D/-temp-)*
 - **[Linear combination](/P/bvn-lincomb)**
 ### Multivariate t-distribution
 - *[Definition](/D/mvt)*
-- **[Probability density function](/P/mvt-pdf)**
-- **[Linear transformation](/P/mvt-ltt)**
-- **[Mean and covariance](/P/mvt-cov)**
 - **[Relationship to F-distribution](/P/mvt-f)**
+- **[Probability density function](/P/mvt-pdf)**
+- **[Mean and covariance](/P/mvt-cov)**
+- **[Linear transformation](/P/mvt-ltt)**
 - **[Marginal distributions](/P/mvt-marg)**
 ### Normal-gamma distribution
 - *[Definition](/D/ng)*
@@ -691,6 +718,7 @@ Templates: **[Proof](/P/-temp-)** – *[Definition](/D/-temp-)*
 - *[Regression line](/D/regline)*
 - **[Regression line includes center of mass](/P/slr-comp)**
 - **[Projection of data point to regression line](/P/slr-proj)**
+- **[Confidence interval for mean response](/P/slr-meanci)**
 - **[Sums of squares](/P/slr-sss)**
 - **[Partition of sums of squares](/P/slr-pss)**
 - **[Transformation matrices](/P/slr-mat)**
@@ -707,6 +735,8 @@ Templates: **[Proof](/P/-temp-)** – *[Definition](/D/-temp-)*
 - **[Correlation coefficient in terms of slope estimate](/P/slr-corr)**
 - **[Coefficient of determination in terms of correlation coefficient](/P/slr-rsq)**
 - **[Conditional expectation and variance under Berkson error model](/P/slrbem-meanvar)**
+- **[Population least squares under the Berkson error model](/P/slrbem-popls)**
+- **[Least-squares regression line for orthogonal regression](/P/orthreg-ols)**
 ### Multiple linear regression
 - *[Definition](/D/mlr)*
 - **[Special case of general linear model](/P/mlr-glm)**
@@ -728,6 +758,8 @@ Templates: **[Proof](/P/-temp-)** – *[Definition](/D/-temp-)*
 - **[Distribution of OLS estimates, signal and residuals](/P/mlr-olsdist)**
 - **[Distribution of WLS estimates, signal and residuals](/P/mlr-wlsdist)**
 - **[Distribution of residual sum of squares](/P/mlr-rssdist)**
+- **[Best linear unbiased estimator](/P/mlr-blue)**
+- **[Frisch-Waugh-Lovell theorem](/P/mlr-fwl)**
 - **[Weighted least squares](/P/mlr-wls)** (1) 
 - **[Weighted least squares](/P/mlr-wls2)** (2) 
 - **[Maximum likelihood estimation](/P/mlr-mle)**
@@ -744,8 +776,6 @@ Templates: **[Proof](/P/-temp-)** – *[Definition](/D/-temp-)*
 - **[Akaike information criterion](/P/mlr-aic)**
 - **[Bayesian information criterion](/P/mlr-bic)**
 - **[Corrected Akaike information criterion](/P/mlr-aicc)**
-### Linear mixed model
-- *[Definition](/D/lmm)*
 ### Bayesian linear regression
 - **[Conjugate prior distribution](/P/blr-prior)**
 - **[Posterior distribution](/P/blr-post)**
@@ -763,6 +793,10 @@ Templates: **[Proof](/P/-temp-)** – *[Definition](/D/-temp-)*
 - **[Posterior distribution](/P/blrkc-post)**
 - **[Log model evidence](/P/blrkc-lme)**
 - **[Accuracy and complexity](/P/blrkc-anc)**
+### Ridge regression
+- **[Tikhonov regularization](/P/ridge-tikreg)**
+### Linear mixed model
+- *[Definition](/D/lmm)*
 ## Multivariate normal data
 ### Multivariate Gaussian
 - *[Bivariate normally distributed data](/D/bvn-data)*
@@ -800,6 +834,7 @@ Templates: **[Proof](/P/-temp-)** – *[Definition](/D/-temp-)*
 - **[Binomial test](/P/bin-test)**
 - **[Maximum likelihood estimation](/P/bin-mle)**
 - **[Maximum likelihood estimation (n)](/P/bin-mlen)**
+- **[Exact confidence interval](/P/bin-ci)**
 - **[Maximum log-likelihood](/P/bin-mll)**
 - **[Maximum-a-posteriori estimation](/P/bin-map)**
 - **[Conjugate prior distribution](/P/bin-prior)**
@@ -848,10 +883,15 @@ Templates: **[Proof](/P/-temp-)** – *[Definition](/D/-temp-)*
 - **[Posterior distribution](/P/poissexp-post)**
 - **[Posterior predictive distribution](/P/poissexp-postpred)**
 - **[Log model evidence](/P/poissexp-lme)**
+- **[Conditional allocation given total](/P/poissexp-condtot)**
+### Other data sets
+- **[Birthday problem](/P/bday-prob)**
+- **[Coupon collector's problem](/P/coupon-mean)**
 ## Frequency data
 ### Beta-distributed data
 - *[Definition](/D/beta-data)*
 - **[Method of moments](/P/beta-mome)**
+- **[Maximum likelihood estimation](/P/beta-mle)**
 ### Dirichlet-distributed data
 - *[Definition](/D/dir-data)*
 - **[Maximum likelihood estimation](/P/dir-mle)**
@@ -867,6 +907,9 @@ Templates: **[Proof](/P/-temp-)** – *[Definition](/D/-temp-)*
 - *[Definition](/D/logreg)*
 - **[Probability and log-odds](/P/logreg-pnlo)**
 - **[Log-odds and probability](/P/logreg-lonp)**
+### Probit model
+- *[Definition](/D/probit)*
+- **[Maximum likelihood estimation](/P/probit-mle)**
 
 # Chapter IV: Model Selection
 ## Goodness-of-fit measures
