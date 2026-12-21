@@ -2,7 +2,9 @@
 layout: definition
 mathjax: true
 
-author: "OpenAI Codex for apolmig"
+author: "apolmig"
+affiliation: ""
+e_mail: ""
 date: 2026-11-30 10:07:00
 
 title: "Mean-field approximation"
@@ -20,7 +22,7 @@ sources:
     doi: "10.1080/01621459.2017.1285773"
     url: "https://arxiv.org/abs/1601.00670"
 
-def_id: "D256"
+def_id: "D260"
 shortcut: "mfa"
 username: "apolmig"
 ---

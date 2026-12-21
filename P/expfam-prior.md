@@ -2,7 +2,9 @@
 layout: proof
 mathjax: true
 
-author: "OpenAI Codex for apolmig"
+author: "apolmig"
+affiliation: ""
+e_mail: ""
 date: 2026-11-30 02:10:23
 
 title: "Existence of a proper conjugate prior for an exponential family"
@@ -20,56 +22,105 @@ sources:
     doi: "10.1214/aos/1176344611"
     url: "https://www.cs.columbia.edu/~blei/fogm/2020F/readings/DiaconisYlvisaker1979.pdf"
 
-proof_id: "P586"
+proof_id: "P598"
 shortcut: "expfam-prior"
 username: "apolmig"
 ---
 
 
-**Theorem:** Let the density of an observation $X$ with respect to a fixed measure be
-
-$$ \label{eq:expfam-model}
-f_\eta(x)=h(x)\exp\!\bigl(\eta^\top T(x)-A(\eta)\bigr),
-$$
-
-where the normalizing function $A$ is finite on the nonempty open natural parameter space $\Theta\subseteq\mathbb R^d$. Let $C$ be the closed convex hull of the support of $T(X)$. Assume that $C$ has nonempty interior. For any $m$ in this interior and any $\nu>0$, there exists a proper [prior density](/D/prior) on $\Theta$, with respect to Lebesgue measure, of the form
+**Theorem:** Consider a [canonical exponential family](/D/expfam) with density $f_\eta(x)=h(x)\exp[\eta^\mathrm{T}T(x)-A(\eta)]$ relative to $\lambda$, and nonempty open natural parameter space $\Theta\subseteq\mathbb{R}^d$. Let $C$ be the closed convex hull of the support of $T(X)$ and suppose it has nonempty interior. For $m\in\mathrm{int}(C)$ and $\nu>0$, define the following kernel, normalizer and [prior density](/D/prior) on $\Theta$.
 
 $$ \label{eq:expfam-prior}
-\pi(\eta\mid \nu,m)
-=\frac{\exp\!\bigl(\nu(\eta^\top m-A(\eta))\bigr)}{Z(\nu,m)}.
+\begin{split}
+K(\eta;\nu,m)&=\exp[\nu(\eta^\mathrm{T}m-A(\eta))],\\
+Z(\nu,m)&=\int_\Theta K(\eta;\nu,m)\,\mathrm{d}\eta,\qquad
+\pi(\eta\mid\nu,m)=\frac{K(\eta;\nu,m)}{Z(\nu,m)}.
+\end{split}
 $$
 
-This family is [conjugate](/D/prior-conj). After $n$ independent observations with statistics $t_i=T(x_i)$ in $C$, the updated parameters are
+Then $0\lt Z(\nu,m)\lt\infty$, so the prior is proper with respect to Lebesgue measure. This family is [conjugate](/D/prior-conj). For independent observations $x_1,\ldots,x_n$ from the model with $0\lt h(x_i)\lt\infty$ and $t_i=T(x_i)\in C$, the posterior parameters are
 
 $$ \label{eq:expfam-update}
-\nu_n=\nu+n,\qquad m_n=\frac{\nu m+\sum_{i=1}^n t_i}{\nu+n}.
+\nu_n=\nu+n,\qquad m_n=\frac{\nu m+\sum_{i=1}^{n}t_i}{\nu+n}.
 $$
 
-**Proof:** First we show that the normalizing integral $Z(\nu,m)$ is finite. Fix $\eta_0\in\Theta$ and write $P_0$ for the law in \eqref{eq:expfam-model} at $\eta_0$. All the densities are positive wherever $h$ is positive, so the support used to define $C$ is the same at every parameter. Put $v=\eta-\eta_0$. Taking the ratio of the normalizing integrals in \eqref{eq:expfam-model} gives
+
+**Proof:** Fix $\eta_0\in\Theta$, write $\mathrm{E}^{(0)}$ for expectation under $f_{\eta_0}$ and set $v=\eta-\eta_0$. The normalizers of the sampling densities give
 
 $$ \label{eq:expfam-tilt}
-\exp\!\bigl(A(\eta)-A(\eta_0)-v^\top m\bigr)
-=\mathrm{E}_{0}\!\left[\exp\!\bigl(v^\top(T(X)-m)\bigr)\right].
+\begin{split}
+\exp[A(\eta)-A(\eta_0)]
+&=\frac{\int h(x)\exp[\eta^\mathrm{T}T(x)]\,\mathrm{d}\lambda(x)}
+{\int h(x)\exp[\eta_0^\mathrm{T}T(x)]\,\mathrm{d}\lambda(x)}\\
+&=\int \exp[v^\mathrm{T}T(x)]h(x)
+\exp[\eta_0^\mathrm{T}T(x)-A(\eta_0)]\,\mathrm{d}\lambda(x)\\
+&=\mathrm{E}^{(0)}\left[\exp[v^\mathrm{T}T(X)]\right].
+\end{split}
 $$
 
-Because $m$ is interior, $C$ contains a ball of radius $2r>0$ about $m$. In every unit direction $u$, some point $t$ of the support has $u^\top(t-m)>r$. Otherwise the entire closed convex hull would lie in the half-space $u^\top(t-m)\le r$, which cannot contain that ball.
+Multiplying by $\exp[-v^\mathrm{T}m]$ centers the statistic at $m$. We need a lower bound on this centered expectation that holds in every direction.
 
-Continuity gives a neighborhood of $u$ on the unit sphere and a neighborhood of $t$ on which the projection still exceeds $r/2$ for every such pair. The latter neighborhood has positive $P_0$-probability for $T(X)$ because $t$ is a support point. The unit sphere is compact, so finitely many of the direction neighborhoods cover it. Let $p>0$ be the smallest of the corresponding probabilities. For each $v\ne0$, take the neighborhood containing $v/\lVert v\rVert$. The expectation in \eqref{eq:expfam-tilt} is at least $p\exp(r\lVert v\rVert/2)$. Thus
+Choose $r>0$ with the closed ball of radius $2r$ around $m$ in $C$. For every unit vector $u$, some support point $t$ satisfies $u^\mathrm{T}(t-m)>r$. Otherwise the closed half-space defined by $u^\mathrm{T}(t-m)\leq r$ would contain $C$, yet exclude $m+2ru$.
+
+By continuity, there are neighborhoods $U$ of $u$ on the unit sphere and $B$ of $t$ such that $w^\mathrm{T}(s-m)>r/2$ whenever $w\in U$ and $s\in B$. By the definition of support, $\mathrm{Pr}^{(0)}(T(X)\in B)>0$. Compactness gives a finite cover $U_1,\ldots,U_l$ of the sphere. Let $p>0$ be the smallest of the probabilities for their corresponding sets $B_j$.
+
+For $v\neq0$, choose $j$ with $v/\lVert v\rVert\in U_j$. Restricting the expectation to $T(X)\in B_j$ gives
+
+$$ \label{eq:expfam-direction}
+\begin{split}
+\exp[A(\eta)-A(\eta_0)-v^\mathrm{T}m]
+&=\mathrm{E}^{(0)}\left[\exp[v^\mathrm{T}(T(X)-m)]\right]\\
+&\geq\mathrm{Pr}^{(0)}(T(X)\in B_j)\exp[r\lVert v\rVert/2]\\
+&\geq p\exp[r\lVert v\rVert/2].
+\end{split}
+$$
+
+At $v=0$ the same bound follows from $p\leq1$. Raising both sides to the power $-\nu$ reverses the inequality. With $c=\nu r/2$ and $K_0=K(\eta_0;\nu,m)$,
 
 $$ \label{eq:expfam-bound}
-\exp\!\bigl(\nu(\eta^\top m-A(\eta))\bigr)
-\le p^{-\nu}\exp\!\bigl(\nu(\eta_0^\top m-A(\eta_0))\bigr)
-    \exp\!\bigl(-\nu r\lVert\eta-\eta_0\rVert/2\bigr).
+\begin{split}
+K(\eta;\nu,m)/K_0
+&=\exp[-\nu(A(\eta)-A(\eta_0)-v^\mathrm{T}m)]\\
+&\leq p^{-\nu}\exp[-c\lVert v\rVert]\\
+&\leq p^{-\nu}\prod_{j=1}^{d}\exp[-c\lvert v_j\rvert/\sqrt{d}].
+\end{split}
 $$
 
-The bound also holds at $v=0$ because $p\le1$. Its radial exponential is integrable on $\mathbb R^d$, so its integral over $\Theta$ is finite. The kernel on the left is strictly positive on the nonempty open set $\Theta$. Its integral is therefore positive as well, proving that \eqref{eq:expfam-prior} defines a probability density.
+The last step uses $\sum_j\lvert v_j\rvert\leq\sqrt{d}\lVert v\rVert$. Translating by $\eta_0$ and extending the domain of the upper bound to all of $\mathbb{R}^d$ gives
 
-For the update, multiply the prior by the [likelihood](/D/lf). The terms depending on $\eta$ are proportional to
+$$ \label{eq:expfam-integral}
+\begin{split}
+Z(\nu,m)&\leq K_0 p^{-\nu}
+\prod_{j=1}^{d}\int_{\mathbb{R}}\exp[-c\lvert v_j\rvert/\sqrt{d}]\,\mathrm{d}v_j\\
+&=K_0 p^{-\nu}\left(2\sqrt{d}/c\right)^d\lt\infty .
+\end{split}
+$$
+
+Positivity of the kernel on the nonempty open set $\Theta$ gives $Z(\nu,m)>0$.
+
+For the posterior put $H=\prod_i h(x_i)$, which is positive and finite by assumption. Multiplication by the [likelihood](/D/lf) gives
 
 $$ \label{eq:expfam-posterior}
-\exp\!\left(\eta^\top\left(\nu m+\sum_{i=1}^n t_i\right)-(\nu+n)A(\eta)\right).
+\begin{split}
+\pi(\eta\mid\nu,m)\prod_{i=1}^{n} f_\eta(x_i)
+&=\frac{H}{Z(\nu,m)}\exp[\nu\eta^\mathrm{T}m-\nu A(\eta)]
+\exp\left[\eta^\mathrm{T}\sum_i t_i-n A(\eta)\right]\\
+&=\frac{H}{Z(\nu,m)}\exp\left[\eta^\mathrm{T}
+\left(\nu m+\sum_i t_i\right)-(\nu+n)A(\eta)\right]\\
+&=\frac{H}{Z(\nu,m)}K(\eta;\nu_n,m_n).
+\end{split}
 $$
 
-This is the kernel in \eqref{eq:expfam-prior} with the parameters in \eqref{eq:expfam-update}. They still give a proper density. Choose a ball centered at $m$ inside $C$. Replacing $m$ in the update formula by each point of that ball, while keeping the $t_i$ fixed, gives a ball centered at $m_n$ with its radius scaled by $\nu/(\nu+n)$. Each resulting point is a convex combination of points in $C$. Hence $m_n$ is interior and the integrability result applies again.
+To see that $m_n$ is interior, replace $m$ in $\eqref{eq:expfam-update}$ by $m+b$ for every $\lVert b\rVert\lt r$. Convexity puts all the resulting points $m_n+\nu b/(\nu+n)$ in $C$. They fill a ball of positive radius around $m_n$. Hence the integral of the last display is $H Z(\nu_n,m_n)/Z(\nu,m)$, finite and strictly positive. Dividing by it gives exactly $\pi(\eta\mid\nu_n,m_n)$.
 
-For example, a Bernoulli model has natural parameter $\eta=\log(p_1/(1-p_1))$ for success probability $p_1$. Here $A(\eta)=\log(1+\exp(\eta))$ and $0<m<1$. Changing from $\eta$ to $p_1$ in \eqref{eq:expfam-prior} multiplies the density by the Jacobian $1/[p_1(1-p_1)]$, giving a [beta distribution](/D/beta) with shapes $\nu m$ and $\nu(1-m)$. Equation \eqref{eq:expfam-update} adds the observed successes and failures to the respective shapes. At the boundary $m=0$, the canonical kernel tends to one as $\eta\to-\infty$ and its integral diverges.
+**Example.** For Bernoulli data with success probability $p_1$, $T(x)=x$, $C=[0,1]$, $\eta=\ln[p_1/(1-p_1)]$ and $A(\eta)=-\ln(1-p_1)$. For $0\lt m\lt1$, transforming the prior to $p_1$ gives
+
+$$ \label{eq:expfam-beta}
+\begin{split}
+K(\eta;\nu,m)\left\lvert\frac{\mathrm{d}\eta}{\mathrm{d}p_1}\right\rvert
+&=\frac{p_1^{\nu m}(1-p_1)^{\nu(1-m)}}{p_1(1-p_1)}\\
+&=p_1^{\nu m-1}(1-p_1)^{\nu(1-m)-1}.
+\end{split}
+$$
+
+This is the [beta](/D/beta) kernel. At $m=0$ its integral diverges at $p_1=0$, illustrating the role of the interior assumption.
