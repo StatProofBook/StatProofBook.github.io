@@ -26,54 +26,93 @@ username: "kjpetrykowski"
 ---
 
 
-**Theorem:** Let $y_1,\ldots,y_N$ be [fixed real values](/D/data) for $N \geq 2$ labeled population members. The labels distinguish members, even if some values are equal. Define
+**Theorem:** Let $y\_1,\ldots,y\_N$ be [fixed real values](/D/samp) attached to $N\geq2$ distinct population labels. Define the [population mean](/D/mean) and [variance](/D/var) by
 
 $$ \label{eq:srs-meanvar-population}
-\bar{y}_N = \frac{1}{N} \sum_{j=1}^N y_j, \qquad
-S_N^2 = \frac{1}{N-1} \sum_{j=1}^N (y_j-\bar{y}_N)^2 \; .
+\bar y_N=\frac{1}{N}\sum_{j=1}^N y_j, \quad
+S_N^2=\frac{1}{N-1}\sum_{j=1}^N(y_j-\bar y_N)^2 \; .
 $$
 
-Take a [simple random sample](/D/samp) without replacement of size $1 \leq n \leq N$, i.e. $s \subset \lbrace 1,\ldots,N \rbrace$ with $\lvert s \rvert = n$. Let $\bar{Y}_s$ be the [sample mean](/D/mean-samp) of the $n$ data points included in this sample. Then,
+Draw a [simple random sample without replacement](/D/samp-srs) of $n$ labels, where $1\leq n\leq N$. Let $S$ be the random selected subset and define its [sample mean](/D/mean-samp) by
+
+$$ \label{eq:sample-mean}
+\bar Y_S=\frac{1}{n}\sum_{j\in S}y_j \; .
+$$
+
+Then, the expectation of sample mean and variance are
 
 $$ \label{eq:srs-meanvar-result}
-\mathrm{E}(\bar{Y}_s) = \bar{y}_N,\qquad
-\mathrm{Var}(\bar{Y}_s) = \left(1-\frac{n}{N}\right)\frac{S_N^2}{n} \; .
+\mathrm{E}(\bar Y_S)=\bar y_N
+\quad \text{and} \quad
+\mathrm{Var}(\bar Y_S)=\left(1-\frac{n}{N}\right)\frac{S_N^2}{n} \; .
 $$
 
 
-**Proof:** Generate a uniformly random permutation $(J_1,\ldots,J_N)$ of all labels and define $Y_i=y_{J_i}$. Any specified subset of $n$ labels occupies the first $n$ positions in $n!(N-n)!$ of the $N!$ permutations, so it has [probability](/D/prob) $1/\binom{N}{n}$. Thus, the first $n$ labels form a [simple random sample](/D/samp), and $\bar{Y}\_s = 1/n \sum\_{i=1}^n Y_i$.
+**Proof:** The population values are fixed; only the selected labels are random; different labels can have the same value. Generate a uniformly random permutation $(J\_1,\ldots,J\_N)$ of the labels and select its first $n$ positions. For any specified subset $s$ of $n$ labels, its members can occupy the first $n$ positions in $n!$ orders. The remaining labels can occupy the other positions in $(N-n)!$ orders. Hence,
 
-Each $J_i$ [is uniform](/D/duni) on $\lbrace 1,\ldots,N \rbrace$. Consequently,
+$$ \label{eq:subset-probability}
+\mathrm{Pr}(S=s)
+=\frac{n!(N-n)!}{N!}
+=\frac{1}{\binom{N}{n}} \; .
+$$
+
+This produces the required sampling design. Let $Y\_i=y\_{J\_i}$. Then,
+
+$$ \label{eq:ordered-sample-mean}
+\bar Y_S=\frac{1}{n}\sum_{i=1}^nY_i \; .
+$$
+
+At each position, every label has [probability](/D/prob) $1/N$. Thus,
 
 $$ \label{eq:srs-meanvar-one-draw}
-\mathrm{E}(Y_i) = \bar{y}_N, \qquad
-\mathrm{Var}(Y_i) = \frac{1}{N} \sum_{j=1}^N (y_j-\bar{y}_N)^2 =\frac{N-1}{N}S_N^2 \; .
+\begin{split}
+\mathrm{E}(Y_i)&=\frac{1}{N}\sum_{j=1}^Ny_j=\bar y_N,\\
+\mathrm{Var}(Y_i)&=\frac{1}{N}\sum_{j=1}^N(y_j-\bar y_N)^2
+=\frac{N-1}{N}S_N^2 \; .
+\end{split}
 $$
 
-For any two different positions $i$ and $\ell$ in the permutation, the ordered pair $(J_i,J_{\ell})$ [is uniform](/D/duni) over the $N(N-1)$ pairs of different labels. Put $z_j=y_j-\bar{y}_N$, so $\sum_j z_j=0$. Then,
+For two different positions $i,\ell$, the first label is uniform over $N$ labels. Given that label, the second is uniform over the remaining $N-1$. Each ordered pair of distinct labels therefore has probability $(1/N)\cdot(1/(N-1))$. Write $z\_j=y\_j-\bar y\_N$. Since deviations from the population mean sum to zero,
+
+$$ \label{eq:deviations}
+\sum_{j=1}^Nz_j=0, \quad
+\sum_{j=1}^Nz_j^2=(N-1)S_N^2 \; .
+$$
+
+The [covariance](/D/cov) of the two samples is therefore
 
 $$ \label{eq:srs-meanvar-covariance}
 \begin{split}
-   \mathrm{Cov}(Y_i,Y_\ell)
-&= \frac{1}{N(N-1)}\sum_{j\neq k}z_jz_k\\
-&= \frac{(\sum_jz_j)^2-\sum_jz_j^2}{N(N-1)}\\
+\mathrm{Cov}(Y_i,Y_\ell)
+&=\frac{1}{N(N-1)}\sum_{j\ne k}z_jz_k\\
+&=\frac{(\sum_jz_j)^2-\sum_jz_j^2}{N(N-1)}\\
 &=-\frac{(N-1)S_N^2}{N(N-1)}
- =-\frac{S_N^2}{N} \; .
+=-\frac{S_N^2}{N} \; .
 \end{split}
 $$
 
-This negative [covariance](/D/cov) is the effect of sampling without replacement. Using the [linearity of the expected value](/P/mean-lin) gives $\mathrm{E}(\bar{Y}_s)=\bar{y}_N$. Using the [variance of a sum](/P/var-sum) gives:
+In the second line we expanded the square of $\sum\_jz\_j$ and removed the diagonal terms $z\_j^2$. The covariance is non-positive and strictly negative, unless all population values are equal.
+
+Applying the [linearity of expectation](/P/mean-lin) to \eqref{eq:ordered-sample-mean} gives the sample-mean expectation:
+
+$$ \label{eq:sample-mean-expectation}
+\mathrm{E}(\bar Y_S)=\frac{1}{n}\sum_{i=1}^n\mathrm{E}(Y_i)
+=\frac{n\bar y_N}{n}=\bar y_N \; .
+$$
+
+For the variance, repeatedly apply the [two-variable variance-of-a-sum identity](/P/var-sum). There are $n$ variance terms and $n(n-1)$ ordered covariance terms:
 
 $$ \label{eq:srs-meanvar-expand}
 \begin{split}
-   \mathrm{Var}(\bar{Y}_s)
-&= \frac{1}{n^2} \left[\sum_{i=1}^n \mathrm{Var}(Y_i) + \sum_{i\neq\ell} \mathrm{Cov}(Y_i,Y_\ell) \right] \\
-&= \frac{1}{n^2} \left[n \frac{N-1}{N} S_N^2 - n(n-1) \frac{S_N^2}{N} \right] \\
-&= \frac{N-n}{Nn} S_N^2
- = \left(1-\frac{n}{N}\right) \frac{S_N^2}{n} \; .
+\mathrm{Var}(\bar Y_S)
+&=\frac{1}{n^2}\left[
+  \sum_{i=1}^n\mathrm{Var}(Y_i)
+ +\sum_{i\ne\ell}\mathrm{Cov}(Y_i,Y_\ell)\right]\\
+&=\frac{1}{n^2}\left[
+ n\frac{N-1}{N}S_N^2-n(n-1)\frac{S_N^2}{N}\right]\\
+&=\frac{N-n}{Nn}S_N^2
+=\left(1-\frac{n}{N}\right)\frac{S_N^2}{n} \; .
 \end{split}
 $$
 
-The off-diagonal sum has $n(n-1)$ ordered terms. Counting unordered pairs instead would require multiplying the covariance sum by two. This proves \eqref{eq:srs-meanvar-result}.
-
-For a census with $n=N$, the formula gives zero variance, because the [observed mean](/D/mean-samp) is always the fixed [population mean](/D/mean). For $n=1$, it gives $(N-1)S_N^2/N$, the [variance](/D/var) of one uniform draw. If all population values are equal, $S_N^2=0$ and every [sample mean is constant](/P/var-const).
+For $n=N$, the sample contains the entire population and the [variance is zero](/P/var-const). For $n=1$, there are no covariance terms and the formula gives the variance of a single observation.

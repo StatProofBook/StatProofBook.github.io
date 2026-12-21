@@ -4,7 +4,7 @@ title: "Proofs without Source"
 ---
 
 
-### Missing source (202 proofs)
+### Missing source (203 proofs)
 
 - [Accuracy and complexity for the univariate Gaussian](/P/ug-anc)
 - [Accuracy and complexity for the univariate Gaussian with known variance](/P/ugkv-anc)
@@ -128,6 +128,7 @@ title: "Proofs without Source"
 - [Mode of the gamma distribution](/P/gam-mode)
 - [Mode of the multivariate normal distribution](/P/mvn-mode)
 - [Mode of the normal distribution](/P/norm-mode)
+- [Mode of the von Mises distribution](/P/vm-mode)
 - [Moment-generating function of the ex-Gaussian distribution](/P/exg-mgf)
 - [Moment-generating function of the exponential distribution](/P/exp-mgf)
 - [Moment-generating function of the gamma distribution](/P/gam-mgf)
