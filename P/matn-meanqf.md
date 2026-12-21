@@ -111,9 +111,9 @@ $$
 $$ \label{eq:matn-mean-XTBX-qed}
 \begin{split}
    \left( \mathrm{E}\left[ X^\mathrm{T} B X \right] \right)_{ij}
-&\overset{\eqref{eq:mean-rmat}}{=} \mathrm{E}\left[ \left( X B X^\mathrm{T} \right)_{ij} \right] \\
+&\overset{\eqref{eq:mean-rmat}}{=} \mathrm{E}\left[ \left( X^\mathrm{T} B X \right)_{ij} \right] \\
 &= \mathrm{E}\left[ x_{\bullet i}^\mathrm{T} B x_{\bullet j} \right] \\
-&\overset{\eqref{eq:mean-blf}}{=} m_{\bullet i}^\mathrm{T} B m_{\bullet j} + \mathrm{tr}(B^\mathrm{T} \mathrm{Cov}[x_{\bullet i}^\mathrm{T}, x_{\bullet j}]) \\
+&\overset{\eqref{eq:mean-blf}}{=} m_{\bullet i}^\mathrm{T} B m_{\bullet j} + \mathrm{tr}(B^\mathrm{T} \mathrm{Cov}[x_{\bullet i}, x_{\bullet j}]) \\
 &\overset{\eqref{eq:matn-ccm-col}}{=} m_{\bullet i}^\mathrm{T} B m_{\bullet j} + \mathrm{tr}(B^\mathrm{T} v_{ij} U) \\
 &= m_{\bullet i}^\mathrm{T} B m_{\bullet j} + v_{ij} \, \mathrm{tr}(U B^\mathrm{T}) \\
    \Rightarrow \mathrm{E}\left[ X^\mathrm{T} B X \right]
