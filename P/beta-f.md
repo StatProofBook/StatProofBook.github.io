@@ -52,7 +52,7 @@ Y \sim \mathrm{Bet}\left( \frac{d_1}{2}, \frac{d_2}{2} \right) \; .
 $$
 
 
-**Proof:** We denote $Y = g(X)$. The first derivative of the $g$ is:
+**Proof:** We denote $Y = g(X)$. The first derivative of $g$ is:
 
 $$ \label{eq:dg-dx}
 \begin{split}
@@ -74,12 +74,12 @@ f_X(g^{-1}(y)) \, \frac{\mathrm{d}g^{-1}(y)}{\mathrm{d}y} \; , & \text{if} \; y 
 \right.
 $$
 
-where $\mathcal{Y} = \left\lbrace y = g(x): x \in \mathcal{X} \right\rbrace$. Because $g: \, \mathbb{R}\_{\geq 0} \rightarrow [0,1]$, we have $\mathcal{X} = \mathbb{R}\_{\geq 0}$ and $\mathcal{Y} = [0, 1]$, such that
+where $\mathcal{Y} = \left\lbrace y = g(x): x \in \mathcal{X} \right\rbrace$. Since $X>0$ almost surely and $g$ maps $(0,\infty)$ onto $(0,1)$, we take $\mathcal{X}=(0,\infty)$ and $\mathcal{Y}=(0,1)$, so that
 
 $$ \label{eq:Y-pdf-zero}
 f_Y(y) = 0
 \quad \text{for} \quad
-y \notin [0,1] \; .
+y \notin (0,1) \; .
 $$
 
 The inverse function of $g$ is:
@@ -100,7 +100,7 @@ $$ \label{eq:dg-inv-dy}
 \begin{split}
    \frac{\mathrm{d}g^{-1}(y)}{\mathrm{d}y}
 &= \frac{\mathrm{d}}{\mathrm{d}y} \left( \frac{d_2 y}{d_1 - d_1 y} \right) \\
-&= \frac{d_1 d_2 + d_1 d_2 y - (- d_1 d_2 y)}{(d_1 - d_1 y)^2} \\
+&= \frac{d_1 d_2 - d_1 d_2 y - (- d_1 d_2 y)}{(d_1 - d_1 y)^2} \\
 &= \frac{d_1 d_2}{d_1^2 - 2 d_1^2 y + d_1^2 y^2} \\
 &= \frac{d_2}{d_1 - 2 d_1 y + d_1 y^2} \\
 &= \frac{d_2}{d_1 (1 - 2 y + y^2)} \\
@@ -111,10 +111,10 @@ $$
 The [probability density function of the F-distribution](/P/f-pdf) with [degrees of freedom](/D/dof) $d_1$ and $d_2$ is:
 
 $$ \label{eq:f-pdf}
-f_X(x) = \frac{\Gamma\left( \frac{d_1+d_2}{2} \right)}{\Gamma\left( \frac{d_1}{2} \right) \cdot \Gamma\left( \frac{d_2}{2} \right)} \cdot \left( \frac{d_1}{d_2} \right)^{\frac{d_1}{2}} \cdot x^{\frac{d_1}{2}-1} \cdot \left( \frac{d_1}{d_2} x + 1 \right)^{-\frac{d_2+d_2}{2}} \; .
+f_X(x) = \frac{\Gamma\left( \frac{d_1+d_2}{2} \right)}{\Gamma\left( \frac{d_1}{2} \right) \cdot \Gamma\left( \frac{d_2}{2} \right)} \cdot \left( \frac{d_1}{d_2} \right)^{\frac{d_1}{2}} \cdot x^{\frac{d_1}{2}-1} \cdot \left( \frac{d_1}{d_2} x + 1 \right)^{-\frac{d_1+d_2}{2}} \; .
 $$
 
-With that, we have everything that we need to derive the distribution of $Y$ for $y \in \mathcal{Y}$. Combining \eqref{eq:pdf-sifct}, \eqref{eq:f-pdf}, \eqref{eq:g-inv} and \eqref{eq:dg-inv-dy}, $f_Y(y)$ for $y \in [0,1]$ becomes:
+With that, we have everything that we need to derive the distribution of $Y$ for $y \in \mathcal{Y}$. Combining \eqref{eq:pdf-sifct}, \eqref{eq:f-pdf}, \eqref{eq:g-inv} and \eqref{eq:dg-inv-dy}, $f_Y(y)$ for $y \in (0,1)$ becomes:
 
 $$ \label{eq:Y-pdf-nonzero}
 \begin{split}
