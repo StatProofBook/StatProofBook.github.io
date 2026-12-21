@@ -2,10 +2,12 @@
 layout: proof
 mathjax: true
 
-author: "OpenAI Codex for apolmig"
+author: "apolmig"
+affiliation: ""
+e_mail: ""
 date: 2026-11-30 04:56:00
 
-title: "Normal distribution maximizes differential entropy for fixed variance (variational proof)"
+title: "Normal distribution maximizes differential entropy for fixed variance (tangent-line proof)"
 chapter: "Probability Distributions"
 section: "Univariate continuous distributions"
 topic: "Normal distribution"
@@ -19,44 +21,61 @@ sources:
     pages: "chapter 19, equations 19.48–19.54"
     url: "https://www.deeplearningbook.org/contents/inference.html"
 
-proof_id: "P590"
+proof_id: "P604"
 shortcut: "norm-maxent2"
 username: "apolmig"
 ---
 
 
-**Theorem:** Let a real random variable have a density $f$, mean $\mu$ and variance $\sigma^2>0$. Its [differential entropy](/D/dent) in nats satisfies
+**Theorem:** Let $X$ have a density $f$ on $\mathbb{R}$, mean $\mu$ and finite variance $\sigma^2>0$. Its [differential entropy](/D/dent) in nats satisfies
 
 $$ \label{eq:norm-maxent2-bound}
-h(f)\le \tfrac12\log(2\pi e\sigma^2).
+\mathrm{h}(X)=-\int_{\mathbb{R}}f(x)\ln f(x)\,\mathrm{d}x
+\leq\tfrac12\ln(2\pi\sigma^2 e).
 $$
 
-Equality holds precisely when $f$ is the [normal density](/P/norm-pdf) with mean $\mu$ and variance $\sigma^2$, up to equality almost everywhere.
+Equality holds exactly when $X\sim\mathcal{N}(\mu,\sigma^2)$.
 
-**Proof:** Write $z=x-\mu$ and put $\phi(t)=-t\log t$ for $t>0$, with $\phi(0)=0$. The constraints on a density $q$ are
 
-$$ \label{eq:norm-maxent2-constraints}
-\int_{\mathbb R}q\,\mathrm{d}x=1,\qquad
-\int_{\mathbb R}zq\,\mathrm{d}x=0,\qquad
-\int_{\mathbb R}z^2q\,\mathrm{d}x=\sigma^2 .
-$$
-
-To find a candidate, subtract multiples of these three constraints from the entropy functional. For a positive continuous density $q$ with finite entropy and the prescribed moments, and a smooth perturbation $v$ of compact support, the first variation of the resulting functional is
-
-$$ \label{eq:norm-maxent2-variation}
-\int_{\mathbb R}\bigl[-1-\log q(x)-c_0-c_1z-c_2z^2\bigr]v(x)\,\mathrm{d}x .
-$$
-
-Making the bracket vanish gives $q(x)=\exp(-1-c_0-c_1z-c_2z^2)$. Integrability requires $c_2>0$. Completing the square gives a [normal density](/P/norm-pdf) with mean $\mu-c_1/(2c_2)$ and variance $1/(2c_2)$. The constraints fix $c_1=0$ and $c_2=1/(2\sigma^2)$, and normalization gives the candidate
+**Proof:** This alternative proof of the [maximum entropy property of the normal distribution](/P/norm-maxent) uses the tangent line to the entropy integrand. Take $Z\sim\mathcal{N}(\mu,\sigma^2)$ with [density](/P/norm-pdf)
 
 $$ \label{eq:norm-maxent2-candidate}
-g(x)=\frac{1}{\sqrt{2\pi\sigma^2}}\exp\!\left(-\frac{(x-\mu)^2}{2\sigma^2}\right).
+g(x)=\frac{1}{\sqrt{2\pi\sigma^2}}\exp\left[-\frac{(x-\mu)^2}{2\sigma^2}\right].
 $$
 
-To prove that $g$ is the global maximizer, use the tangent line to the strictly concave function $\phi$ at $g(x)>0$. At every $x$ and for every $t\ge 0$,
+Set $\phi(t)=-t\ln t$ for $t>0$ and $\phi(0)=0$. Since $\phi^{\prime}(t)=-1-\ln t$ and $\phi^{\prime\prime}(t)=-1/t\lt0$, the tangent at $g(x)>0$ gives
 
 $$ \label{eq:norm-maxent2-tangent}
-\phi(t)\le\phi(g(x))+\phi^{\prime}(g(x))(t-g(x)),
+\phi(f(x))\leq\phi(g(x))+\phi^{\prime}(g(x))[f(x)-g(x)] .
 $$
 
-with equality only at $t=g(x)$. Set $t=f(x)$. The slope $\phi^{\prime}(g(x))=-1-\log g(x)$ is a constant plus a multiple of $z^2$. Its integral against $f-g$ therefore vanishes by $\eqref{eq:norm-maxent2-constraints}$. The right side of $\eqref{eq:norm-maxent2-tangent}$ is integrable because both densities have finite second moments. The bound can thus be integrated even when $h(f)=-\infty$. It gives $h(f)\le h(g)$, with equality only if $f=g$ almost everywhere. Inserting the [entropy of the normal distribution](/P/norm-dent) proves $\eqref{eq:norm-maxent2-bound}$.
+Equality requires $f(x)=g(x)$. At $f(x)=0$ the right side equals $g(x)>0$, so the inequality is strict there as well.
+
+The slope is a quadratic in $x$. To see why its integral against $f-g$ vanishes, put $a=-1+\tfrac12\ln(2\pi\sigma^2)$. We have
+
+$$ \label{eq:norm-maxent2-slope}
+\phi^{\prime}(g(x))=a+\frac{(x-\mu)^2}{2\sigma^2}
+=a+\frac{\mu^2}{2\sigma^2}-\frac{\mu x}{\sigma^2}+\frac{x^2}{2\sigma^2}.
+$$
+
+Both densities have total mass one, first moment $\mu$ and second moment $\sigma^2+\mu^2$. Writing $D(x)=f(x)-g(x)$, we get
+
+$$ \label{eq:norm-maxent2-correction}
+\begin{split}
+\int_{\mathbb{R}}\phi^{\prime}(g(x))D(x)\,\mathrm{d}x
+&=\left(a+\frac{\mu^2}{2\sigma^2}\right)\int D(x)\,\mathrm{d}x
+-\frac{\mu}{\sigma^2}\int xD(x)\,\mathrm{d}x\\
+&\quad+\frac{1}{2\sigma^2}\int x^2D(x)\,\mathrm{d}x\\
+&=\left(a+\frac{\mu^2}{2\sigma^2}\right)(1-1)
+-\frac{\mu}{\sigma^2}(\mu-\mu)\\
+&\quad+\frac{(\sigma^2+\mu^2)-(\sigma^2+\mu^2)}{2\sigma^2}=0.
+\end{split}
+$$
+
+The upper bound in $\eqref{eq:norm-maxent2-tangent}$ is integrable by the finite second moments, so the positive part of $\phi(f)$ is integrable even if $\mathrm{h}(X)=-\infty$. Integrating and using the [normal entropy](/P/norm-dent) gives
+
+$$ \label{eq:norm-maxent2-final}
+\mathrm{h}(X)\leq\mathrm{h}(Z)+0=\tfrac12\ln(2\pi\sigma^2 e).
+$$
+
+The nonnegative difference between the tangent and the integrand integrates to zero only if it vanishes almost everywhere. This is equivalent to $f=g$ almost everywhere.

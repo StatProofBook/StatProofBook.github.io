@@ -2,7 +2,9 @@
 layout: definition
 mathjax: true
 
-author: "OpenAI Codex for apolmig"
+author: "apolmig"
+affiliation: ""
+e_mail: ""
 date: 2026-11-30 05:42:00
 
 title: "Erlang distribution"
@@ -19,7 +21,7 @@ sources:
     pages: "ch. 2, section 2.2.2, eqs. 2.1 and 2.13"
     url: "https://ocw.mit.edu/courses/6-262-discrete-stochastic-processes-spring-2011/3a19ce0e02d0008877351bfa24f3716a_MIT6_262S11_chap02.pdf"
 
-def_id: "D255"
+def_id: "D262"
 shortcut: "erlang"
 username: "apolmig"
 ---

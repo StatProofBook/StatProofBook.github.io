@@ -2,7 +2,9 @@
 layout: proof
 mathjax: true
 
-author: "OpenAI Codex for apolmig"
+author: "apolmig"
+affiliation: ""
+e_mail: ""
 date: 2026-11-30 05:42:00
 
 title: "Gamma distribution of the sample variance of normal observations"
@@ -26,26 +28,52 @@ sources:
     doi: "10.1017/S0305004100016595"
     url: "https://doi.org/10.1017/S0305004100016595"
 
-proof_id: "P593"
+proof_id: "P607"
 shortcut: "norm-vargam"
 username: "apolmig"
 ---
 
 
-**Theorem:** Let $X_1,\ldots,X_n$ be [independent](/D/ind) [normal](/D/norm) random variables with common mean $\mu$ and variance $\sigma^2>0$, where $n\geq 2$. Write $\bar X$ for the [sample mean](/D/mean-samp). In the shape–rate convention for the [gamma distribution](/D/gam), the [unbiased sample variance](/D/var-samp) satisfies
+**Theorem:** Let $X_1,\ldots,X_n$ be [independent](/D/ind) [normal](/D/norm) random variables with common mean $\mu$ and variance $\sigma^2>0$, where $n\geq2$. With [sample mean](/D/mean-samp) $\bar{X}$, the [unbiased sample variance](/D/var-samp) satisfies
 
 $$ \label{eq:norm-vargam}
-S^2=\frac{1}{n-1}\sum_{i=1}^{n}(X_i-\bar X)^2
-\ \sim\ \mathrm{Gam}\!\left(\frac{n-1}{2},\frac{n-1}{2\sigma^2}\right).
+s^2=\frac{1}{n-1}\sum_{i=1}^{n}(X_i-\bar{X})^2
+\sim\mathrm{Gam}\left(\frac{n-1}{2},\frac{n-1}{2\sigma^2}\right).
 $$
 
-Using the divisor $n$ instead gives
+For the divisor $n$ we have
 
 $$ \label{eq:norm-vargam-ml}
-V=\frac{1}{n}\sum_{i=1}^{n}(X_i-\bar X)^2
-\ \sim\ \mathrm{Gam}\!\left(\frac{n-1}{2},\frac{n}{2\sigma^2}\right).
+\hat{\sigma}^2=\frac{1}{n}\sum_{i=1}^{n}(X_i-\bar{X})^2
+\sim\mathrm{Gam}\left(\frac{n-1}{2},\frac{n}{2\sigma^2}\right).
 $$
 
-**Proof:** Put $\nu=n-1$. The [chi-squared sampling law](/P/norm-chi2) gives $Q=\nu S^2/\sigma^2\sim\chi^2(\nu)$. A [chi-squared variable has gamma shape $\nu/2$ and rate $1/2$](/P/chi2-gam).
+Here $\mathrm{Gam}(a,b)$ denotes the [gamma distribution](/D/gam) with shape $a$ and rate $b$.
 
-If $Z$ has gamma shape $a$ and rate $b$, [multiplication by a positive constant](/P/gam-scal) $c$ gives $cZ$ shape $a$ and rate $b/c$. Applying this with $S^2=(\sigma^2/\nu)Q$ gives rate $(1/2)/(\sigma^2/\nu)=\nu/(2\sigma^2)$, proving \eqref{eq:norm-vargam}. For $V=(\sigma^2/n)Q$, the rate is $n/(2\sigma^2)$, proving \eqref{eq:norm-vargam-ml}. Both estimators use the same centered sum of squares, so both have shape $\nu/2$.
+
+**Proof:** Write $\nu=n-1$. By the [chi-squared sampling law](/P/norm-chi2) and the [gamma representation of the chi-squared distribution](/P/chi2-gam),
+
+$$ \label{eq:ng-chi}
+Q=\frac{1}{\sigma^2}\sum_{i=1}^{n}(X_i-\bar{X})^2
+=\frac{\nu s^2}{\sigma^2}\sim\chi^2_\nu=\mathrm{Gam}\left(\frac{\nu}{2},\frac12\right).
+$$
+
+[Multiplying a gamma variable by $c>0$](/P/gam-scal) leaves its shape unchanged and divides its rate by $c$. For the unbiased variance use $c=\sigma^2/\nu$, giving
+
+$$ \label{eq:ng-unbiased}
+\begin{split}
+s^2=\frac{\sigma^2}{\nu}Q
+&\sim\mathrm{Gam}\left(\frac{\nu}{2},\frac{1/2}{\sigma^2/\nu}\right)\\
+&=\mathrm{Gam}\left(\frac{n-1}{2},\frac{n-1}{2\sigma^2}\right).
+\end{split}
+$$
+
+For the second estimator use $c=\sigma^2/n$, giving
+
+$$ \label{eq:ng-ml}
+\begin{split}
+\hat{\sigma}^2=\frac{\nu}{n}s^2=\frac{\sigma^2}{n}Q
+&\sim\mathrm{Gam}\left(\frac{\nu}{2},\frac{1/2}{\sigma^2/n}\right)\\
+&=\mathrm{Gam}\left(\frac{n-1}{2},\frac{n}{2\sigma^2}\right).
+\end{split}
+$$
