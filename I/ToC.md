@@ -136,6 +136,7 @@ title: "Table of Contents"
    &emsp;&ensp; 1.10.3. **[Moment-generating function of arbitrary function](/P/mgf-fct)** <br>
    &emsp;&ensp; 1.10.4. **[Moment-generating function of linear transformation](/P/mgf-ltt)** <br>
    &emsp;&ensp; 1.10.5. **[Moment-generating function of linear combination](/P/mgf-lincomb)** <br>
+   &emsp;&ensp; 1.10.6. **[Uniqueness of the moment-generating function](/P/mgf-uniq)** <br>
    
    <p id="Probability-generating function"></p>
    1.11. Probability-generating function <br>
@@ -369,7 +370,8 @@ title: "Table of Contents"
    &emsp;&ensp; 4.1.5. **[MLE can be biased](/P/mle-bias)** <br>
    &emsp;&ensp; 4.1.6. *[Likelihood ratio](/D/lr)* <br>
    &emsp;&ensp; 4.1.7. *[Log-likelihood ratio](/D/llr)* <br>
-   &emsp;&ensp; 4.1.8. *[Method of moments](/D/mome)* <br>
+   &emsp;&ensp; 4.1.8. **[Wilks' theorem](/P/llr-wilks)** <br>
+   &emsp;&ensp; 4.1.9. *[Method of moments](/D/mome)* <br>
    
    <p id="Statistical hypotheses"></p>
    4.2. Statistical hypotheses <br>
@@ -887,24 +889,25 @@ title: "Table of Contents"
    &emsp;&ensp; 1.4.11. **[Regression line includes center of mass](/P/slr-comp)** <br>
    &emsp;&ensp; 1.4.12. **[Projection of data point to regression line](/P/slr-proj)** <br>
    &emsp;&ensp; 1.4.13. **[Confidence interval for mean response](/P/slr-meanci)** <br>
-   &emsp;&ensp; 1.4.14. **[Sums of squares](/P/slr-sss)** <br>
-   &emsp;&ensp; 1.4.15. **[Partition of sums of squares](/P/slr-pss)** <br>
-   &emsp;&ensp; 1.4.16. **[Transformation matrices](/P/slr-mat)** <br>
-   &emsp;&ensp; 1.4.17. **[Weighted least squares](/P/slr-wls)** (1) <br>
-   &emsp;&ensp; 1.4.18. **[Weighted least squares](/P/slr-wls2)** (2) <br>
-   &emsp;&ensp; 1.4.19. **[Maximum likelihood estimation](/P/slr-mle)** (1) <br>
-   &emsp;&ensp; 1.4.20. **[Maximum likelihood estimation](/P/slr-mle2)** (2) <br>
-   &emsp;&ensp; 1.4.21. **[t-test for intercept parameter](/P/slr-tint)** <br>
-   &emsp;&ensp; 1.4.22. **[t-test for slope parameter](/P/slr-tslo)** <br>
-   &emsp;&ensp; 1.4.23. **[F-test for model comparison](/P/slr-fcomp)** <br>
-   &emsp;&ensp; 1.4.24. **[Sum of residuals is zero](/P/slr-ressum)** <br>
-   &emsp;&ensp; 1.4.25. **[Correlation with covariate is zero](/P/slr-rescorr)** <br>
-   &emsp;&ensp; 1.4.26. **[Residual variance in terms of sample variance](/P/slr-resvar)** <br>
-   &emsp;&ensp; 1.4.27. **[Correlation coefficient in terms of slope estimate](/P/slr-corr)** <br>
-   &emsp;&ensp; 1.4.28. **[Coefficient of determination in terms of correlation coefficient](/P/slr-rsq)** <br>
-   &emsp;&ensp; 1.4.29. **[Conditional expectation and variance under Berkson error model](/P/slrbem-meanvar)** <br>
-   &emsp;&ensp; 1.4.30. **[Population least squares under the Berkson error model](/P/slrbem-popls)** <br>
-   &emsp;&ensp; 1.4.31. **[Least-squares regression line for orthogonal regression](/P/orthreg-ols)** <br>
+   &emsp;&ensp; 1.4.14. **[Prediction interval for a new response](/P/slr-predint)** <br>
+   &emsp;&ensp; 1.4.15. **[Sums of squares](/P/slr-sss)** <br>
+   &emsp;&ensp; 1.4.16. **[Partition of sums of squares](/P/slr-pss)** <br>
+   &emsp;&ensp; 1.4.17. **[Transformation matrices](/P/slr-mat)** <br>
+   &emsp;&ensp; 1.4.18. **[Weighted least squares](/P/slr-wls)** (1) <br>
+   &emsp;&ensp; 1.4.19. **[Weighted least squares](/P/slr-wls2)** (2) <br>
+   &emsp;&ensp; 1.4.20. **[Maximum likelihood estimation](/P/slr-mle)** (1) <br>
+   &emsp;&ensp; 1.4.21. **[Maximum likelihood estimation](/P/slr-mle2)** (2) <br>
+   &emsp;&ensp; 1.4.22. **[t-test for intercept parameter](/P/slr-tint)** <br>
+   &emsp;&ensp; 1.4.23. **[t-test for slope parameter](/P/slr-tslo)** <br>
+   &emsp;&ensp; 1.4.24. **[F-test for model comparison](/P/slr-fcomp)** <br>
+   &emsp;&ensp; 1.4.25. **[Sum of residuals is zero](/P/slr-ressum)** <br>
+   &emsp;&ensp; 1.4.26. **[Correlation with covariate is zero](/P/slr-rescorr)** <br>
+   &emsp;&ensp; 1.4.27. **[Residual variance in terms of sample variance](/P/slr-resvar)** <br>
+   &emsp;&ensp; 1.4.28. **[Correlation coefficient in terms of slope estimate](/P/slr-corr)** <br>
+   &emsp;&ensp; 1.4.29. **[Coefficient of determination in terms of correlation coefficient](/P/slr-rsq)** <br>
+   &emsp;&ensp; 1.4.30. **[Conditional expectation and variance under Berkson error model](/P/slrbem-meanvar)** <br>
+   &emsp;&ensp; 1.4.31. **[Population least squares under the Berkson error model](/P/slrbem-popls)** <br>
+   &emsp;&ensp; 1.4.32. **[Least-squares regression line for orthogonal regression](/P/orthreg-ols)** <br>
    
    <p id="Multiple linear regression"></p>
    1.5. Multiple linear regression <br>
@@ -1173,9 +1176,10 @@ title: "Table of Contents"
    <p id="Akaike information criterion"></p>
    2.1. Akaike information criterion <br>
    &emsp;&ensp; 2.1.1. *[Definition](/D/aic)* <br>
-   &emsp;&ensp; 2.1.2. *[Corrected AIC](/D/aicc)* <br>
-   &emsp;&ensp; 2.1.3. **[Corrected AIC and uncorrected AIC](/P/aicc-aic)** <br>
-   &emsp;&ensp; 2.1.4. **[Corrected AIC and maximum log-likelihood](/P/aicc-mll)** <br>
+   &emsp;&ensp; 2.1.2. **[Derivation](/P/aic-der)** <br>
+   &emsp;&ensp; 2.1.3. *[Corrected AIC](/D/aicc)* <br>
+   &emsp;&ensp; 2.1.4. **[Corrected AIC and uncorrected AIC](/P/aicc-aic)** <br>
+   &emsp;&ensp; 2.1.5. **[Corrected AIC and maximum log-likelihood](/P/aicc-mll)** <br>
    
    <p id="Bayesian information criterion"></p>
    2.2. Bayesian information criterion <br>

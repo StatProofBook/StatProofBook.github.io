@@ -940,8 +940,8 @@ Templates: **[Proof](/P/-temp-)** – *[Definition](/D/-temp-)*
 ## Classical information criteria
 ### Akaike information criterion
 - *[Definition](/D/aic)*
-- *[Corrected AIC](/D/aicc)*
 - **[Derivation](/P/aic-der)**
+- *[Corrected AIC](/D/aicc)*
 - **[Corrected AIC and uncorrected AIC](/P/aicc-aic)**
 - **[Corrected AIC and maximum log-likelihood](/P/aicc-mll)**
 ### Bayesian information criterion

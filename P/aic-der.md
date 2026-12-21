@@ -37,18 +37,18 @@ username: "apolmig"
 
 **Theorem:** Let $X$ and $Y$ be independent samples of $n$ independent observations from the same density $f_{\theta_0}$ in a model of fixed dimension $k$. Let $\ell_X(\theta)=\sum_i\ln f_\theta(X_i)$ be the [log-likelihood](/D/llf), $\hat{\theta}$ its [maximizer](/D/mle) and $q(\theta)=\mathrm{E}[\ln f_\theta(X_1)]$, with the expectation taken at $\theta_0$.
 
-Suppose $\theta_0$ and the consistent fit $\hat{\theta}$ are interior. Assume common support, positive densities there, finite expected log-likelihoods and twice continuous differentiability along the segment from $\theta_0$ to $\hat{\theta}$. Assume both differentiations may pass under the integrals defining the normalization and $q$ near $\theta_0$, and the per-observation Fisher information $I=-\nabla^2 q(\theta_0)$ is finite and positive definite.
+Suppose $\theta_0$ and the consistent fit $\hat{\theta}$ are interior. Assume common support, positive densities there, finite expected log-likelihoods and twice continuous differentiability along the segment from $\theta_0$ to $\hat{\theta}$. Assume both differentiations may pass under the integrals defining the normalization and $q$ near $\theta_0$, and the per-observation [Fisher information](/D/fi) $I=-\nabla^2 q(\theta_0)$ is finite and positive definite.
 
 Assume the following moment conditions. Let $h=\sqrt{n}(\hat{\theta}-\theta_0)$, $\theta_t=\theta_0+th/\sqrt{n}$ and
 
 $$ \label{eq:aic-bounds}
 \begin{split}
 J_X(t)&=-n^{-1}\nabla^2\ell_X(\theta_t),\quad J_q(t)=-\nabla^2 q(\theta_t),\\
-B_n&=\sup_{0 \leq t \leq 1}\left(\lVert J_X(t)-I\rVert+\lVert J_q(t)-I\rVert\right) \; .
+B_n&=\sup_{0 \leq t \leq 1}\left(\lVert J_X(t)-I\rVert+\lVert J_q(t)-I\rVert\right)
 \end{split}
 $$
 
-Use the Euclidean vector norm and associated matrix norm. Assume $\mathrm{E}[\lVert h\rVert^4]=O(1)$ and $\mathrm{E}[B_n^4] \to 0$. Then the [Akaike information criterion](/D/aic) is asymptotically unbiased for expected [deviance](/D/dev) on the fresh sample,
+where $\lVert \cdot \rVert$ is the Euclidean vector norm and associated matrix norm. Assume $\mathrm{E}[\lVert h\rVert^4]=O(1)$ and $\mathrm{E}[B_n^4] \to 0$. Then, the [Akaike information criterion](/D/aic) is asymptotically unbiased for expected [deviance](/D/dev):
 
 $$ \label{eq:aic-der}
 \mathrm{E}_X[-2\ell_X(\hat{\theta})+2k]
@@ -56,7 +56,7 @@ $$ \label{eq:aic-der}
 $$
 
 
-**Proof:** Given $X$, the fit is fixed and the $Y_i$ are fresh draws. Thus, $\mathrm{E}[\ell_Y(\hat{\theta}) \vert X]=nq(\hat{\theta})$. We will compute the expected difference between $\ell_X(\hat{\theta})$ and $nq(\hat{\theta})$.
+**Proof:** Given $X$, the fit is fixed and the $Y_i$ are separate samples. Thus, $\mathrm{E}[\ell_Y(\hat{\theta}) \vert X]=nq(\hat{\theta})$. We will compute the [expected difference](/D/mean) between $\ell_X(\hat{\theta})$ and $nq(\hat{\theta})$.
 
 Write $s_\theta(x)=\nabla\ln f_\theta(x)$ and $H_\theta(x)=\nabla^2\ln f_\theta(x)$. Differentiating the normalization once gives
 
@@ -80,7 +80,7 @@ $$ \label{eq:aic-info}
 \end{split}
 $$
 
-In $q$ the averaging law stays fixed at $\theta_0$. With $s=s_{\theta_0}$ and $Z=n^{-1/2}\sum_i s(X_i)$, these identities imply
+In $q$, the averaging law stays fixed at $\theta_0$. With $s=s_{\theta_0}$ and $Z=n^{-1/2}\sum_i s(X_i)$, these identities imply
 
 $$ \label{eq:aic-information}
 \begin{split}
@@ -92,7 +92,7 @@ $$ \label{eq:aic-information}
 \end{split}
 $$
 
-The cross terms vanish by independence and the zero score mean. Integrating the score derivative along $\theta_t$ gives
+The cross-terms, i.e. $\mathrm{E}[s(X_i)s(X_j)^\mathrm{T}]$ for $i \neq j$, vanish by [independence](/D/ind) and the zero score mean. Integrating the score derivative along $\theta_t$ gives
 
 $$ \label{eq:aic-score}
 \begin{split}
@@ -116,7 +116,7 @@ $$ \label{eq:aic-quadratic}
 \begin{split}
 \ell_X(\hat{\theta})-\ell_X(\theta_0)
 &= Z^\mathrm{T}h-\int_0^1(1-t)h^\mathrm{T}J_X(t)h\,\mathrm{d}t\\
-&= Z^\mathrm{T}h-\tfrac12 h^\mathrm{T} I h+r_X,\\
+&= Z^\mathrm{T}h-\tfrac12 h^\mathrm{T} I h+r_X \; ,\\
 nq(\hat{\theta})-nq(\theta_0)
 &=\sqrt{n}\nabla q(\theta_0)^\mathrm{T}h
 -\int_0^1(1-t)h^\mathrm{T}J_q(t)h\,\mathrm{d}t\\
@@ -124,7 +124,7 @@ nq(\hat{\theta})-nq(\theta_0)
 \end{split}
 $$
 
-For $j=X,q$ we have $r_j=\int_0^1(1-t)h^\mathrm{T}[I-J_j(t)]h\,\mathrm{d}t$. Hence
+For $j=X,q$ we have $r_j=\int_0^1(1-t)h^\mathrm{T}[I-J_j(t)]h\,\mathrm{d}t$. Hence,
 
 $$ \label{eq:aic-mean-bound}
 \begin{split}
@@ -146,34 +146,4 @@ $$ \label{eq:aic-optimism}
 \end{split}
 $$
 
-Indeed the absolute cross term in expectation is bounded by $\lVert I^{-1}\rVert\sqrt{\mathrm{tr}(I)\,\mathrm{E}\lVert r_s\rVert^2}=o(1)$. Multiplying by $-2$ and using $\mathrm{E}[\ell_Y(\hat{\theta}) \vert X]=nq(\hat{\theta})$ gives $\eqref{eq:aic-der}$.
-
-Normal example. Fit a single mean $\mu$ with known variance $\sigma^2$. The fit is $\bar{X}$, with variance $\sigma^2/n$. Since $\sum_i(X_i-\mu)=n(\bar{X}-\mu)$,
-
-$$ \label{eq:aic-training}
-\begin{split}
-\sum_i(X_i-\bar{X})^2
-&=\sum_i(X_i-\mu)^2-2(\bar{X}-\mu)\sum_i(X_i-\mu)+n(\bar{X}-\mu)^2\\
-&=\sum_i(X_i-\mu)^2-n(\bar{X}-\mu)^2,\\
-\mathrm{E}\left[\sum_i(X_i-\bar{X})^2\right]
-&=n\sigma^2-n\sigma^2/n=(n-1)\sigma^2 \; .
-\end{split}
-$$
-
-For a fresh sample, independence makes the expected cross product zero,
-
-$$ \label{eq:aic-test}
-\begin{split}
-\mathrm{E}\left[\sum_i(Y_i-\bar{X})^2\right]
-&=\sum_i\left[\mathrm{E}[(Y_i-\mu)^2]-2\mathrm{E}(Y_i-\mu)\mathrm{E}(\bar{X}-\mu)
-+\mathrm{E}[(\bar{X}-\mu)^2]\right]\\
-&=n(\sigma^2+\sigma^2/n)=(n+1)\sigma^2 \; .
-\end{split}
-$$
-
-The common term $n\ln(2\pi\sigma^2)$ in the two deviances cancels. Their expected difference is exactly
-
-$$ \label{eq:aic-normal}
-\mathrm{E}[-2\ell_Y(\bar{X})+2\ell_X(\bar{X})]
-=\frac{(n+1)\sigma^2-(n-1)\sigma^2}{\sigma^2}=2 \; .
-$$
+Indeed the absolute cross-term in expectation is bounded by $\lVert I^{-1}\rVert\sqrt{\mathrm{tr}(I)\,\mathrm{E}\lVert r_s\rVert^2}=o(1)$. Multiplying by $-2$ and using $\mathrm{E}[\ell_Y(\hat{\theta}) \vert X]=nq(\hat{\theta})$ gives $\eqref{eq:aic-der}$.

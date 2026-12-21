@@ -111,6 +111,7 @@ title: "Proof by Topic"
 - [Decompositions of the variational free energy](/P/fren-dec)
 - [Derivation of Bayesian model averaging](/P/bma-der)
 - [Derivation of R² and adjusted R²](/P/rsq-der)
+- [Derivation of the Akaike information criterion](/P/aic-der)
 - [Derivation of the Bayesian information criterion](/P/bic-der)
 - [Derivation of the family evidence](/P/fe-der)
 - [Derivation of the group Bayes factor](/P/gbf-der)
@@ -462,6 +463,7 @@ title: "Proof by Topic"
 - [Posterior probability of the alternative model for the binary contigency table](/P/ct2x2-pp)
 - [Posterior probability of the alternative model for the general contigency table](/P/ct-pp)
 - [Power analysis, minimum detectable effect and minimum required sample size for a one-sample t-test](/P/ug-ttest1power)
+- [Prediction interval for a new response in simple linear regression](/P/slr-predint)
 - [Prior predictive distribution is a marginal distribution of the joint likelihood](/P/priorpred-jl)
 - [Probability and log-odds in logistic regression](/P/logreg-pnlo)
 - [Probability density function is first derivative of cumulative distribution function](/P/pdf-cdf)
@@ -629,6 +631,10 @@ title: "Proof by Topic"
 - [Two-sample t-test for independent observations](/P/ug-ttest2)
 - [Two-sample z-test for independent observations](/P/ugkv-ztest2)
 
+### U
+
+- [Uniqueness of the moment-generating function](/P/mgf-uniq)
+
 ### V
 
 - [Value of the probability-generating function for argument one](/P/pgf-one)
@@ -659,3 +665,4 @@ title: "Proof by Topic"
 - [Weighted least squares for simple linear regression](/P/slr-wls)
 - [Weighted least squares for simple linear regression](/P/slr-wls2)
 - [Weighted least squares for the general linear model](/P/glm-wls)
+- [Wilks' theorem for nested regular models](/P/llr-wilks)

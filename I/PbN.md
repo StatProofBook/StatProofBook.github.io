@@ -599,3 +599,5 @@ title: "Proof by Number"
 | P591 | vm-mode | [Mode of the von Mises distribution](/P/vm-mode) | fkaleo | 2026-11-30 |
 | P592 | mean-fpos | [Expected value of a finite-population order statistic](/P/mean-fpos) | ACR97 | 2026-11-30 |
 | P593 | arcsin-momraw | [Raw moments of the standard arcsine distribution](/P/arcsin-momraw) | saschascherpf-bot | 2026-12-01 |
+| P594 | aic-der | [Derivation of the Akaike information criterion](/P/aic-der) | apolmig | 2026-11-30 |
+| P595 | llr-wilks | [Wilks' theorem for nested regular models](/P/llr-wilks) | apolmig | 2026-11-30 |
