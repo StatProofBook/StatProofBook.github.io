@@ -32,6 +32,13 @@ sources:
     in: "Wikipedia, the free encyclopedia"
     pages: "retrieved on 2020-02-19"
     url: "https://en.wikipedia.org/wiki/Wilks%27_theorem"
+  - authors: "D. J. Venzon and S. H. Moolgavkar"
+    year: 1988
+    title: "A method for computing profile-likelihood-based confidence intervals"
+    in: "Journal of the Royal Statistical Society: Series C"
+    pages: "vol. 37, no. 1, pp. 87-94"
+    doi: "10.2307/2347496"
+    url: "https://doi.org/10.2307/2347496"
 
 proof_id: "P56"
 shortcut: "ci-wilks"
@@ -39,67 +46,99 @@ username: "JoramSoch"
 ---
 
 
-**Theorem:** Let $m$ be a [generative model](/D/gm) for measured data $y$ with model parameters $\theta \in \Theta$, consisting of a parameter of interest $\phi \in \Phi$ and nuisance parameters $\lambda \in \Lambda$:
+**Theorem:** Let $m$ be a [generative model](/D/gm) for measured data $y$ with model parameters $\theta \in \Theta$, consisting of a parameter of interest $\phi \in \Phi$ and nuisance parameters $\lambda \in \Lambda$.
 
 $$ \label{eq:mod-par}
-m: p(y|\theta) = \mathcal{D}(y; \theta), \quad \theta = \left\lbrace \phi, \lambda \right\rbrace \; .
+p(y\mid\theta,m) = \mathcal{D}(y\mid\theta), \quad \theta = \left\lbrace \phi, \lambda \right\rbrace \; .
 $$
 
-Further, let $\hat{\theta}$ be an estimate of $\theta$, obtained using [maximum-likelihood-estimation](/D/mle):
+Suppressing the fixed model $m$, let $\hat{\theta}$ be an estimate of $\theta$, obtained using [maximum-likelihood-estimation](/D/mle).
 
 $$ \label{eq:theta-mle}
-\hat{\theta} = \operatorname*{arg\,max}_{\theta} \log p(y|\theta), \quad \hat{\theta} = \left\lbrace \hat{\phi}, \hat{\lambda} \right\rbrace \; .
+\hat{\theta} = \operatorname*{arg\,max}_{\theta} \ln p(y\mid \theta), \quad \hat{\theta} = \left\lbrace \hat{\phi}, \hat{\lambda} \right\rbrace \; .
 $$
 
-Then, an asymptotic [confidence interval](/D/ci) for $\theta$ is given by
+For each candidate value of the scalar parameter $\phi$, let $\hat{\lambda}(\phi)$ maximize $p(y\mid\phi,\lambda)$ over the admissible nuisance parameters. Under the regularity conditions of [Wilks' theorem](/P/llr-wilks), an asymptotic confidence set for $\phi$ is
 
 $$ \label{eq:ci-wilks}
-\mathrm{CI}_{1-\alpha}(\hat{\phi}) = \left\lbrace \phi \, \vert \, \log p(y|\phi,\hat{\lambda}) \geq \log p(y|\hat{\phi},\hat{\lambda}) - \frac{1}{2} \chi^2_{1,1-\alpha} \right\rbrace
+\mathrm{CI}_{1-\alpha}(y) = \left\lbrace \phi \, \vert \, \ln p(y\mid \phi,\hat{\lambda}(\phi)) \geq \ln p(y\mid \hat{\phi},\hat{\lambda}) - \frac{1}{2} \chi^2_{1,1-\alpha} \right\rbrace
 $$
 
-where $1-\alpha$ is the confidence level and $\chi^2_{1,1-\alpha}$ is the $(1-\alpha)$-quantile of the [chi-squared distribution](/D/chi2) with 1 [degree of freedom](/D/dof).
+where $1-\alpha$ is the confidence level and $\chi^2_{1,1-\alpha}$ is the $(1-\alpha)$-quantile of the [chi-squared distribution](/D/chi2) with 1 [degree of freedom](/D/dof). The set is a [confidence interval](/D/ci) when it is connected, as happens for a concave profile log-likelihood on an interval.
 
 
-**Proof:** The [confidence interval](/D/ci) is defined as the interval that, under infinitely repeated [random experiments](/D/rexp), contains the true parameter value with a certain probability.
+**Proof:** To check coverage, consider the probability that the set contains the true value under repeated sampling.
 
-Let us define the [likelihood ratio](/D/lr)
+For each candidate, refit the nuisance parameters and define the [likelihood ratio](/D/lr)
 
 $$ \label{eq:lr}
-\Lambda(\phi) = \frac{p(y|\phi,\hat{\lambda})}{p(y|\hat{\phi},\hat{\lambda})} \quad \text{for all} \quad \phi \in \Phi
+\Lambda(\phi) = \frac{p(y\mid \phi,\hat{\lambda}(\phi))}{p(y\mid \hat{\phi},\hat{\lambda})} \quad \text{for all} \quad \phi \in \Phi
 $$
 
 and compute the [log-likelihood ratio](/D/llr)
 
 $$ \label{eq:llr}
-\log \Lambda(\phi) = \log p(y|\phi,\hat{\lambda}) - \log p(y|\hat{\phi},\hat{\lambda}) \; .
+\ln \Lambda(\phi) = \ln p(y\mid \phi,\hat{\lambda}(\phi)) - \ln p(y\mid \hat{\phi},\hat{\lambda}) \; .
 $$
 
-[Wilks' theorem](/P/llr-wilks) states that, when comparing two statistical models with parameter spaces $\Theta_1$ and $\Theta_0 \subset \Theta_1$, as the [sample size](/D/samp-size) approaches infinity, the quantity calculated as $-2$ times the log-ratio of maximum likelihoods follows a [chi-squared distribution](/D/chi2), if the null hypothesis is true:
+[Wilks' theorem](/P/llr-wilks) gives the limiting distribution under a regular null submodel $\Theta_0$ of the full model $\Theta_1$ as the [sample size](/D/samp-size) grows.
 
 $$ \label{eq:wilks}
-H_0: \theta \in \Theta_0 \quad \Rightarrow \quad -2 \log \frac{\operatorname*{max}_{\theta \in \Theta_0} p(y|\theta)}{\operatorname*{max}_{\theta \in \Theta_1} p(y|\theta)} \sim \chi^2_{\Delta k}  \quad \text{as} \quad n \rightarrow \infty
+H_0: \theta \in \Theta_0 \quad \Rightarrow \quad -2 \ln \frac{\operatorname*{max}_{\theta \in \Theta_0} p(y\mid \theta)}{\operatorname*{max}_{\theta \in \Theta_1} p(y\mid \theta)} \xrightarrow{\mathrm d} \chi^2_{\Delta k}
 $$
 
-where $\Delta k$ is the difference in dimensionality between $\Theta_0$ and $\Theta_1$. Applied to our example in \eqref{eq:llr}, we note that $\Theta_1 = \left\lbrace \phi, \hat{\phi} \right\rbrace$ and $\Theta_0 = \left\lbrace \phi \right\rbrace$, such that $\Delta k = 1$ and Wilks' theorem implies:
+where $\Delta k=\dim(\Theta_1)-\dim(\Theta_0)$. In \eqref{eq:llr}, the full space is $\Theta_1=\Theta$ and the null space at a candidate value $\phi$ is $\Theta_0=\lbrace(\phi,\lambda)\in\Theta\rbrace$. Fixing one regular scalar parameter leaves the nuisance parameters free and gives $\Delta k=1$. At the true value of $\phi$ this yields
 
 $$ \label{eq:llr-wilks}
--2 \log \Lambda(\phi) \sim  \chi^2_1 \; .
+-2 \ln \Lambda(\phi) \xrightarrow{\mathrm d} \chi^2_{1} \; .
 $$
 
-Using the [quantile function](/D/qf) $\chi^2_{k,p}$ of the [chi-squared distribution](/D/chi2), an $(1-\alpha)$-confidence interval is therefore given by all values $\phi$ that satisfy
+Using the [quantile function](/D/qf) $\chi^2_{k,p}$ of the [chi-squared distribution](/D/chi2), the set of candidate values $\phi$ with asymptotic coverage $1-\alpha$ is obtained by retaining those that satisfy
 
 $$ \label{eq:llr-chi2}
--2 \log \Lambda(\phi) \leq \chi^2_{1,1-\alpha} \; .
+-2 \ln \Lambda(\phi) \leq \chi^2_{1,1-\alpha} \; .
 $$
 
 Applying \eqref{eq:llr} and rearranging, we can evaluate
 
 $$ \label{eq:llr-chi2-dev}
 \begin{split}
--2 \left[ \log p(y|\phi,\hat{\lambda}) - \log p(y|\hat{\phi},\hat{\lambda}) \right] &\leq \chi^2_{1,1-\alpha} \\
-\log p(y|\phi,\hat{\lambda}) - \log p(y|\hat{\phi},\hat{\lambda}) &\geq -\frac{1}{2} \chi^2_{1,1-\alpha} \\
-\log p(y|\phi,\hat{\lambda}) &\geq \log p(y|\hat{\phi},\hat{\lambda}) - \frac{1}{2} \chi^2_{1,1-\alpha}
+-2 \left[ \ln p(y\mid \phi,\hat{\lambda}(\phi)) - \ln p(y\mid \hat{\phi},\hat{\lambda}) \right] &\leq \chi^2_{1,1-\alpha} \\
+\ln p(y\mid \phi,\hat{\lambda}(\phi)) - \ln p(y\mid \hat{\phi},\hat{\lambda}) &\geq -\frac{1}{2} \chi^2_{1,1-\alpha} \\
+\ln p(y\mid \phi,\hat{\lambda}(\phi)) &\geq \ln p(y\mid \hat{\phi},\hat{\lambda}) - \frac{1}{2} \chi^2_{1,1-\alpha}
 \end{split}
 $$
 
-which is equivalent to the confidence interval given by \eqref{eq:ci-wilks}.
+which is equivalent to the confidence set in \eqref{eq:ci-wilks}.
+
+**Example.** Let $(X_i,Y_i)$ be $n$ independent bivariate normal observations with mean $(\phi,\lambda)$, known unit marginal variances and known correlation $\lvert\rho\rvert\lt1$. The joint fit is $(\bar{X},\bar{Y})$. Put $u=\bar{X}-\phi$ and $v=\bar{Y}-\lambda$. The inverse covariance is
+
+$$ \label{eq:ci-wilks-inv}
+\Sigma^{-1}=\frac{1}{1-\rho^2}
+\begin{pmatrix}1&-\rho\\-\rho&1\end{pmatrix}.
+$$
+
+Centering the observations at their sample means cancels the cross terms because both centered sums vanish. The loss of twice the log-likelihood relative to the joint fit is therefore
+
+$$ \label{eq:ci-wilks-square}
+\begin{split}
+D(\phi,\lambda)
+&=2[\ell(\bar{X},\bar{Y})-\ell(\phi,\lambda)]\\
+&=n\begin{pmatrix}u&v\end{pmatrix}\Sigma^{-1}\begin{pmatrix}u\\v\end{pmatrix}\\
+&=\frac{n}{1-\rho^2}(u^2-2\rho uv+v^2)\\
+&=\frac{n}{1-\rho^2}\left[(1-\rho^2)u^2+(v-\rho u)^2\right].
+\end{split}
+$$
+
+For a fixed $\phi$ the last square vanishes when $v=\rho u$. Thus $\hat{\lambda}(\phi)=\bar{Y}-\rho(\bar{X}-\phi)$. Substituting this value and then comparing with the unrestricted nuisance estimate $\bar{Y}$ gives
+
+$$ \label{eq:ci-wilks-compare}
+\begin{split}
+-2\ln\Lambda(\phi)&=D(\phi,\hat{\lambda}(\phi))
+=nu^2+\frac{n(\rho u-\rho u)^2}{1-\rho^2}=n(\bar{X}-\phi)^2,\\
+D(\phi,\bar{Y})&=nu^2+\frac{n(0-\rho u)^2}{1-\rho^2}
+=\frac{n(\bar{X}-\phi)^2}{1-\rho^2}.
+\end{split}
+$$
+
+At the true value, $\sqrt{n}(\bar{X}-\phi)$ is standard normal, so the profiled statistic has exactly the $\chi^2(1)$ law. With $c$ the corresponding $(1-\alpha)$-quantile the profiled interval is $\bar{X}\pm\sqrt{c/n}$. Holding $\lambda$ fixed at $\bar{Y}$ would multiply its half-width by $\sqrt{1-\rho^2}$ and cause undercoverage whenever $\rho\neq0$.
