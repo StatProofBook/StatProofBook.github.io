@@ -131,7 +131,7 @@ $$ \label{eq:cochran-p1}
 \begin{split}
 \sum_{i=1}^{n} U_i^2 = \sum_{j=1}^{m} Q_j \quad &\text{where} \quad Q_j = U^\mathrm{T} B^{(j)} U \\
 &\text{with} \quad \sum_{j=1}^{m} B^{(j)} = I_n \\
-&\text{and} \quad r_j = \mathrm{rank}(B^{(j)}), \quad \sum_{j=1}^{m} r_j=n \; ,
+&\text{and} \quad r_j = \mathrm{rank}(B^{(j)}) \quad \text{and} \quad \sum_{j=1}^{m} r_j = n \; ,
 \end{split}
 $$
 

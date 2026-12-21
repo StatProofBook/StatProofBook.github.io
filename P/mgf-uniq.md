@@ -2,9 +2,9 @@
 layout: proof
 mathjax: true
 
-author: "apolmig"
+author: "apolmig with Codex (AI agent)"
 affiliation: ""
-e_mail: ""
+e_m ail: ""
 date: 2026-11-30 10:04:00
 
 title: "Uniqueness of the moment-generating function"
@@ -37,54 +37,54 @@ username: "apolmig"
 **Theorem:** Let $X$ and $Y$ be real [random variables](/D/rvar). Suppose their [moment-generating functions](/D/mgf) are finite and equal for every $t$ in some open interval containing zero. Then $X$ and $Y$ have the same distribution.
 
 
-**Proof:** Choose $a>0$ with $[-a,a]$ inside that interval. Write $\mu$ for the law of $X$ and $\lambda$ for the law of $Y$. For either law $\rho$,
+**Proof:** Choose $a > 0$ with $[-a,a]$ inside that interval. Write $\mu$ for the law of $X$ and $\lambda$ for the law of $Y$. For either law $\rho$,
 
 $$ \label{eq:mgf-uniq-bound}
-\int e^{a\lvert x\rvert}\,\mathrm{d}\rho(x)
-\leq \int (e^{ax}+e^{-ax})\,\mathrm{d}\rho(x)<\infty .
+\int e^{a\vert x\vert}\,\mathrm{d}\rho(x)
+\leq \int (e^{ax}+e^{-ax})\,\mathrm{d}\rho(x)< \infty \; .
 $$
 
-Define $F_\rho(z)=\int e^{zx}\,\mathrm{d}\rho(x)$ for $\lvert\mathrm{Re}\,z\rvert\lt a$. Fix such a $z$ and choose $b$ with $\lvert\mathrm{Re}\,z\rvert\lt b\lt a$. For complex $h$ with $0\lt\lvert h\rvert\lt b-\lvert\mathrm{Re}\,z\rvert$, integrate the derivative of $s\mapsto e^{(z+sh)x}$ from $0$ to $1$. The difference quotient and its pointwise limit are
+Define $F_\rho(z)=\int e^{zx}\,\mathrm{d}\rho(x)$ for $\vert\mathrm{Re}\,z\vert < a$. Fix such a $z$ and choose $b$ with $\vert\mathrm{Re}\,z\vert < b < a$. For complex $h$ with $0 < \vert h\vert < b-\vert\mathrm{Re}\,z\vert$, integrate the derivative of $s\mapsto e^{(z+sh)x}$ from $0$ to $1$. The difference quotient and its pointwise limit are
 
 $$ \label{eq:mgf-quotient}
 \frac{e^{(z+h)x}-e^{zx}}{h}
 =x\int_0^1 e^{(z+sh)x}\,\mathrm{d}s
-\longrightarrow xe^{zx}\qquad(h\to0).
+\longrightarrow xe^{zx}\quad \text{as} \quad h\to 0 \; .
 $$
 
-For $0\leq s\leq1$ we have $\lvert\mathrm{Re}(z+sh)\rvert\leq b$. Thus
+For $0\leq s \leq 1$ we have $\vert\mathrm{Re}(z+sh)\vert\leq b$. Thus,
 
 $$ \label{eq:mgf-domination}
 \begin{split}
-\left\lvert\frac{e^{(z+h)x}-e^{zx}}{h}\right\rvert
-&\leq \lvert x\rvert e^{b\lvert x\rvert}\\
-&= e^{a\lvert x\rvert}\lvert x\rvert e^{-(a-b)\lvert x\rvert}
-\leq\frac{e^{a\lvert x\rvert}}{e(a-b)} .
+\left\vert\frac{e^{(z+h)x}-e^{zx}}{h}\right\vert
+&\leq \vert x\vert e^{b\vert x\vert}\\
+&= e^{a\vert x\vert}\vert x\vert e^{-(a-b)\vert x\vert}
+\leq\frac{e^{a\vert x\vert}}{e(a-b)} \; .
 \end{split}
 $$
 
-The last inequality follows by maximizing $u e^{-(a-b)u}$ over $u\geq0$. By $\eqref{eq:mgf-uniq-bound}$ the bound is integrable. Dominated convergence therefore gives
+The last inequality follows by maximizing $u e^{-(a-b)u}$ over $u \geq 0$. By $\eqref{eq:mgf-uniq-bound}$ the bound is integrable. Therefore, dominated convergence gives
 
 $$ \label{eq:mgf-derivative}
-F_\rho^{\prime}(z)=\lim_{h\to0}\int\frac{e^{(z+h)x}-e^{zx}}{h}\,\mathrm{d}\rho(x)
-=\int xe^{zx}\,\mathrm{d}\rho(x).
+F_\rho^{\prime}(z)=\lim_{h\to 0}\int\frac{e^{(z+h)x}-e^{zx}}{h}\,\mathrm{d}\rho(x)
+=\int xe^{zx}\,\mathrm{d}\rho(x) \; .
 $$
 
-Thus both transforms are holomorphic on the connected strip. They agree on $(-a,a)$, a set with an accumulation point at zero. The identity theorem for holomorphic functions gives equality throughout the strip. In particular, on the imaginary axis the [characteristic functions](/D/cf) agree,
+Thus, both transforms are holomorphic on the connected strip. They agree on $(-a,a)$, a set with an accumulation point at zero. The identity theorem for holomorphic functions gives equality throughout the strip. In particular, on the imaginary axis the [characteristic functions](/D/cf) agree,
 
 $$ \label{eq:mgf-uniq-fourier}
 \varphi_\mu(t)=F_\mu(it)=F_\lambda(it)=\varphi_\lambda(t)
-\qquad (t\in\mathbb{R}).
+\quad \text{for all} \quad t \in \mathbb{R} \; .
 $$
 
-To recover the laws, let $W$ have law $\rho$ and let $Z$ be an independent standard normal. For $\sigma>0$ the Gaussian Fourier formula is
+To recover the laws, let $W$ have law $\rho$ and let $Z$ be an independent standard normal. For $\sigma > 0$ the Gaussian Fourier formula is
 
 $$ \label{eq:mgf-kernel}
 g_\sigma(u)=\frac{1}{\sigma\sqrt{2\pi}}e^{-u^2/(2\sigma^2)}
-=\frac{1}{2\pi}\int_{\mathbb{R}}e^{-itu}e^{-\sigma^2t^2/2}\,\mathrm{d}t .
+=\frac{1}{2\pi}\int_{\mathbb{R}}e^{-itu}e^{-\sigma^2t^2/2}\,\mathrm{d}t \; .
 $$
 
-Indeed, setting $v=\sigma t$ in the integral gives $1/(\sigma\sqrt{2\pi})$ times the standard normal characteristic function at $-u/\sigma$. Given $W=x$, the density of $W+\sigma Z$ is $g_\sigma(y-x)$. Averaging over $W$ and applying $\eqref{eq:mgf-kernel}$ gives the mixture density
+Indeed, setting $v=\sigma t$ in the integral gives $1/(\sigma\sqrt{2\pi})$ times the standard normal characteristic function at $-u/\sigma$. Given $W = x$, the density of $W+\sigma Z$ is $g_\sigma(y-x)$. Averaging over $W$ and applying $\eqref{eq:mgf-kernel}$ gives the mixture density
 
 $$ \label{eq:mgf-uniq-smooth}
 \begin{split}
@@ -93,18 +93,18 @@ f_{\rho,\sigma}(y)
 &=\frac{1}{2\pi}\int\left[\int_{\mathbb{R}} e^{-it(y-x)}e^{-\sigma^2t^2/2}\,\mathrm{d}t\right]\mathrm{d}\rho(x)\\
 &=\frac{1}{2\pi}\int_{\mathbb{R}}e^{-ity}e^{-\sigma^2t^2/2}
 \left[\int e^{itx}\,\mathrm{d}\rho(x)\right]\mathrm{d}t\\
-&=\frac{1}{2\pi}\int_{\mathbb{R}}e^{-ity}e^{-\sigma^2t^2/2}\varphi_\rho(t)\,\mathrm{d}t .
+&=\frac{1}{2\pi}\int_{\mathbb{R}}e^{-ity}e^{-\sigma^2t^2/2}\varphi_\rho(t)\,\mathrm{d}t \; .
 \end{split}
 $$
 
-Fubini's theorem applies because the integral of the absolute value before the factor $1/(2\pi)$ is $\int_{\mathbb{R}}e^{-\sigma^2t^2/2}\,\mathrm{d}t=\sqrt{2\pi}/\sigma$. By $\eqref{eq:mgf-uniq-fourier}$ the densities for $\mu$ and $\lambda$ coincide for every $\sigma>0$.
+Fubini's theorem applies, because the integral of the absolute value before the factor $1/(2\pi)$ is $\int_{\mathbb{R}}e^{-\sigma^2t^2/2}\,\mathrm{d}t=\sqrt{2\pi}/\sigma$. By $\eqref{eq:mgf-uniq-fourier}$ the densities for $\mu$ and $\lambda$ coincide for every $\sigma > 0$.
 
 Take $Z$ independent of $(X,Y)$. At a common continuity point $c$ of the two distribution functions, $X$ and $Y$ each equal $c$ with probability zero. The indicators of $X+\sigma Z\leq c$ and $Y+\sigma Z\leq c$ converge almost surely to the respective indicators for $X$ and $Y$. Bounded convergence yields
 
 $$ \label{eq:mgf-uniq-cdf}
 \begin{split}
-\mathrm{Pr}(X\leq c)&=\lim_{\sigma\downarrow0}\mathrm{Pr}(X+\sigma Z\leq c)\\
-&=\lim_{\sigma\downarrow0}\mathrm{Pr}(Y+\sigma Z\leq c)=\mathrm{Pr}(Y\leq c).
+\mathrm{Pr}(X\leq c)&=\lim_{\sigma\downarrow 0}\mathrm{Pr}(X+\sigma Z\leq c)\\
+&=\lim_{\sigma\downarrow 0}\mathrm{Pr}(Y+\sigma Z\leq c)=\mathrm{Pr}(Y\leq c) \; .
 \end{split}
 $$
 
