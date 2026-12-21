@@ -2,7 +2,9 @@
 layout: proof
 mathjax: true
 
-author: "OpenAI Codex for apolmig"
+author: "apolmig"
+affiliation: ""
+e_mail: ""
 date: 2026-11-30 01:42:00
 
 title: "Derivation of the Akaike information criterion"
@@ -27,62 +29,151 @@ sources:
     doi: "10.1017/CBO9780511790485.003"
     url: "https://doi.org/10.1017/CBO9780511790485.003"
 
-proof_id: "P583"
+proof_id: "P594"
 shortcut: "aic-der"
 username: "apolmig"
 ---
 
 
-**Theorem:** Let $X$ and $Y$ be independent samples of $n$ independent observations from the same density $f_{\theta_0}$ in a model with $k$ free parameters. Write $\ell_X(\theta)=\sum_{i=1}^n\log f_\theta(X_i)$ for the [log-likelihood](/D/llf), and let $\hat\theta$ be its [maximum likelihood estimator](/D/mle), fitted using $X$.
+**Theorem:** Let $X$ and $Y$ be independent samples of $n$ independent observations from the same density $f_{\theta_0}$ in a model of fixed dimension $k$. Let $\ell_X(\theta)=\sum_i\ln f_\theta(X_i)$ be the [log-likelihood](/D/llf), $\hat{\theta}$ its [maximizer](/D/mle) and $q(\theta)=\mathrm{E}[\ln f_\theta(X_1)]$, with the expectation taken at $\theta_0$.
 
-Assume $k$ is fixed, the true parameter is interior, and the fitted maximum is interior and consistent. The model has common support and finite, nonsingular Fisher information. Assume the expected log-likelihoods below are finite and derivatives may pass under the density integral. At the fitted maximum assume the normalized score expansion in $\eqref{eq:aic-score}$ has a remainder tending to zero in mean square, and the two log-likelihood expansions in $\eqref{eq:aic-quadratic}$ have remainders tending to zero in absolute mean.
+Suppose $\theta_0$ and the consistent fit $\hat{\theta}$ are interior. Assume common support, positive densities there, finite expected log-likelihoods and twice continuous differentiability along the segment from $\theta_0$ to $\hat{\theta}$. Assume both differentiations may pass under the integrals defining the normalization and $q$ near $\theta_0$, and the per-observation information $I$ is finite and positive definite.
 
-Then the expected [Akaike information criterion](/D/aic) estimates the expected [deviance](/D/dev) on the fresh sample $Y$ as $n$ increases,
+For clarity, impose the following sufficient moment conditions for the Taylor remainders. Put $h=\sqrt{n}(\hat{\theta}-\theta_0)$, $\theta_t=\theta_0+th/\sqrt{n}$ and
+
+$$ \label{eq:aic-bounds}
+\begin{split}
+J_X(t)&=-n^{-1}\nabla^2\ell_X(\theta_t),\qquad J_q(t)=-\nabla^2 q(\theta_t),\\
+B_n&=\sup_{0\leq t\leq1}\left(\lVert J_X(t)-I\rVert+\lVert J_q(t)-I\rVert\right).
+\end{split}
+$$
+
+Use the Euclidean vector norm and associated matrix norm. Assume $\mathrm{E}[\lVert h\rVert^4]=O(1)$ and $\mathrm{E}[B_n^4]\to0$. Then the [Akaike information criterion](/D/aic) is asymptotically unbiased for expected [deviance](/D/dev) on the fresh sample,
 
 $$ \label{eq:aic-der}
-\mathrm{E}_X\!\left[-2\ell_X(\hat\theta)+2k\right]
-=\mathrm{E}_{X,Y}\!\left[-2\ell_Y(\hat\theta)\right]+o(1)
-\quad\text{as } n\to\infty.
+\mathrm{E}_X[-2\ell_X(\hat{\theta})+2k]
+=\mathrm{E}_{X,Y}[-2\ell_Y(\hat{\theta})]+o(1).
 $$
 
-**Proof:** Let $q(\theta)=\mathrm{E}[\log f_\theta(X_1)]$, taking the expectation under the true parameter $\theta_0$. Conditional on the training data, $\hat\theta$ is fixed and each $Y_i$ is a fresh draw, so $\mathrm{E}[\ell_Y(\hat\theta)\mid X]=nq(\hat\theta)$. Moreover, $q(\theta_0)-q(\theta)$ is the [Kullback-Leibler divergence](/D/kl) from $f_{\theta_0}$ to $f_\theta$. This identifies the predictive target in \eqref{eq:aic-der}.
 
-Write $s(x)=\nabla_\theta\log f_\theta(x)$ evaluated at $\theta_0$. Differentiating $\int f_\theta(x)\,\mathrm{d}x=1$ once gives $\mathrm{E}[s(X_1)]=0$. Differentiating twice and using $\nabla^2 f=f\bigl(\nabla^2\log f+(\nabla\log f)(\nabla\log f)^\top\bigr)$ gives the per-observation information identity
+**Proof:** Given $X$, the fit is fixed and the $Y_i$ are fresh draws. Thus $\mathrm{E}[\ell_Y(\hat{\theta})\mid X]=nq(\hat{\theta})$. We will compute the expected difference between $\ell_X(\hat{\theta})$ and $nq(\hat{\theta})$.
+
+Write $s_\theta(x)=\nabla\ln f_\theta(x)$ and $H_\theta(x)=\nabla^2\ln f_\theta(x)$. Differentiating the normalization once gives
+
+$$ \label{eq:aic-zero}
+\begin{split}
+0&=\nabla\int f_\theta(x)\,\mathrm{d}x
+=\int\nabla f_\theta(x)\,\mathrm{d}x\\
+&=\int f_\theta(x)s_\theta(x)\,\mathrm{d}x
+=\mathrm{E}_\theta[s_\theta(X_1)].
+\end{split}
+$$
+
+Differentiating again, the product rule gives two terms,
+
+$$ \label{eq:aic-info}
+\begin{split}
+0&=\int\nabla^2 f_\theta(x)\,\mathrm{d}x\\
+&=\int\left[s_\theta(x)(\nabla f_\theta(x))^\mathrm{T}
++f_\theta(x)H_\theta(x)\right]\mathrm{d}x\\
+&=\mathrm{E}_\theta\left[s_\theta(X_1)s_\theta(X_1)^\mathrm{T}+H_\theta(X_1)\right].
+\end{split}
+$$
+
+In $q$ the averaging law stays fixed at $\theta_0$. With $s=s_{\theta_0}$ and $Z=n^{-1/2}\sum_i s(X_i)$, these identities imply
 
 $$ \label{eq:aic-information}
-I=\mathrm{E}[s(X_1)s(X_1)^\top]=-\nabla^2 q(\theta_0).
+\begin{split}
+\nabla q(\theta_0)&=\mathrm{E}[s(X_1)]=0,\\
+-\nabla^2 q(\theta_0)&=-\mathrm{E}[H_{\theta_0}(X_1)]
+=\mathrm{E}[s(X_1)s(X_1)^\mathrm{T}]=I,\\
+\mathrm{E}[ZZ^\mathrm{T}]&=\frac1n\sum_{i,j}\mathrm{E}[s(X_i)s(X_j)^\mathrm{T}]
+=\frac1n\sum_i I=I .
+\end{split}
 $$
 
-Let $Z=n^{-1/2}\sum_{i=1}^n s(X_i)$ and $h=\sqrt n(\hat\theta-\theta_0)$. Independence of the observations and the zero score mean give $\mathrm{E}[ZZ^\top]=I$. Expanding the fitted score about the true parameter and replacing the normalized negative Hessian by its limit $I$ gives
+The cross terms vanish by independence and the zero score mean. Integrating the score derivative along $\theta_t$ gives
 
 $$ \label{eq:aic-score}
-0=n^{-1/2}\nabla\ell_X(\hat\theta)=Z-Ih+r_s.
+\begin{split}
+0&=n^{-1/2}\nabla\ell_X(\hat{\theta})\\
+&=Z+\int_0^1 n^{-1}\nabla^2\ell_X(\theta_t)h\,\mathrm{d}t\\
+&=Z-Ih+r_s,\qquad
+r_s=\int_0^1[I-J_X(t)]h\,\mathrm{d}t .
+\end{split}
 $$
 
-The score remainder satisfies $\mathrm{E}\lVert r_s\rVert^2\to0$ by assumption. Then $h=I^{-1}Z+I^{-1}r_s$. Since $\mathrm{E}\lVert Z\rVert^2=\operatorname{tr}(I)$ is finite, the Cauchy-Schwarz inequality gives $\mathrm{E}[Z^\top I^{-1}r_s]=o(1)$.
+Thus $\lVert r_s\rVert\leq B_n\lVert h\rVert$. Cauchy-Schwarz and the assumed fourth moments yield
 
-Next expand the training log-likelihood and the mean fresh-sample log-likelihood about $\theta_0$. The training score contributes the linear term $Z^\top h$. The fresh-sample linear term vanishes because $\nabla q(\theta_0)=0$. Using \eqref{eq:aic-information} for the common quadratic term gives
+$$ \label{eq:aic-score-bound}
+\mathrm{E}\lVert r_s\rVert^2\leq
+(\mathrm{E}B_n^4)^{1/2}(\mathrm{E}\lVert h\rVert^4)^{1/2}=o(1).
+$$
+
+For the values of the two objectives, Taylor's integral remainder has weight $1-t$. Since $\int_0^1(1-t)\,\mathrm{d}t=1/2$, we obtain
 
 $$ \label{eq:aic-quadratic}
 \begin{split}
-\ell_X(\hat\theta)-\ell_X(\theta_0)
-  &= Z^\top h-\tfrac12 h^\top I h+r_X,\\
-nq(\hat\theta)-nq(\theta_0)
-  &= -\tfrac12 h^\top I h+r_q.
+\ell_X(\hat{\theta})-\ell_X(\theta_0)
+&= Z^\mathrm{T}h-\int_0^1(1-t)h^\mathrm{T}J_X(t)h\,\mathrm{d}t\\
+&= Z^\mathrm{T}h-\tfrac12 h^\mathrm{T} I h+r_X,\\
+nq(\hat{\theta})-nq(\theta_0)
+&=\sqrt{n}\nabla q(\theta_0)^\mathrm{T}h
+-\int_0^1(1-t)h^\mathrm{T}J_q(t)h\,\mathrm{d}t\\
+&=-\tfrac12 h^\mathrm{T} I h+r_q .
 \end{split}
 $$
 
-The likelihood remainder assumption gives $\mathrm{E}\lvert r_X\rvert+\mathrm{E}\lvert r_q\rvert\to0$. Subtract the second line of \eqref{eq:aic-quadratic} from the first and use $\mathrm{E}[\ell_X(\theta_0)]=nq(\theta_0)$. By \eqref{eq:aic-score}, the expected advantage of evaluating the fitted model on its training sample is
+For $j=X,q$ we have $r_j=\int_0^1(1-t)h^\mathrm{T}[I-J_j(t)]h\,\mathrm{d}t$. Hence
+
+$$ \label{eq:aic-mean-bound}
+\begin{split}
+\mathrm{E}[\lvert r_X\rvert+\lvert r_q\rvert]
+&\leq\tfrac12\mathrm{E}[B_n\lVert h\rVert^2]\\
+&\leq\tfrac12(\mathrm{E}B_n^2)^{1/2}(\mathrm{E}\lVert h\rVert^4)^{1/2}=o(1).
+\end{split}
+$$
+
+Subtract the two expansions. Their quadratic terms cancel and $\mathrm{E}[\ell_X(\theta_0)]=nq(\theta_0)$. Substituting $h=I^{-1}(Z+r_s)$ from $\eqref{eq:aic-score}$ gives
 
 $$ \label{eq:aic-optimism}
 \begin{split}
-\mathrm{E}[\ell_X(\hat\theta)-nq(\hat\theta)]
- &= \mathrm{E}[Z^\top h]+o(1)\\
- &= \operatorname{tr}\!\left(I^{-1}\mathrm{E}[ZZ^\top]\right)+o(1)\\
- &= k+o(1).
+\mathrm{E}[\ell_X(\hat{\theta})-nq(\hat{\theta})]
+&=\mathrm{E}[Z^\mathrm{T}h]+o(1)\\
+&=\mathrm{tr}(I^{-1}\mathrm{E}[ZZ^\mathrm{T}])
++\mathrm{E}[Z^\mathrm{T}I^{-1}r_s]+o(1)\\
+&=k+o(1).
 \end{split}
 $$
 
-Multiplying by $-2$ and moving the resulting penalty $2k$ to the training side proves \eqref{eq:aic-der}.
+Indeed the absolute cross term in expectation is bounded by $\lVert I^{-1}\rVert\sqrt{\mathrm{tr}(I)\,\mathrm{E}\lVert r_s\rVert^2}=o(1)$. Multiplication by $-2$ gives $\eqref{eq:aic-der}$.
 
-For example, consider fitting a single normal mean with known variance $\sigma^2$. The expected training residual sum of squares is $(n-1)\sigma^2$, since centering at $\bar X$ subtracts $n(\bar X-\mu)^2$ from the sum centered at the true mean $\mu$. For each fresh observation, independence gives $\mathrm{E}[(Y_i-\bar X)^2]=\sigma^2+\sigma^2/n$, so the expected fresh-sample sum is $(n+1)\sigma^2$. Dividing the difference by $\sigma^2$ gives exactly two units of deviance for this one fitted parameter.
+**Normal example.** Fit a single mean $\mu$ with known variance $\sigma^2$. The fit is $\bar{X}$, with variance $\sigma^2/n$. Since $\sum_i(X_i-\mu)=n(\bar{X}-\mu)$,
+
+$$ \label{eq:aic-training}
+\begin{split}
+\sum_i(X_i-\bar{X})^2
+&=\sum_i(X_i-\mu)^2-2(\bar{X}-\mu)\sum_i(X_i-\mu)+n(\bar{X}-\mu)^2\\
+&=\sum_i(X_i-\mu)^2-n(\bar{X}-\mu)^2,\\
+\mathrm{E}\left[\sum_i(X_i-\bar{X})^2\right]
+&=n\sigma^2-n\sigma^2/n=(n-1)\sigma^2 .
+\end{split}
+$$
+
+For a fresh sample, independence makes the expected cross product zero,
+
+$$ \label{eq:aic-test}
+\begin{split}
+\mathrm{E}\left[\sum_i(Y_i-\bar{X})^2\right]
+&=\sum_i\left[\mathrm{E}[(Y_i-\mu)^2]-2\mathrm{E}(Y_i-\mu)\mathrm{E}(\bar{X}-\mu)
++\mathrm{E}[(\bar{X}-\mu)^2]\right]\\
+&=n(\sigma^2+\sigma^2/n)=(n+1)\sigma^2 .
+\end{split}
+$$
+
+The common term $n\ln(2\pi\sigma^2)$ in the two deviances cancels. Their expected difference is exactly
+
+$$ \label{eq:aic-normal}
+\mathrm{E}[-2\ell_Y(\bar{X})+2\ell_X(\bar{X})]
+=\frac{(n+1)\sigma^2-(n-1)\sigma^2}{\sigma^2}=2 .
+$$
