@@ -111,6 +111,7 @@ Templates: **[Proof](/P/-temp-)** – *[Definition](/D/-temp-)*
 - **[Moment-generating function of arbitrary function](/P/mgf-fct)**
 - **[Moment-generating function of linear transformation](/P/mgf-ltt)**
 - **[Moment-generating function of linear combination](/P/mgf-lincomb)**
+- **[Uniqueness of the moment-generating function](/P/mgf-uniq)**
 ### Probability-generating function
 - *[Definition](/D/pgf)*
 - **[Probability-generating function in terms of expected value](/P/pgf-mean)**
@@ -718,6 +719,7 @@ Templates: **[Proof](/P/-temp-)** – *[Definition](/D/-temp-)*
 - **[Regression line includes center of mass](/P/slr-comp)**
 - **[Projection of data point to regression line](/P/slr-proj)**
 - **[Confidence interval for mean response](/P/slr-meanci)**
+- **[Prediction interval for a new response](/P/slr-predint)**
 - **[Sums of squares](/P/slr-sss)**
 - **[Partition of sums of squares](/P/slr-pss)**
 - **[Transformation matrices](/P/slr-mat)**
