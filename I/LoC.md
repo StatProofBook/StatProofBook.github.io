@@ -232,6 +232,9 @@ Templates: **[Proof](/P/-temp-)** – *[Definition](/D/-temp-)*
 - **[First standardized moment is zero](/P/momstand-1st)**
 - **[Second standardized moment is one](/P/momstand-2nd)**
 - **[Third standardized moment is skewness](/P/momstand-3rd)**
+### Exponential family
+- *[Definition](/D/expfam)*
+- **[Existence of a conjugate prior](/P/expfam-prior)**
 ## Information theory
 ### Shannon entropy
 - *[Definition](/D/ent)*
@@ -356,6 +359,8 @@ Templates: **[Proof](/P/-temp-)** – *[Definition](/D/-temp-)*
 - *[Variational Bayes](/D/vb)*
 - **[Decomposition of the free energy](/P/fren-dec)**
 - **[Free energy is lower bound on log model evidence](/P/fren-lme)**
+- *[Mean-field approximation](/D/mfa)*
+- **[Optimal mean-field coordinate update](/P/vb-mfa)**
 ### Markov chains
 - *[Markov chain Monte Carlo](/D/mcmc)*
 - *[Gibbs sampling](/D/gs)*
