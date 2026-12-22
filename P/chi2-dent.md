@@ -32,7 +32,7 @@ $$ \label{eq:chi2-dent}
 h_k = a + \ln (2\Gamma(a)) + (1-a)\,\psi(a) \; ,
 $$
 
-where $\psi(a)=\Gamma'(a)/\Gamma(a)$ is the digamma function. In particular,
+where $\psi(a)=\Gamma^{\prime}(a)/\Gamma(a)$ is the digamma function. In particular,
 
 $$ \label{eq:chi2-dent-step}
 h_{k+2}-h_k = \ln a - \psi(a) > 0 \; .
