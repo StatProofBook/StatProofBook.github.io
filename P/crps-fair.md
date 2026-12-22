@@ -33,7 +33,7 @@ username: "Leonhard-BI1XLN"
 ---
 
 
-**Theorem:** Let $X_1,\ldots,X_m$ be an ensemble of $m\geq 2$ [independent and identically distributed](/D/iid) draws from a forecast distribution $F$ on $\mathbb{R}$ with $\mathrm{E}|X_1|<\infty$. Write $F_m$ for their [empirical distribution function](/D/ecdf) and fix an observation $y\in\mathbb{R}$. For the [continuous ranked probability score](/D/crps) $S$ in the larger-is-better convention, the [bias](/D/est-bias) from using the ensemble to estimate $S(F,y)$ is
+**Theorem:** Let $X_1,\ldots,X_m$ be an ensemble of $m\geq 2$ [independent and identically distributed](/D/iid) draws from a forecast distribution $F$ on $\mathbb{R}$ with $\mathrm{E}\lvert X_1\rvert<\infty$. Write $F_m$ for their [empirical distribution function](/D/ecdf) and fix an observation $y\in\mathbb{R}$. For the [continuous ranked probability score](/D/crps) $S$ in the larger-is-better convention, the [bias](/D/est-bias) from using the ensemble to estimate $S(F,y)$ is
 
 $$ \label{eq:crps-fair-bias}
 \mathrm{E}[S(F_m,y)]-S(F,y)=-\frac{\mathrm{E}|X_1-X_2|}{2m} .
@@ -50,7 +50,7 @@ $$
 All expectations here are over the ensemble at fixed $y$. The correction applies when the target is the score of the distribution that generated the ensemble. If the forecast itself is the discrete distribution $F_m$, its score is simply $S(F_m,y)$.
 
 
-**Proof:** Set $I_i(t)=\mathbf{1}_{\lbrace X_i\leq t\rbrace}$ and $J(t)=\mathbf{1}_{\lbrace y\leq t\rbrace}$. At each threshold the mean of the $I_i(t)$ is $F_m(t)$. Expanding the squares around this mean gives
+**Proof:** Set $I_i(t)=\mathbf{1} _{\lbrace X_i\leq t\rbrace}$ and $J(t)=\mathbf{1} _{\lbrace y\leq t\rbrace}$. At each threshold the mean of the $I_i(t)$ is $F_m(t)$. Expanding the squares around this mean gives
 
 $$ \label{eq:crps-fair-squares}
 \big(F_m(t)-J(t)\big)^2
@@ -71,6 +71,6 @@ $$ \label{eq:crps-fair-pop}
 S(F,y)=\tfrac{1}{2}\mathrm{E}|X_1-X_2|-\mathrm{E}|X_1-y| .
 $$
 
-The pairwise sum in \eqref{eq:crps-fair-finite} contains $m(m-1)/2$ terms with the same expectation. Its coefficient $1/m^2$ therefore gives $(m-1)/(2m)$ times $\mathrm{E}|X_1-X_2|$, proving \eqref{eq:crps-fair-bias}. Using $1/[m(m-1)]$ instead gives exactly the coefficient $1/2$ in \eqref{eq:crps-fair-pop}.
+The pairwise sum in \eqref{eq:crps-fair-finite} contains $m(m-1)/2$ terms with the same expectation. Its coefficient $1/m^2$ therefore gives $(m-1)/(2m)$ times $\mathrm{E}\lvert X_1-X_2\rvert$, proving \eqref{eq:crps-fair-bias}. Using $1/[m(m-1)]$ instead gives exactly the coefficient $1/2$ in \eqref{eq:crps-fair-pop}.
 
 Finally, each sorted distance is the sum of its intervening gaps. The gap after position $k$ occurs in exactly $k(m-k)$ pairs, with $k$ choices on its left and $m-k$ on its right. Tied values contribute zero gap. This gives \eqref{eq:crps-fair-est} and lets one evaluate the pairwise term in a single pass after sorting.

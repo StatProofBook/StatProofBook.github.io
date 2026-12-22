@@ -36,4 +36,4 @@ $$
 
 At each threshold $t$, the forecast assigns probability $F(t)$ to the event that the outcome is at most $t$. The integrand with its minus sign is the binary [Brier score](/D/bsr) for that event. The alternative convention in which smaller values are better reports $-S(F,y)$.
 
-For example, if the forecast assigns probability one to $x$, the two [indicators](/D/ind-fct) differ only on the interval from $\min(x,y)$ inclusive to $\max(x,y)$ exclusive. The score is then $-|x-y|$.
+For example, if the forecast assigns probability one to $x$, the two [indicators](/D/ind-fct) differ only on the interval from $\min(x,y)$ inclusive to $\max(x,y)$ exclusive. The score is then $-\lvert x-y\rvert$.
