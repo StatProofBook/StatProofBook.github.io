@@ -50,7 +50,7 @@ $$ \label{eq:mlr-press-replace}
                  + \big(x_i^\mathrm{T}\hat\beta_{-i}-x_i^\mathrm{T}b\big)^2 .
 $$
 
-At $b=\hat\beta_{-i}$ the first term attains its minimum and the second term vanishes. Thus $\hat\beta_{-i}$ is also the least-squares coefficient vector for $y^*$ and $X$. The fitted values for that regression are $Hy^*$. Taking their $i$th component gives
+At $b=\hat\beta_{-i}$ the first term attains its minimum and the second term vanishes. Thus $\hat\beta_{-i}$ is also the least-squares coefficient vector for $y^{\ast}$ and $X$. The fitted values for that regression are $Hy^{\ast}$. Taking their $i$th component gives
 
 $$ \label{eq:mlr-press-refit}
 x_i^\mathrm{T}\hat\beta_{-i} = (Hy^*)_i
