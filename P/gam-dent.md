@@ -36,7 +36,7 @@ $$
 Then, the [differential entropy](/D/dent) of $X$ in nats is
 
 $$ \label{eq:gam-dent}
-\mathrm{h}(X) = a + \ln \Gamma(a) + (1-a) \cdot \psi(a) + \ln b \; .
+\mathrm{h}(X) = a + \ln \Gamma(a) + (1-a) \cdot \psi(a) - \ln b \; .
 $$
 
 
