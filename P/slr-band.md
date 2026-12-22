@@ -94,7 +94,7 @@ $$ \label{eq:slr-band-max}
    =\frac{R\cos D}{\sqrt{Q/\nu}} \; .
 $$
 
-This follows because $|\cos(\Phi-\theta)|$ is the cosine of the distance modulo $\pi$, which lies in $[0,\pi/2]$. Taking the closure preserves the supremum by continuity.
+This follows because $\lvert\cos(\Phi-\theta)\rvert$ is the cosine of the distance modulo $\pi$, which lies in $[0,\pi/2]$. Taking the closure preserves the supremum by continuity.
 
 For a direction $\phi$ at distance $u<\pi/2$, first condition on $Q$. The tail of $R^2$ at $t\ge 0$ is $\exp(-t/2)$. Integrating over the [chi-squared density](/P/chi2-pdf) of $Q$ gives
 

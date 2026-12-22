@@ -4,6 +4,19 @@ title: "Proof by Author"
 ---
 
 
+### 15959130337-cmd (1 proof)
+
+- [Conditional allocation of Poisson counts, given total count](/P/poissexp-condtot)
+
+### 916daigo (2 proofs)
+
+- [Maximum likelihood estimation for the probit model](/P/probit-mle)
+- [Relationship between the Pareto and exponential distribution](/P/pareto-exp)
+
+### ACR97 (1 proof)
+
+- [Expected value of a finite-population order statistic](/P/mean-fpos)
+
 ### adkipnis (1 proof)
 
 - [Covariance matrix of the multinomial distribution](/P/mult-cov)
@@ -18,6 +31,15 @@ title: "Proof by Author"
 - [Leave-one-out posterior predictive density is harmonic mean of the likelihood](/P/cv-loo)
 - [Posterior predictive distribution is a marginal distribution of the joint likelihood](/P/postpred-jl)
 
+### apolmig (6 proofs)
+
+- [Derivation of the Akaike information criterion](/P/aic-der)
+- [Expected number of draws to collect every coupon type](/P/coupon-mean)
+- [Prediction interval for a new response in simple linear regression](/P/slr-newpi)
+- [Probability of a shared birthday](/P/bday-prob)
+- [Uniqueness of the moment-generating function](/P/mgf-uniq)
+- [Wilks' theorem for nested regular models](/P/llr-wilks)
+
 ### AtticKnight (4 proofs)
 
 - [Central limit theorem for independent and identically distributed observations](/P/clt-iid)
@@ -28,6 +50,10 @@ title: "Proof by Author"
 ### Emptybiu (1 proof)
 
 - [Differential entropy of the arcsine distribution](/P/arcsin-dent)
+
+### fkaleo (1 proof)
+
+- [Mode of the von Mises distribution](/P/vm-mode)
 
 ### jdonland (1 proof)
 
@@ -608,6 +634,10 @@ title: "Proof by Author"
 
 - [The expected value minimizes the mean squared error](/P/mean-mse)
 - [The median minimizes the mean absolute error](/P/med-mae)
+
+### saschascherpf-bot (1 proof)
+
+- [Raw moments of the standard arcsine distribution](/P/arcsin-momraw)
 
 ### StatProofBook (1 proof)
 

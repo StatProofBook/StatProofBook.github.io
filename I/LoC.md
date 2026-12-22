@@ -111,6 +111,7 @@ Templates: **[Proof](/P/-temp-)** – *[Definition](/D/-temp-)*
 - **[Moment-generating function of arbitrary function](/P/mgf-fct)**
 - **[Moment-generating function of linear transformation](/P/mgf-ltt)**
 - **[Moment-generating function of linear combination](/P/mgf-lincomb)**
+- **[Uniqueness of the moment-generating function](/P/mgf-uniq)**
 ### Probability-generating function
 - *[Definition](/D/pgf)*
 - **[Probability-generating function in terms of expected value](/P/pgf-mean)**
@@ -140,6 +141,7 @@ Templates: **[Proof](/P/-temp-)** – *[Definition](/D/-temp-)*
 - **[Chebyshev's inequality](/P/cheb-ineq)**
 - **[Weak law of large numbers](/P/mean-wlln)**
 - **[Expected value minimizes squared error](/P/mean-mse)**
+- **[Finite-population order statistic](/P/mean-fpos)**
 - *[Sample mean](/D/mean-samp)*
 - **[Linearity of the sample mean](/P/meansamp-lin)**
 - *[Circular expected value](/D/mean-circ)*
@@ -296,6 +298,7 @@ Templates: **[Proof](/P/-temp-)** – *[Definition](/D/-temp-)*
 - **[MLE can be biased](/P/mle-bias)**
 - *[Likelihood ratio](/D/lr)*
 - *[Log-likelihood ratio](/D/llr)*
+- **[Wilks' theorem](/P/llr-wilks)**
 - *[Method of moments](/D/mome)*
 ### Statistical hypotheses
 - *[Statistical hypothesis](/D/hyp)*
@@ -353,6 +356,9 @@ Templates: **[Proof](/P/-temp-)** – *[Definition](/D/-temp-)*
 - *[Variational Bayes](/D/vb)*
 - **[Decomposition of the free energy](/P/fren-dec)**
 - **[Free energy is lower bound on log model evidence](/P/fren-lme)**
+### Markov chains
+- *[Markov chain Monte Carlo](/D/mcmc)*
+- *[Gibbs sampling](/D/gs)*
 ## Machine learning
 ### Scoring rules
 - *[Scoring rule](/D/sr)*
@@ -541,6 +547,7 @@ Templates: **[Proof](/P/-temp-)** – *[Definition](/D/-temp-)*
 - **[Variance](/P/beta-var)**
 ### Arcsine distribution
 - **[Cumulative distribution function](/P/arcsin-cdf)**
+- **[Raw moments](/P/arcsin-momraw)**
 - **[Differential entropy](/P/arcsin-dent)**
 ### Wald distribution
 - *[Definition](/D/wald)*
@@ -562,7 +569,11 @@ Templates: **[Proof](/P/-temp-)** – *[Definition](/D/-temp-)*
 - *[Definition](/D/vm)*
 - **[Relationship to bivariate normal distribution](/P/vm-bvn)**
 - **[Probability density function](/P/vm-pdf)**
+- **[Mode](/P/vm-mode)**
 - **[Full width at half maximum](/P/vm-fwhm)**
+### Pareto distribution
+- *[Definition](/D/pareto)*
+- **[Relationship to the exponential distribution](/P/pareto-exp)**
 ## Multivariate continuous distributions
 ### Multivariate normal distribution
 - *[Definition](/D/mvn)*
@@ -708,6 +719,7 @@ Templates: **[Proof](/P/-temp-)** – *[Definition](/D/-temp-)*
 - **[Regression line includes center of mass](/P/slr-comp)**
 - **[Projection of data point to regression line](/P/slr-proj)**
 - **[Confidence interval for mean response](/P/slr-meanci)**
+- **[Prediction interval for a new response](/P/slr-newpi)**
 - **[Sums of squares](/P/slr-sss)**
 - **[Partition of sums of squares](/P/slr-pss)**
 - **[Transformation matrices](/P/slr-mat)**
@@ -872,6 +884,10 @@ Templates: **[Proof](/P/-temp-)** – *[Definition](/D/-temp-)*
 - **[Posterior distribution](/P/poissexp-post)**
 - **[Posterior predictive distribution](/P/poissexp-postpred)**
 - **[Log model evidence](/P/poissexp-lme)**
+- **[Conditional allocation given total](/P/poissexp-condtot)**
+### Other data sets
+- **[Birthday problem](/P/bday-prob)**
+- **[Coupon collector's problem](/P/coupon-mean)**
 ## Frequency data
 ### Beta-distributed data
 - *[Definition](/D/beta-data)*
@@ -892,6 +908,9 @@ Templates: **[Proof](/P/-temp-)** – *[Definition](/D/-temp-)*
 - *[Definition](/D/logreg)*
 - **[Probability and log-odds](/P/logreg-pnlo)**
 - **[Log-odds and probability](/P/logreg-lonp)**
+### Probit model
+- *[Definition](/D/probit)*
+- **[Maximum likelihood estimation](/P/probit-mle)**
 
 # Chapter IV: Model Selection
 ## Goodness-of-fit measures
@@ -921,6 +940,7 @@ Templates: **[Proof](/P/-temp-)** – *[Definition](/D/-temp-)*
 ## Classical information criteria
 ### Akaike information criterion
 - *[Definition](/D/aic)*
+- **[Derivation](/P/aic-der)**
 - *[Corrected AIC](/D/aicc)*
 - **[Corrected AIC and uncorrected AIC](/P/aicc-aic)**
 - **[Corrected AIC and maximum log-likelihood](/P/aicc-mll)**

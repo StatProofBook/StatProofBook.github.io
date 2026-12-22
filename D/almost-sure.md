@@ -32,10 +32,10 @@ $$ \label{eq:almost-sure}
 p(E) = 1 \; .
 $$
 
-It may fail only on an event of [probability zero](/P/prob-emp). In particular, [random variables](/D/rvar) $Z$ and $W$ are equal almost surely, if
+It may fail only on an event of [probability zero](/P/prob-emp). In particular, [random variables](/D/rvar) $X$ and $Y$ are equal almost surely, if
 
 $$ \label{eq:almost-sure-equality}
-\mathrm{Pr}(Z = W) = 1 \; .
+\mathrm{Pr}(X = Y) = 1 \; .
 $$
 
-The [probability distribution](/D/dist) must be specified: For a statement about [data](/D/data) $X$, this is the distribution of $X$ under the [stated model](/D/gm).
+The [probability distribution](/D/dist) must be specified: For a statement about [data](/D/data) $Y$, this is the distribution of $Y$ under the [stated model](/D/gm).

@@ -136,6 +136,7 @@ title: "Table of Contents"
    &emsp;&ensp; 1.10.3. **[Moment-generating function of arbitrary function](/P/mgf-fct)** <br>
    &emsp;&ensp; 1.10.4. **[Moment-generating function of linear transformation](/P/mgf-ltt)** <br>
    &emsp;&ensp; 1.10.5. **[Moment-generating function of linear combination](/P/mgf-lincomb)** <br>
+   &emsp;&ensp; 1.10.6. **[Uniqueness of the moment-generating function](/P/mgf-uniq)** <br>
    
    <p id="Probability-generating function"></p>
    1.11. Probability-generating function <br>
@@ -173,15 +174,16 @@ title: "Table of Contents"
    &emsp;&ensp; 1.14.12. **[Chebyshev's inequality](/P/cheb-ineq)** <br>
    &emsp;&ensp; 1.14.13. **[Weak law of large numbers](/P/mean-wlln)** <br>
    &emsp;&ensp; 1.14.14. **[Expected value minimizes squared error](/P/mean-mse)** <br>
-   &emsp;&ensp; 1.14.15. *[Sample mean](/D/mean-samp)* <br>
-   &emsp;&ensp; 1.14.16. **[Linearity of the sample mean](/P/meansamp-lin)** <br>
-   &emsp;&ensp; 1.14.17. *[Circular expected value](/D/mean-circ)* <br>
-   &emsp;&ensp; 1.14.18. **[Circular sample mean](/P/meancirc-samp)** <br>
-   &emsp;&ensp; 1.14.19. *[Expected value of a random vector](/D/mean-rvec)* <br>
-   &emsp;&ensp; 1.14.20. **[Expectation of a quadratic form](/P/mean-qf)** <br>
-   &emsp;&ensp; 1.14.21. **[Expectation of a bilinear form](/P/mean-blf)** <br>
-   &emsp;&ensp; 1.14.22. *[Expected value of a random matrix](/D/mean-rmat)* <br>
-   &emsp;&ensp; 1.14.23. **[Expectation of a trace](/P/mean-tr)** <br>
+   &emsp;&ensp; 1.14.15. **[Finite-population order statistic](/P/mean-fpos)** <br>
+   &emsp;&ensp; 1.14.16. *[Sample mean](/D/mean-samp)* <br>
+   &emsp;&ensp; 1.14.17. **[Linearity of the sample mean](/P/meansamp-lin)** <br>
+   &emsp;&ensp; 1.14.18. *[Circular expected value](/D/mean-circ)* <br>
+   &emsp;&ensp; 1.14.19. **[Circular sample mean](/P/meancirc-samp)** <br>
+   &emsp;&ensp; 1.14.20. *[Expected value of a random vector](/D/mean-rvec)* <br>
+   &emsp;&ensp; 1.14.21. **[Expectation of a quadratic form](/P/mean-qf)** <br>
+   &emsp;&ensp; 1.14.22. **[Expectation of a bilinear form](/P/mean-blf)** <br>
+   &emsp;&ensp; 1.14.23. *[Expected value of a random matrix](/D/mean-rmat)* <br>
+   &emsp;&ensp; 1.14.24. **[Expectation of a trace](/P/mean-tr)** <br>
    
    <p id="Variance"></p>
    1.15. Variance <br>
@@ -368,7 +370,8 @@ title: "Table of Contents"
    &emsp;&ensp; 4.1.5. **[MLE can be biased](/P/mle-bias)** <br>
    &emsp;&ensp; 4.1.6. *[Likelihood ratio](/D/lr)* <br>
    &emsp;&ensp; 4.1.7. *[Log-likelihood ratio](/D/llr)* <br>
-   &emsp;&ensp; 4.1.8. *[Method of moments](/D/mome)* <br>
+   &emsp;&ensp; 4.1.8. **[Wilks' theorem](/P/llr-wilks)** <br>
+   &emsp;&ensp; 4.1.9. *[Method of moments](/D/mome)* <br>
    
    <p id="Statistical hypotheses"></p>
    4.2. Statistical hypotheses <br>
@@ -436,6 +439,11 @@ title: "Table of Contents"
    &emsp;&ensp; 5.3.5. *[Variational Bayes](/D/vb)* <br>
    &emsp;&ensp; 5.3.6. **[Decomposition of the free energy](/P/fren-dec)** <br>
    &emsp;&ensp; 5.3.7. **[Free energy is lower bound on log model evidence](/P/fren-lme)** <br>
+   
+   <p id="Markov chains"></p>
+   5.4. Markov chains <br>
+   &emsp;&ensp; 5.4.1. *[Markov chain Monte Carlo](/D/mcmc)* <br>
+   &emsp;&ensp; 5.4.2. *[Gibbs sampling](/D/gs)* <br>
 
 6. <p id="Machine learning">Machine learning</p>
    
@@ -671,7 +679,8 @@ title: "Table of Contents"
    <p id="Arcsine distribution"></p>
    3.10. Arcsine distribution <br>
    &emsp;&ensp; 3.10.1. **[Cumulative distribution function](/P/arcsin-cdf)** <br>
-   &emsp;&ensp; 3.10.2. **[Differential entropy](/P/arcsin-dent)** <br>
+   &emsp;&ensp; 3.10.2. **[Raw moments](/P/arcsin-momraw)** <br>
+   &emsp;&ensp; 3.10.3. **[Differential entropy](/P/arcsin-dent)** <br>
    
    <p id="Wald distribution"></p>
    3.11. Wald distribution <br>
@@ -698,7 +707,13 @@ title: "Table of Contents"
    &emsp;&ensp; 3.13.1. *[Definition](/D/vm)* <br>
    &emsp;&ensp; 3.13.2. **[Relationship to bivariate normal distribution](/P/vm-bvn)** <br>
    &emsp;&ensp; 3.13.3. **[Probability density function](/P/vm-pdf)** <br>
-   &emsp;&ensp; 3.13.4. **[Full width at half maximum](/P/vm-fwhm)** <br>
+   &emsp;&ensp; 3.13.4. **[Mode](/P/vm-mode)** <br>
+   &emsp;&ensp; 3.13.5. **[Full width at half maximum](/P/vm-fwhm)** <br>
+   
+   <p id="Pareto distribution"></p>
+   3.14. Pareto distribution <br>
+   &emsp;&ensp; 3.14.1. *[Definition](/D/pareto)* <br>
+   &emsp;&ensp; 3.14.2. **[Relationship to the exponential distribution](/P/pareto-exp)** <br>
 
 4. <p id="Multivariate continuous distributions">Multivariate continuous distributions</p>
    
@@ -874,24 +889,25 @@ title: "Table of Contents"
    &emsp;&ensp; 1.4.11. **[Regression line includes center of mass](/P/slr-comp)** <br>
    &emsp;&ensp; 1.4.12. **[Projection of data point to regression line](/P/slr-proj)** <br>
    &emsp;&ensp; 1.4.13. **[Confidence interval for mean response](/P/slr-meanci)** <br>
-   &emsp;&ensp; 1.4.14. **[Sums of squares](/P/slr-sss)** <br>
-   &emsp;&ensp; 1.4.15. **[Partition of sums of squares](/P/slr-pss)** <br>
-   &emsp;&ensp; 1.4.16. **[Transformation matrices](/P/slr-mat)** <br>
-   &emsp;&ensp; 1.4.17. **[Weighted least squares](/P/slr-wls)** (1) <br>
-   &emsp;&ensp; 1.4.18. **[Weighted least squares](/P/slr-wls2)** (2) <br>
-   &emsp;&ensp; 1.4.19. **[Maximum likelihood estimation](/P/slr-mle)** (1) <br>
-   &emsp;&ensp; 1.4.20. **[Maximum likelihood estimation](/P/slr-mle2)** (2) <br>
-   &emsp;&ensp; 1.4.21. **[t-test for intercept parameter](/P/slr-tint)** <br>
-   &emsp;&ensp; 1.4.22. **[t-test for slope parameter](/P/slr-tslo)** <br>
-   &emsp;&ensp; 1.4.23. **[F-test for model comparison](/P/slr-fcomp)** <br>
-   &emsp;&ensp; 1.4.24. **[Sum of residuals is zero](/P/slr-ressum)** <br>
-   &emsp;&ensp; 1.4.25. **[Correlation with covariate is zero](/P/slr-rescorr)** <br>
-   &emsp;&ensp; 1.4.26. **[Residual variance in terms of sample variance](/P/slr-resvar)** <br>
-   &emsp;&ensp; 1.4.27. **[Correlation coefficient in terms of slope estimate](/P/slr-corr)** <br>
-   &emsp;&ensp; 1.4.28. **[Coefficient of determination in terms of correlation coefficient](/P/slr-rsq)** <br>
-   &emsp;&ensp; 1.4.29. **[Conditional expectation and variance under Berkson error model](/P/slrbem-meanvar)** <br>
-   &emsp;&ensp; 1.4.30. **[Population least squares under the Berkson error model](/P/slrbem-popls)** <br>
-   &emsp;&ensp; 1.4.31. **[Least-squares regression line for orthogonal regression](/P/orthreg-ols)** <br>
+   &emsp;&ensp; 1.4.14. **[Prediction interval for a new response](/P/slr-newpi)** <br>
+   &emsp;&ensp; 1.4.15. **[Sums of squares](/P/slr-sss)** <br>
+   &emsp;&ensp; 1.4.16. **[Partition of sums of squares](/P/slr-pss)** <br>
+   &emsp;&ensp; 1.4.17. **[Transformation matrices](/P/slr-mat)** <br>
+   &emsp;&ensp; 1.4.18. **[Weighted least squares](/P/slr-wls)** (1) <br>
+   &emsp;&ensp; 1.4.19. **[Weighted least squares](/P/slr-wls2)** (2) <br>
+   &emsp;&ensp; 1.4.20. **[Maximum likelihood estimation](/P/slr-mle)** (1) <br>
+   &emsp;&ensp; 1.4.21. **[Maximum likelihood estimation](/P/slr-mle2)** (2) <br>
+   &emsp;&ensp; 1.4.22. **[t-test for intercept parameter](/P/slr-tint)** <br>
+   &emsp;&ensp; 1.4.23. **[t-test for slope parameter](/P/slr-tslo)** <br>
+   &emsp;&ensp; 1.4.24. **[F-test for model comparison](/P/slr-fcomp)** <br>
+   &emsp;&ensp; 1.4.25. **[Sum of residuals is zero](/P/slr-ressum)** <br>
+   &emsp;&ensp; 1.4.26. **[Correlation with covariate is zero](/P/slr-rescorr)** <br>
+   &emsp;&ensp; 1.4.27. **[Residual variance in terms of sample variance](/P/slr-resvar)** <br>
+   &emsp;&ensp; 1.4.28. **[Correlation coefficient in terms of slope estimate](/P/slr-corr)** <br>
+   &emsp;&ensp; 1.4.29. **[Coefficient of determination in terms of correlation coefficient](/P/slr-rsq)** <br>
+   &emsp;&ensp; 1.4.30. **[Conditional expectation and variance under Berkson error model](/P/slrbem-meanvar)** <br>
+   &emsp;&ensp; 1.4.31. **[Population least squares under the Berkson error model](/P/slrbem-popls)** <br>
+   &emsp;&ensp; 1.4.32. **[Least-squares regression line for orthogonal regression](/P/orthreg-ols)** <br>
    
    <p id="Multiple linear regression"></p>
    1.5. Multiple linear regression <br>
@@ -1072,6 +1088,12 @@ title: "Table of Contents"
    &emsp;&ensp; 3.6.4. **[Posterior distribution](/P/poissexp-post)** <br>
    &emsp;&ensp; 3.6.5. **[Posterior predictive distribution](/P/poissexp-postpred)** <br>
    &emsp;&ensp; 3.6.6. **[Log model evidence](/P/poissexp-lme)** <br>
+   &emsp;&ensp; 3.6.7. **[Conditional allocation given total](/P/poissexp-condtot)** <br>
+   
+   <p id="Other data sets"></p>
+   3.7. Other data sets <br>
+   &emsp;&ensp; 3.7.1. **[Birthday problem](/P/bday-prob)** <br>
+   &emsp;&ensp; 3.7.2. **[Coupon collector's problem](/P/coupon-mean)** <br>
 
 4. <p id="Frequency data">Frequency data</p>
    
@@ -1105,6 +1127,11 @@ title: "Table of Contents"
    &emsp;&ensp; 6.1.1. *[Definition](/D/logreg)* <br>
    &emsp;&ensp; 6.1.2. **[Probability and log-odds](/P/logreg-pnlo)** <br>
    &emsp;&ensp; 6.1.3. **[Log-odds and probability](/P/logreg-lonp)** <br>
+   
+   <p id="Probit model"></p>
+   6.2. Probit model <br>
+   &emsp;&ensp; 6.2.1. *[Definition](/D/probit)* <br>
+   &emsp;&ensp; 6.2.2. **[Maximum likelihood estimation](/P/probit-mle)** <br>
 
 
 <br>
@@ -1149,9 +1176,10 @@ title: "Table of Contents"
    <p id="Akaike information criterion"></p>
    2.1. Akaike information criterion <br>
    &emsp;&ensp; 2.1.1. *[Definition](/D/aic)* <br>
-   &emsp;&ensp; 2.1.2. *[Corrected AIC](/D/aicc)* <br>
-   &emsp;&ensp; 2.1.3. **[Corrected AIC and uncorrected AIC](/P/aicc-aic)** <br>
-   &emsp;&ensp; 2.1.4. **[Corrected AIC and maximum log-likelihood](/P/aicc-mll)** <br>
+   &emsp;&ensp; 2.1.2. **[Derivation](/P/aic-der)** <br>
+   &emsp;&ensp; 2.1.3. *[Corrected AIC](/D/aicc)* <br>
+   &emsp;&ensp; 2.1.4. **[Corrected AIC and uncorrected AIC](/P/aicc-aic)** <br>
+   &emsp;&ensp; 2.1.5. **[Corrected AIC and maximum log-likelihood](/P/aicc-mll)** <br>
    
    <p id="Bayesian information criterion"></p>
    2.2. Bayesian information criterion <br>

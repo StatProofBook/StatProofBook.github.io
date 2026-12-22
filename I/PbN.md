@@ -591,3 +591,15 @@ title: "Proof by Number"
 | P583 | slrbem-popls | [Population least squares under the Berkson error model in simple linear regression](/P/slrbem-popls) | kjpetrykowski | 2026-11-24 |
 | P584 | slr-meanci | [Point-wise confidence interval for the regression line in simple linear regression](/P/slr-meanci) | yuyu-yu-yu | 2026-11-29 |
 | P585 | orthreg-ols | [Ordinary least squares for orthogonal regression](/P/orthreg-ols) | yuyu-yu-yu | 2026-11-29 |
+| P586 | pareto-exp | [Relationship between the Pareto and exponential distribution](/P/pareto-exp) | 916daigo | 2026-11-30 |
+| P587 | probit-mle | [Maximum likelihood estimation for the probit model](/P/probit-mle) | 916daigo | 2026-11-30 |
+| P588 | bday-prob | [Probability of a shared birthday](/P/bday-prob) | apolmig | 2026-11-30 |
+| P589 | coupon-mean | [Expected number of draws to collect every coupon type](/P/coupon-mean) | apolmig | 2026-11-30 |
+| P590 | poissexp-condtot | [Conditional allocation of Poisson counts, given total count](/P/poissexp-condtot) | 15959130337-cmd | 2026-11-30 |
+| P591 | vm-mode | [Mode of the von Mises distribution](/P/vm-mode) | fkaleo | 2026-11-30 |
+| P592 | mean-fpos | [Expected value of a finite-population order statistic](/P/mean-fpos) | ACR97 | 2026-11-30 |
+| P593 | arcsin-momraw | [Raw moments of the standard arcsine distribution](/P/arcsin-momraw) | saschascherpf-bot | 2026-12-01 |
+| P594 | aic-der | [Derivation of the Akaike information criterion](/P/aic-der) | apolmig | 2026-11-30 |
+| P595 | llr-wilks | [Wilks' theorem for nested regular models](/P/llr-wilks) | apolmig | 2026-11-30 |
+| P596 | slr-newpi | [Prediction interval for a new response in simple linear regression](/P/slr-newpi) | apolmig | 2026-11-30 |
+| P597 | mgf-uniq | [Uniqueness of the moment-generating function](/P/mgf-uniq) | apolmig | 2026-11-30 |

@@ -45,6 +45,7 @@ title: "Proof by Topic"
 - [Combined posterior distribution for Bayesian linear regression when analyzing conditionally independent data sets](/P/blr-postind)
 - [Combined posterior distributions in terms of individual posterior distributions obtained from conditionally independent data](/P/post-indcond)
 - [Concavity of the Shannon entropy](/P/ent-conc)
+- [Conditional allocation of Poisson counts, given total count](/P/poissexp-condtot)
 - [Conditional correlation of random variables which are jointly multivariate normally distributed](/P/mvn-corrcond)
 - [Conditional distributions of the multivariate normal distribution](/P/mvn-cond)
 - [Conditional distributions of the normal-gamma distribution](/P/ng-cond)
@@ -110,6 +111,7 @@ title: "Proof by Topic"
 - [Decompositions of the variational free energy](/P/fren-dec)
 - [Derivation of Bayesian model averaging](/P/bma-der)
 - [Derivation of R² and adjusted R²](/P/rsq-der)
+- [Derivation of the Akaike information criterion](/P/aic-der)
 - [Derivation of the Bayesian information criterion](/P/bic-der)
 - [Derivation of the family evidence](/P/fe-der)
 - [Derivation of the group Bayes factor](/P/gbf-der)
@@ -169,6 +171,8 @@ title: "Proof by Topic"
 - [Expectation of the cross-validated log Bayes factor for the univariate Gaussian with known variance](/P/ugkv-cvlbfmean)
 - [Expectation of the log Bayes factor for the univariate Gaussian with known variance](/P/ugkv-lbfmean)
 - [Expected log-determinant of a Wishart random matrix](/P/wish-logdetmean)
+- [Expected number of draws to collect every coupon type](/P/coupon-mean)
+- [Expected value of a finite-population order statistic](/P/mean-fpos)
 - [Expected value of a non-negative random variable](/P/mean-nnrvar)
 - [Expected value of the trace of a matrix](/P/mean-tr)
 - [Expected value of x times ln(x) for a gamma distribution](/P/gam-xlogx)
@@ -304,6 +308,7 @@ title: "Proof by Topic"
 - [Maximum likelihood estimation for simple linear regression](/P/slr-mle2)
 - [Maximum likelihood estimation for the general linear model](/P/glm-mle)
 - [Maximum likelihood estimation for the Poisson distribution with exposure values](/P/poissexp-mle)
+- [Maximum likelihood estimation for the probit model](/P/probit-mle)
 - [Maximum likelihood estimation for the univariate Gaussian](/P/ug-mle)
 - [Maximum likelihood estimation for the univariate Gaussian with known variance](/P/ugkv-mle)
 - [Maximum likelihood estimation for univariate von Mises data](/P/vm-mle)
@@ -354,6 +359,7 @@ title: "Proof by Topic"
 - [Mode of the log-normal distribution](/P/lognorm-mode)
 - [Mode of the multivariate normal distribution](/P/mvn-mode)
 - [Mode of the normal distribution](/P/norm-mode)
+- [Mode of the von Mises distribution](/P/vm-mode)
 - [Moment in terms of moment-generating function](/P/mom-mgf)
 - [Moment-generating function of a function of a random variable](/P/mgf-fct)
 - [Moment-generating function of a sum of independent random variables](/P/mgf-sumind)
@@ -457,6 +463,7 @@ title: "Proof by Topic"
 - [Posterior probability of the alternative model for the binary contigency table](/P/ct2x2-pp)
 - [Posterior probability of the alternative model for the general contigency table](/P/ct-pp)
 - [Power analysis, minimum detectable effect and minimum required sample size for a one-sample t-test](/P/ug-ttest1power)
+- [Prediction interval for a new response in simple linear regression](/P/slr-newpi)
 - [Prior predictive distribution is a marginal distribution of the joint likelihood](/P/priorpred-jl)
 - [Probability and log-odds in logistic regression](/P/logreg-pnlo)
 - [Probability density function is first derivative of cumulative distribution function](/P/pdf-cdf)
@@ -497,6 +504,7 @@ title: "Proof by Topic"
 - [Probability mass function of the discrete uniform distribution](/P/duni-pmf)
 - [Probability mass function of the multinomial distribution](/P/mult-pmf)
 - [Probability mass function of the Poisson distribution](/P/poiss-pmf)
+- [Probability of a shared birthday](/P/bday-prob)
 - [Probability of exhaustive events](/P/prob-exh)
 - [Probability of exhaustive events](/P/prob-exh2)
 - [Probability of normal random variable being within standard deviations from its mean](/P/norm-probstd)
@@ -528,6 +536,7 @@ title: "Proof by Topic"
 - [Range of the variance of the Bernoulli distribution](/P/bern-varrange)
 - [Range of the variance of the binomial distribution](/P/bin-varrange)
 - [Raw moments of the chi-squared distribution](/P/chi2-momraw)
+- [Raw moments of the standard arcsine distribution](/P/arcsin-momraw)
 - [Redundancy of parameters describing the matrix-normal distribution](/P/matn-red)
 - [Redundancy of parameters describing the matrix-normal distribution](/P/matn-red2)
 - [Relation of continuous Kullback-Leibler divergence to differential entropy](/P/kl-dent)
@@ -562,6 +571,7 @@ title: "Proof by Topic"
 - [Relationship between residual variance and sample variance in simple linear regression](/P/slr-resvar)
 - [Relationship between signal-to-noise ratio and maximum log-likelihood](/P/snr-mll)
 - [Relationship between signal-to-noise ratio and R²](/P/snr-rsq)
+- [Relationship between the Pareto and exponential distribution](/P/pareto-exp)
 - [Reparametrization for one-way analysis of variance](/P/anova1-repara)
 
 ### S
@@ -621,6 +631,10 @@ title: "Proof by Topic"
 - [Two-sample t-test for independent observations](/P/ug-ttest2)
 - [Two-sample z-test for independent observations](/P/ugkv-ztest2)
 
+### U
+
+- [Uniqueness of the moment-generating function](/P/mgf-uniq)
+
 ### V
 
 - [Value of the probability-generating function for argument one](/P/pgf-one)
@@ -651,3 +665,4 @@ title: "Proof by Topic"
 - [Weighted least squares for simple linear regression](/P/slr-wls)
 - [Weighted least squares for simple linear regression](/P/slr-wls2)
 - [Weighted least squares for the general linear model](/P/glm-wls)
+- [Wilks' theorem for nested regular models](/P/llr-wilks)

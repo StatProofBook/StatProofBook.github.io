@@ -112,6 +112,7 @@ title: "Definition by Topic"
 - [General contingency table](/D/ct)
 - [General linear model](/D/glm)
 - [Generative model](/D/gm)
+- [Gibbs sampling](/D/gs)
 - [Group Bayes factor](/D/gbf)
 - [Group log Bayes factor](/D/glbf)
 
@@ -162,6 +163,7 @@ title: "Definition by Topic"
 
 - [Marginal likelihood](/D/ml)
 - [Marginal probability distribution](/D/dist-marg)
+- [Markov chain Monte Carlo](/D/mcmc)
 - [Matrix-normal distribution](/D/matn)
 - [Maximum](/D/max)
 - [Maximum entropy prior distribution](/D/prior-maxent)
@@ -231,6 +233,7 @@ title: "Definition by Topic"
 - [Probability mass function](/D/pmf)
 - [Probability space](/D/prob-spc)
 - [Probability-generating function](/D/pgf)
+- [Probit model](/D/probit)
 - [Projection matrix](/D/pmat)
 - [Proper scoring rule](/D/psr)
 
@@ -302,6 +305,7 @@ title: "Definition by Topic"
 - [Transformed general linear model](/D/tglm)
 - [Treatment sum of squares](/D/trss)
 - [Two-way analysis of variance](/D/anova2)
+- [Type I Pareto distribution](/D/pareto)
 
 ### U
 

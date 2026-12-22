@@ -27,7 +27,9 @@ username: "yuyu-yu-yu"
 ---
 
 
-**Theorem:** In a [simple linear regression](/D/slr), suppose $y_i=\beta_0+\beta_1 x_i+\varepsilon_i$ for $i=1,\dots,n$ with $n>2$, fixed predictor values $x_i$ and independent errors $\varepsilon_i \sim \mathcal{N}(0,\sigma^2)$ with $\sigma>0$. Write $s_x^2=\sum_i(x_i-\bar{x})^2>0$ and let $\hat{m}(x)=\hat{\beta}_0+\hat{\beta}_1 x$ be the [least-squares](/P/slr-ols) [regression line](/D/regline) and [estimate the error variance](/P/resvar-unbp) by
+**Theorem:** In a [simple linear regression](/D/slr), suppose $y_i=\beta_0+\beta_1 x_i+\varepsilon_i$ for $i=1,\dots,n$ with $n>2$, fixed predictor values $x_i$ and independent errors $\varepsilon_i \sim \mathcal{N}(0,\sigma^2)$ with $\sigma>0$.
+
+Write $s_x^2=\sum_i(x_i-\bar{x})^2>0$ and let $\hat{m}(x)=\hat{\beta}_0+\hat{\beta}_1 x$ be the [least-squares](/P/slr-ols) [regression line](/D/regline) and [estimate the error variance](/P/resvar-unbp) by
 
 $$ \label{eq:slr-mean-sig}
 \hat{\sigma}^2=\frac{1}{n-2}\sum_{i=1}^n\bigl(y_i-\hat{m}(x_i)\bigr)^2 \; .

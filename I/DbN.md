@@ -261,3 +261,7 @@ title: "Definition by Number"
 | D252 | loss-fct | [Loss function and squared error loss](/D/loss-fct) | kjpetrykowski | 2026-11-07 |
 | D253 | meas-fct | [Measurable function](/D/meas-fct) | kjpetrykowski | 2026-11-11 |
 | D254 | sig-alg | [Sigma-algebra](/D/sig-alg) | kjpetrykowski | 2026-11-11 |
+| D255 | pareto | [Type I Pareto distribution](/D/pareto) | 916daigo | 2026-12-12 |
+| D256 | probit | [Probit model](/D/probit) | 916daigo | 2026-12-12 |
+| D257 | mcmc | [Markov chain Monte Carlo](/D/mcmc) | aloctavodia | 2026-12-01 |
+| D258 | gs | [Gibbs sampling](/D/gs) | aloctavodia | 2026-12-01 |

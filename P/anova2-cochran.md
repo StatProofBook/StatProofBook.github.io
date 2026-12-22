@@ -174,13 +174,13 @@ $$ \label{eq:sum-Uijk-s4}
 \end{split}
 $$
 
-[Cochran's theorem](/P/snorm-cochran) states that, if a sum of squared [standard normal](/D/snorm) [random variables](/D/rvar) can be written as a sum of squared forms
+By [Cochran's theorem](/P/snorm-cochran), if the $U_i$ are independent [standard normal](/D/snorm) [random variables](/D/rvar) and the real symmetric matrices $B^{(j)}$ satisfy
 
 $$ \label{eq:cochran-p1}
 \begin{split}
 \sum_{i=1}^{n} U_i^2 = \sum_{j=1}^{m} Q_j \quad &\text{where} \quad Q_j = U^\mathrm{T} B^{(j)} U \\
 &\text{with} \quad \sum_{j=1}^{m} B^{(j)} = I_n \\
-&\text{and} \quad r_j = \mathrm{rank}(B^{(j)}) \; ,
+&\text{and} \quad r_j = \mathrm{rank}(B^{(j)}), \quad \sum_{j=1}^{m} r_j = n \; ,
 \end{split}
 $$
 
@@ -239,7 +239,7 @@ $$ \label{eq:B-rk}
 \end{split}
 $$
 
-Thus, the conditions for applying [Cochran's theorem](/P/snorm-cochran) given by \eqref{eq:cochran-p1} are fulfilled and we can use \eqref{eq:sum-Uijk-s4}, \eqref{eq:cochran-p2}, \eqref{eq:B} and \eqref{eq:B-rk} to conclude that
+Thus, the conditions for applying [Cochran's theorem](https://doi.org/10.1017/S0305004100016595) given by \eqref{eq:cochran-p1} are fulfilled and we can use \eqref{eq:sum-Uijk-s4}, \eqref{eq:cochran-p2}, \eqref{eq:B} and \eqref{eq:B-rk} to conclude that
 
 $$ \label{eq:anova2-cochran-s1}
 \begin{split}

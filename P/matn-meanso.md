@@ -67,14 +67,14 @@ $$ \label{eq:XM-dist}
 \end{split}
 $$
 
-Moreover, when the matrix $X \in \mathbb{R}^{n \times p}$ follows a [matrix-normal distribution](/D/matn), we have [the following expectations of quadratic forms](/P/matn-qf) for $X$:
+Moreover, when the matrix $X \in \mathbb{R}^{n \times p}$ follows a [matrix-normal distribution](/D/matn), we have [the following expectations of quadratic forms](/P/matn-meanqf) for $X$:
 
 $$ \label{eq:matn-mean-XAXT}
-\mathrm{E}\left[ X A X^\mathrm{T} \right] = M A M^\mathrm{T} + U \, \mathrm{tr}(A^\mathrm{T} V) \; ;
+\mathrm{E}\left[ X A X^\mathrm{T} \right] = M A M^\mathrm{T} + U \, \mathrm{tr}(A^\mathrm{T} V)
 $$
 
 $$ \label{eq:matn-mean-XTBX}
-\mathrm{E}\left[ X^\mathrm{T} B X \right] = M^\mathrm{T} B M + V \, \mathrm{tr}(U B^\mathrm{T}) \; ;
+\mathrm{E}\left[ X^\mathrm{T} B X \right] = M^\mathrm{T} B M + V \, \mathrm{tr}(U B^\mathrm{T})
 $$
 
 $$ \label{eq:matn-mean-XCX}

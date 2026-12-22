@@ -44,16 +44,16 @@ username: "natrium-256"
 ---
 
 
-**Theorem:** The [chi-squared distribution](/D/chi2) with $n \in \mathbb{Z}^*$ [degrees of freedom](/D/dof) is a special case of the [gamma distribution](/D/gam) with [parameters](/D/para) $\alpha = \frac{n}{2}$, $\beta = \frac{1}{2}$ and support $t < \frac{1}{2}$. 
+**Theorem:** The [chi-squared distribution](/D/chi2) with $n = 1,2,\ldots$ [degrees of freedom](/D/dof) is a special case of the [gamma distribution](/D/gam) with [parameters](/D/para) $a = \frac{n}{2}$ and $b = \frac{1}{2}$.
 
 
-**Proof:** The [moment-generating function](/D/mgf) of a [gamma random variable](/D/gam) $X \sim \mathrm{Gam}(\alpha, \beta)$ is
+**Proof:** The [moment-generating function](/D/mgf) of a [gamma random variable](/D/gam) $X \sim \mathrm{Gam}(a,b)$ is
 
 $$ \label{eq:gam-mgf}
-M_X(t) = \left( 1-\frac{t}{\beta} \right)^{-\alpha}, \; t < \beta, \; \beta > 0 \; .
+M_X(t) = \left( 1-\frac{t}{b} \right)^{-a}, \; t < b, \; b > 0 \; .
 $$
 
-The [moment-generating function](/D/mgf) of the a [chi-squared random variable](/D/chi2) $Y \sim \chi^2_{n}$ with $n$ degrees of freedom is
+The [moment-generating function](/D/mgf) of a [chi-squared random variable](/D/chi2) $Y \sim \chi^2_{n}$ with $n$ degrees of freedom is
 
 $$ \label{eq:chi2-mgf}
 M_Y(t) = (1-2t)^{-n/2}, \; t < \frac{1}{2} \; .
@@ -67,6 +67,6 @@ M_X(t) = \left( 1-\frac{t}{\frac{1}{2}} \right)^{-(n/2)} = (1-2t)^{-n/2} = M_Y(t
 t < \frac{1}{2}
 $$
 
-"If the moment-generating function exists for $t$ in an open interval containing zero, it uniquely determines the probability distribution." (Rice, 2007, p. 155) Both moment-generating functions \eqref{eq:gam-mgf} and \eqref{eq:chi2-mgf} satisfy this condition. Specifically, $M_X(t)$ is defined for $t < \frac{1}{2}$, and for $M_Y(t)$, we have $t < \beta$ with $\beta > 0$; both of these intervals contain $0$.
+"If the moment-generating function exists for $t$ in an open interval containing zero, it uniquely determines the probability distribution." (Rice, 2007, p. 155) Both moment-generating functions \eqref{eq:gam-mgf} and \eqref{eq:chi2-mgf} satisfy this condition. With $b = 1/2$, the two functions are finite and equal on $(-\infty,1/2)$, an open interval containing zero.
 
-By the [uniqueness of the moment-generating function](/P/mgf-uniq), the chi-squared distribution with $n$ degrees of freedom is a special case of the gamma distribution with parameters $\alpha = \frac{n}{2}$ and $\beta = \frac{1}{2}$ and support $t < \frac{1}{2}$. This completes the proof.
+By the [uniqueness of the moment-generating function](/P/mgf-uniq), the chi-squared distribution with $n$ degrees of freedom is equivalent to the gamma distribution with parameters $a = \frac{n}{2}$ and $b = \frac{1}{2}$ and support $[0,\infty)$. This completes the proof.

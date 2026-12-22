@@ -4,6 +4,11 @@ title: "Definition by Author"
 ---
 
 
+### 916daigo (2 definitions)
+
+- [Probit model](/D/probit)
+- [Type I Pareto distribution](/D/pareto)
+
 ### adkipnis (1 definition)
 
 - [Linear mixed model](/D/lmm)
@@ -13,8 +18,10 @@ title: "Definition by Author"
 - [Minimum detectable effect](/D/mde)
 - [Minimum required sample size](/D/mrss)
 
-### aloctavodia (2 definitions)
+### aloctavodia (4 definitions)
 
+- [Gibbs sampling](/D/gs)
+- [Markov chain Monte Carlo](/D/mcmc)
 - [Posterior predictive distribution](/D/post-pred)
 - [Prior predictive distribution](/D/prior-pred)
 

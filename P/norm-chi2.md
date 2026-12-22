@@ -98,13 +98,13 @@ $$ \label{eq:sum-Ui2-s2}
 \sum_{i=1}^{n} U_i^2 = \sum_{i=1}^{n} \left( \frac{X_i - \bar{X}}{\sigma} \right)^2 + \sum_{i=1}^{n} \left( \frac{\bar{X} - \mu}{\sigma} \right)^2 \; .
 $$
 
-[Cochran's theorem](/P/snorm-cochran) states that, if a sum of squared [standard normal](/D/snorm) [random variables](/D/rvar) can be written as a sum of squared forms
+By [Cochran's theorem](/P/snorm-cochran), if the $U_i$ are independent [standard normal](/D/snorm) [random variables](/D/rvar) and the real symmetric matrices $B^{(j)}$ satisfy
 
 $$ \label{eq:cochran-p1}
 \begin{split}
 \sum_{i=1}^{n} U_i^2 = \sum_{j=1}^{m} Q_j \quad &\text{where} \quad Q_j = \sum_{k=1}^{n} \sum_{l=1}^{n} U_k B^{(j)}_{kl} U_l \\
 &\text{with} \quad \sum_{j=1}^{m} B^{(j)} = I_n \\
-&\text{and} \quad r_j = \mathrm{rank}(B^{(j)}) \; ,
+&\text{and} \quad r_j = \mathrm{rank}(B^{(j)}), \quad \sum_{j=1}^{m} r_j = n \; ,
 \end{split}
 $$
 
@@ -129,7 +129,7 @@ $$ \label{eq:sum-Ui2-s3-Bj}
 B^{(1)} = I_n - \frac{J_n}{n} \quad \text{and} \quad B^{(2)} = \frac{J_n}{n} \; .
 $$
 
-Because all columns of $B^{(2)}$ are identical, it has rank $r_2 = 1$. Because the $n$ columns of $B^{(1)}$ add up to zero, it has rank $r_1 = n-1$. Thus, the conditions of [Cochran's theorem](/P/snorm-cochran) are met and the squared form
+Because all columns of $B^{(2)}$ are identical, it has rank $r_2 = 1$. The equation $B^{(1)}v = 0$ holds exactly when $v = (J_n/n)v$, i.e. every entry of $v$ equals the mean of its entries. The null space is one-dimensional, so $r_1 = n-1$ and $r_1+r_2 = n$. Thus, the conditions of [Cochran's theorem](https://doi.org/10.1017/S0305004100016595) are met and the squared form
 
 $$ \label{eq:Q1}
 Q_1 = \sum_{i=1}^{n} \left( \frac{X_i - \bar{X}}{\sigma} \right)^2 = (n-1) \, \frac{1}{\sigma^2} \, \frac{1}{n-1} \sum_{i=1}^{n} \left( X_i - \bar{X} \right)^2 = (n-1) \, \frac{s^2}{\sigma^2}
