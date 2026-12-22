@@ -601,3 +601,5 @@ title: "Proof by Number"
 | P593 | arcsin-momraw | [Raw moments of the standard arcsine distribution](/P/arcsin-momraw) | saschascherpf-bot | 2026-12-01 |
 | P594 | aic-der | [Derivation of the Akaike information criterion](/P/aic-der) | apolmig | 2026-11-30 |
 | P595 | llr-wilks | [Wilks' theorem for nested regular models](/P/llr-wilks) | apolmig | 2026-11-30 |
+| P596 | slr-newpi | [Prediction interval for a new response in simple linear regression](/P/slr-newpi) | apolmig | 2026-11-30 |
+| P597 | mgf-uniq | [Uniqueness of the moment-generating function](/P/mgf-uniq) | apolmig | 2026-11-30 |

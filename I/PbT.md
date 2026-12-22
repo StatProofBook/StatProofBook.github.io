@@ -463,7 +463,7 @@ title: "Proof by Topic"
 - [Posterior probability of the alternative model for the binary contigency table](/P/ct2x2-pp)
 - [Posterior probability of the alternative model for the general contigency table](/P/ct-pp)
 - [Power analysis, minimum detectable effect and minimum required sample size for a one-sample t-test](/P/ug-ttest1power)
-- [Prediction interval for a new response in simple linear regression](/P/slr-predint)
+- [Prediction interval for a new response in simple linear regression](/P/slr-newpi)
 - [Prior predictive distribution is a marginal distribution of the joint likelihood](/P/priorpred-jl)
 - [Probability and log-odds in logistic regression](/P/logreg-pnlo)
 - [Probability density function is first derivative of cumulative distribution function](/P/pdf-cdf)

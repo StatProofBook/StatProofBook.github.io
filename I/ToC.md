@@ -889,7 +889,7 @@ title: "Table of Contents"
    &emsp;&ensp; 1.4.11. **[Regression line includes center of mass](/P/slr-comp)** <br>
    &emsp;&ensp; 1.4.12. **[Projection of data point to regression line](/P/slr-proj)** <br>
    &emsp;&ensp; 1.4.13. **[Confidence interval for mean response](/P/slr-meanci)** <br>
-   &emsp;&ensp; 1.4.14. **[Prediction interval for a new response](/P/slr-predint)** <br>
+   &emsp;&ensp; 1.4.14. **[Prediction interval for a new response](/P/slr-newpi)** <br>
    &emsp;&ensp; 1.4.15. **[Sums of squares](/P/slr-sss)** <br>
    &emsp;&ensp; 1.4.16. **[Partition of sums of squares](/P/slr-pss)** <br>
    &emsp;&ensp; 1.4.17. **[Transformation matrices](/P/slr-mat)** <br>

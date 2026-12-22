@@ -52,7 +52,7 @@ $$ \label{eq:mod-par}
 p(y \vert \theta,m) = \mathcal{D}(y; \theta), \quad \theta = (\phi,\lambda) \; .
 $$
 
-Dropping the fixed model $m$ from conditional notation, let $\hat{\theta}$ be an estimate of $\theta$, obtained using [maximum-likelihood-estimation](/D/mle):
+Dropping the fixed model $m$ from conditional notation, let $\hat{\theta}$ be an estimate of $\theta$, obtained using [maximum likelihood estimation](/D/mle):
 
 $$ \label{eq:theta-mle}
 \hat{\theta} = \operatorname*{arg\,max}_{\theta} \ln p(y \vert \theta), \quad \hat{\theta} = (\hat{\phi},\hat{\lambda}) \; .

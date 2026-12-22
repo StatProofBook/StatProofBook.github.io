@@ -35,7 +35,7 @@ title: "Proof by Author"
 
 - [Derivation of the Akaike information criterion](/P/aic-der)
 - [Expected number of draws to collect every coupon type](/P/coupon-mean)
-- [Prediction interval for a new response in simple linear regression](/P/slr-predint)
+- [Prediction interval for a new response in simple linear regression](/P/slr-newpi)
 - [Probability of a shared birthday](/P/bday-prob)
 - [Uniqueness of the moment-generating function](/P/mgf-uniq)
 - [Wilks' theorem for nested regular models](/P/llr-wilks)

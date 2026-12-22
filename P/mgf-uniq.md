@@ -34,7 +34,7 @@ username: "apolmig"
 ---
 
 
-**Theorem:** Let $X$ and $Y$ be real [random variables](/D/rvar). Suppose their [moment-generating functions](/D/mgf) are finite and equal for every $t$ in some open interval containing zero. Then $X$ and $Y$ have the same distribution.
+**Theorem:** Let $X$ and $Y$ be real [random variables](/D/rvar). Suppose their [moment-generating functions](/D/mgf) are finite and equal for every $t$ in some open interval containing zero. Then $X$ and $Y$ have the [same distribution](/D/dist).
 
 
 **Proof:** Choose $a > 0$ with $[-a,a]$ inside that interval. Write $\mu$ for the law of $X$ and $\lambda$ for the law of $Y$. For either law $\rho$,
@@ -44,12 +44,12 @@ $$ \label{eq:mgf-uniq-bound}
 \leq \int (e^{ax}+e^{-ax})\,\mathrm{d}\rho(x)< \infty \; .
 $$
 
-Define $F_\rho(z)=\int e^{zx}\,\mathrm{d}\rho(x)$ for $\vert\mathrm{Re}\,z\vert < a$. Fix such a $z$ and choose $b$ with $\vert\mathrm{Re}\,z\vert < b < a$. For complex $h$ with $0 < \vert h\vert < b-\vert\mathrm{Re}\,z\vert$, integrate the derivative of $s\mapsto e^{(z+sh)x}$ from $0$ to $1$. The difference quotient and its pointwise limit are
+Define $F_\rho(z)=\int e^{zx}\,\mathrm{d}\rho(x)$ for $\vert\mathrm{Re}(z)\vert < a$. Fix such a $z$ and choose $b$ with $\vert\mathrm{Re}(z)\vert < b < a$. For complex $h$ with $0 < \vert h\vert < b-\vert\mathrm{Re}(z)\vert$, integrate the derivative of $s \mapsto e^{(z+sh)x}$ from $0$ to $1$. The difference quotient and its point-wise limit are
 
 $$ \label{eq:mgf-quotient}
 \frac{e^{(z+h)x}-e^{zx}}{h}
 =x\int_0^1 e^{(z+sh)x}\,\mathrm{d}s
-\longrightarrow xe^{zx}\quad \text{as} \quad h\to 0 \; .
+\to xe^{zx} \quad \text{as} \quad h \to 0 \; .
 $$
 
 For $0\leq s \leq 1$ we have $\vert\mathrm{Re}(z+sh)\vert\leq b$. Thus,
@@ -63,28 +63,28 @@ $$ \label{eq:mgf-domination}
 \end{split}
 $$
 
-The last inequality follows by maximizing $u e^{-(a-b)u}$ over $u \geq 0$. By $\eqref{eq:mgf-uniq-bound}$ the bound is integrable. Therefore, dominated convergence gives
+The last inequality follows by maximizing $u e^{-(a-b)u}$ over $u \geq 0$. By $\eqref{eq:mgf-uniq-bound}$, the bound is integrable. Therefore, dominated convergence gives
 
 $$ \label{eq:mgf-derivative}
 F_\rho^{\prime}(z)=\lim_{h\to 0}\int\frac{e^{(z+h)x}-e^{zx}}{h}\,\mathrm{d}\rho(x)
 =\int xe^{zx}\,\mathrm{d}\rho(x) \; .
 $$
 
-Thus, both transforms are holomorphic on the connected strip. They agree on $(-a,a)$, a set with an accumulation point at zero. The identity theorem for holomorphic functions gives equality throughout the strip. In particular, on the imaginary axis the [characteristic functions](/D/cf) agree,
+Thus, both transforms are holomorphic on the connected strip. They agree on $(-a,a)$, a set with an accumulation point at zero. The identity theorem for holomorphic functions gives equality throughout the strip. In particular, on the imaginary axis, the [characteristic functions](/D/cf) agree,
 
 $$ \label{eq:mgf-uniq-fourier}
 \varphi_\mu(t)=F_\mu(it)=F_\lambda(it)=\varphi_\lambda(t)
 \quad \text{for all} \quad t \in \mathbb{R} \; .
 $$
 
-To recover the laws, let $W$ have law $\rho$ and let $Z$ be an independent standard normal. For $\sigma > 0$ the Gaussian Fourier formula is
+To recover the laws, let $W$ have law $\rho$ and let $Z$ be an [independent](/D/ind) [standard normal](/D/snorm). For $\sigma > 0$, the Gaussian Fourier formula is
 
 $$ \label{eq:mgf-kernel}
 g_\sigma(u)=\frac{1}{\sigma\sqrt{2\pi}}e^{-u^2/(2\sigma^2)}
 =\frac{1}{2\pi}\int_{\mathbb{R}}e^{-itu}e^{-\sigma^2t^2/2}\,\mathrm{d}t \; .
 $$
 
-Indeed, setting $v=\sigma t$ in the integral gives $1/(\sigma\sqrt{2\pi})$ times the standard normal characteristic function at $-u/\sigma$. Given $W = x$, the density of $W+\sigma Z$ is $g_\sigma(y-x)$. Averaging over $W$ and applying $\eqref{eq:mgf-kernel}$ gives the mixture density
+Indeed, setting $v=\sigma t$ in the integral gives $1/(\sigma\sqrt{2\pi})$ times the [standard normal characteristic function](/P/snorm-cf) at $-u/\sigma$. Given $W = x$, the density of $W+\sigma Z$ is $g_\sigma(y-x)$. [Averaging](/D/prob-marg) over $W$ and applying $\eqref{eq:mgf-kernel}$ gives the mixture density
 
 $$ \label{eq:mgf-uniq-smooth}
 \begin{split}
@@ -97,9 +97,9 @@ f_{\rho,\sigma}(y)
 \end{split}
 $$
 
-Fubini's theorem applies, because the integral of the absolute value before the factor $1/(2\pi)$ is $\int_{\mathbb{R}}e^{-\sigma^2t^2/2}\,\mathrm{d}t=\sqrt{2\pi}/\sigma$. By $\eqref{eq:mgf-uniq-fourier}$ the densities for $\mu$ and $\lambda$ coincide for every $\sigma > 0$.
+Fubini's theorem applies, because the integral of the absolute value before the factor $1/(2\pi)$ is $\int_{\mathbb{R}}e^{-\sigma^2t^2/2}\,\mathrm{d}t=\sqrt{2\pi}/\sigma$. By $\eqref{eq:mgf-uniq-fourier}$, the [densities](/D/pdf) for $\mu$ and $\lambda$ coincide for every $\sigma > 0$.
 
-Take $Z$ independent of $(X,Y)$. At a common continuity point $c$ of the two distribution functions, $X$ and $Y$ each equal $c$ with probability zero. The indicators of $X+\sigma Z\leq c$ and $Y+\sigma Z\leq c$ converge almost surely to the respective indicators for $X$ and $Y$. Bounded convergence yields
+Take $Z$ independent of $(X,Y)$. At a common continuity point $c$ of the two [distribution functions](/D/cdf), $X$ and $Y$ each equal $c$ with probability zero. The indicators of $X+\sigma Z\leq c$ and $Y+\sigma Z\leq c$ converge [almost surely](/D/almost-sure) to the respective indicators for $X$ and $Y$. Bounded convergence yields
 
 $$ \label{eq:mgf-uniq-cdf}
 \begin{split}
@@ -108,4 +108,4 @@ $$ \label{eq:mgf-uniq-cdf}
 \end{split}
 $$
 
-Each distribution function has at most countably many discontinuities. For any other $c$ choose common continuity points decreasing to $c$. Right continuity gives equality there as well, so the two laws agree.
+Each distribution function has at most countably many discontinuities. For any other $c$, choose common continuity points decreasing to $c$. Right-continuity gives equality there as well, so the two laws agree.

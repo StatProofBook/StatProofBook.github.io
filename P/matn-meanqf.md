@@ -61,7 +61,7 @@ $$ \label{eq:mean-rmat}
 = \left[ \begin{array}{ccc} \mathrm{E}(X_{11}) & \ldots & \mathrm{E}(X_{1p}) \\ \vdots & \ddots & \vdots \\ \mathrm{E}(X_{n1}) & \ldots & \mathrm{E}(X_{np}) \end{array} \right] \; .
 $$
 
-The [expectation of a bilinear form](/P/mean-blf) $X^\mathrm{T} A Y$ with $X \in \mathbb{R}^{n}$, $Y \in \mathbb{R}^{m}$ and $A \in \mathbb{R}^{n \times m}$ [is equal to](/P/mean-blf)
+The [expectation of a bilinear form](/P/mean-blf) $X^\mathrm{T} A Y$ with $X \in \mathbb{R}^{n}$, $Y \in \mathbb{R}^{m}$ and $A \in \mathbb{R}^{n \times m}$ is equal to
 
 $$ \label{eq:mean-blf}
 \mathrm{E}\left[ X^\mathrm{T} A Y \right] = \mu_X^\mathrm{T} A \mu_Y + \mathrm{tr}(A^\mathrm{T} \Sigma_{XY})
@@ -101,7 +101,7 @@ $$ \label{eq:matn-mean-XAXT-qed}
 &\overset{\eqref{eq:mean-blf}}{=} m_{i \bullet} A m_{j \bullet}^\mathrm{T} + \mathrm{tr}(A^\mathrm{T} \mathrm{Cov}[x_{i \bullet}^\mathrm{T}, x_{j \bullet}^\mathrm{T}]) \\
 &\overset{\eqref{eq:matn-ccm-row}}{=} m_{i \bullet} A m_{j \bullet}^\mathrm{T} + \mathrm{tr}(A^\mathrm{T} u_{ij} V) \\
 &= m_{i \bullet} A m_{j \bullet}^\mathrm{T} + u_{ij} \, \mathrm{tr}(A^\mathrm{T} V) \\
-   \Rightarrow \mathrm{E}\left[ X A X^\mathrm{T} \right]
+   \Rightarrow \quad \mathrm{E}\left[ X A X^\mathrm{T} \right]
 &= M A M^\mathrm{T} + U \, \mathrm{tr}(A^\mathrm{T} V) \; .
 \end{split}
 $$
@@ -116,7 +116,7 @@ $$ \label{eq:matn-mean-XTBX-qed}
 &\overset{\eqref{eq:mean-blf}}{=} m_{\bullet i}^\mathrm{T} B m_{\bullet j} + \mathrm{tr}(B^\mathrm{T} \mathrm{Cov}[x_{\bullet i}, x_{\bullet j}]) \\
 &\overset{\eqref{eq:matn-ccm-col}}{=} m_{\bullet i}^\mathrm{T} B m_{\bullet j} + \mathrm{tr}(B^\mathrm{T} v_{ij} U) \\
 &= m_{\bullet i}^\mathrm{T} B m_{\bullet j} + v_{ij} \, \mathrm{tr}(U B^\mathrm{T}) \\
-   \Rightarrow \mathrm{E}\left[ X^\mathrm{T} B X \right]
+   \Rightarrow \quad \mathrm{E}\left[ X^\mathrm{T} B X \right]
 &= M^\mathrm{T} B M + V \, \mathrm{tr}(U B^\mathrm{T}) \; .
 \end{split}
 $$
@@ -132,7 +132,7 @@ $$ \label{eq:matn-mean-XCX-qed}
 &\overset{\eqref{eq:matn-ccm-row-col}}{=} m_{i \bullet} C m_{\bullet j} + \mathrm{tr}(C^\mathrm{T} v_{\bullet j} u_{i \bullet}) \\
 &= m_{i \bullet} C m_{\bullet j} + \mathrm{tr}(u_{i \bullet} C^\mathrm{T} v_{\bullet j}) \\
 &= m_{i \bullet} C m_{\bullet j} + u_{i \bullet} C^\mathrm{T} v_{\bullet j} \\
-   \Rightarrow \mathrm{E}\left[ X C X \right]
+   \Rightarrow \quad \mathrm{E}\left[ X C X \right]
 &= M C M + U C^\mathrm{T} V \; .
 \end{split}
 $$

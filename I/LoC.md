@@ -719,7 +719,7 @@ Templates: **[Proof](/P/-temp-)** – *[Definition](/D/-temp-)*
 - **[Regression line includes center of mass](/P/slr-comp)**
 - **[Projection of data point to regression line](/P/slr-proj)**
 - **[Confidence interval for mean response](/P/slr-meanci)**
-- **[Prediction interval for a new response](/P/slr-predint)**
+- **[Prediction interval for a new response](/P/slr-newpi)**
 - **[Sums of squares](/P/slr-sss)**
 - **[Partition of sums of squares](/P/slr-pss)**
 - **[Transformation matrices](/P/slr-mat)**

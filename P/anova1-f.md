@@ -125,13 +125,13 @@ $$ \label{eq:sum-Uij-s2}
 \end{split}
 $$
 
-By [Cochran's theorem](https://doi.org/10.1017/S0305004100016595), if the $U_i$ are independent [standard normal](/D/snorm) [random variables](/D/rvar) and the real symmetric matrices $B^{(j)}$ satisfy
+By [Cochran's theorem](/P/snorm-cochran), if the $U_i$ are independent [standard normal](/D/snorm) [random variables](/D/rvar) and the real symmetric matrices $B^{(j)}$ satisfy
 
 $$ \label{eq:cochran-p1}
 \begin{split}
 \sum_{i=1}^{n} U_i^2 = \sum_{j=1}^{m} Q_j \quad &\text{where} \quad Q_j = U^\mathrm{T} B^{(j)} U \\
 &\text{with} \quad \sum_{j=1}^{m} B^{(j)} = I_n \\
-&\text{and} \quad r_j = \mathrm{rank}(B^{(j)}) \quad \text{and} \quad \sum_{j=1}^{m} r_j = n \; ,
+&\text{and} \quad r_j = \mathrm{rank}(B^{(j)}), \quad \sum_{j=1}^{m} r_j = n \; ,
 \end{split}
 $$
 
