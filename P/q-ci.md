@@ -21,7 +21,7 @@ sources:
     pages: "Chapter 5, Confidence intervals for quantiles from iid observations and the following exercise"
     url: "https://www.stat.berkeley.edu/~stark/Teach/S240/Notes/ch5.htm"
 
-proof_id: "P595"
+proof_id: "P0"
 shortcut: "q-ci"
 username: "HaifengCheng-chengdu"
 ---
@@ -57,7 +57,13 @@ $$
 
 The upper endpoint is at least $q$ exactly when $L\leq s-1$. Among these samples, the ones that miss $q$ have $X_{(r)}>q$, or equivalently $U\leq r-1$. Since $L\leq U$ and $r < s$, every sample with $U\leq r-1$ also has $L\leq s-1$. Subtracting the probabilities gives the identity in $\eqref{eq:qci-coverage}$.
 
-For $0\leq k < n$, differentiating the [binomial sum](/P/bin-pmf) and cancelling successive terms gives
+To compare the two tails at a common success probability, fix $0\leq k < n$. Summing the [binomial mass function](/P/bin-pmf) gives
+
+$$ \label{eq:qci-cdf}
+B_k(t) = \sum_{j=0}^k {n\choose j}t^j(1-t)^{n-j} \, .
+$$
+
+Differentiate for $0 < t < 1$. Differentiating $t^j$ contributes a factor $j{n\choose j}=n{n-1\choose j-1}$ for $j\geq 1$. Differentiating $(1-t)^{n-j}$ contributes $-(n-j){n\choose j}=-n{n-1\choose j}$. Reindexing the first sum by replacing $j$ with $j+1$ gives
 
 $$ \label{eq:qci-decreasing}
 \begin{split}
@@ -69,13 +75,15 @@ B_k'(t)
 \end{split}
 $$
 
-with the first sum empty for $k=0$. By continuity, $B_k$ is strictly decreasing on $[0,1]$. Thus $\eqref{eq:qci-quantile}$ implies
+with the first sum empty for $k=0$. The polynomial $B_k$ is continuous at both endpoints, so the mean value theorem gives strict decrease on $[0,1]$. Since $a \leq p \leq b$, both differences on the right below are nonnegative.
 
 $$ \label{eq:qci-bound}
-B_{s-1}(a)-B_{r-1}(b)
-\geq B_{s-1}(p)-B_{r-1}(p) .
+\begin{split}
+&\left[B_{s-1}(a)-B_{r-1}(b)\right]
+ -\left[B_{s-1}(p)-B_{r-1}(p)\right]\\
+&\qquad=\left[B_{s-1}(a)-B_{s-1}(p)\right]
+ +\left[B_{r-1}(p)-B_{r-1}(b)\right]\geq 0 \, .
+\end{split}
 $$
 
-The right side is the sum in $\eqref{eq:qci-coverage}$. Equality holds precisely when $a=p=b$, equivalently when $b-a=\Pr(X_1=q)=0$.
-
-For example, take $n=6$, $r=1$, $s=6$ and $p=1/2$. The interval from the sample minimum to the sample maximum covers a fixed median with probability at least $31/32$. If $\Pr(X_1=0)=\Pr(X_1=1)=1/2$, the median $q=0$ is missed only by six ones, so its coverage is $63/64$. For the same distribution the median $q=1/2$ lies in a gap and has coverage exactly $31/32$.
+By $\eqref{eq:qci-cdf}$, subtracting $B_{r-1}(p)$ from $B_{s-1}(p)$ leaves the terms from $r$ through $s-1$ in $\eqref{eq:qci-coverage}$. Equality requires both differences in $\eqref{eq:qci-bound}$ to vanish. Strict decrease makes this equivalent to $a=p=b$. By $\eqref{eq:qci-quantile}$ this happens exactly when $b-a=\Pr(X_1=q)=0$.
