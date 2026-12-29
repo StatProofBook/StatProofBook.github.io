@@ -28,10 +28,11 @@ sources:
     pages: "vol. 58, no. 301, pp. 13-30, Theorem 2"
     doi: "10.1080/01621459.1963.10500830"
     url: "https://doi.org/10.1080/01621459.1963.10500830"
-  - authors: "NIST Digital Library of Mathematical Functions"
-    year: "????"
-    title: "Asymptotic expansions"
-    pages: "Section 5.11(i)-(ii), equation 5.11.1"
+  - authors: "Askey, R. A. and Roy, R."
+    year: 2010
+    title: "Gamma Function"
+    in: "NIST Digital Library of Mathematical Functions"
+    pages: "eq. 5.11.1, Section 5.11(ii)"
     url: "https://dlmf.nist.gov/5.11"
 
 proof_id: "P598"
@@ -64,7 +65,7 @@ $$
 
 This is smaller than any fixed inverse power of $n$ asymptotically.
 
-Central range: By [Stirling's series and its error bound](https://dlmf.nist.gov/5.11#ii), we obtain for integers $s \geq 1$
+Central range: By Stirling's series and its error bound, we obtain for integers $s \geq 1$
 
 $$ \label{eq:be-stirling}
 \ln(s!)=(s+\frac{1}{2})\ln s-s+c+\frac{1}{12s}+R_s, \quad
@@ -142,8 +143,8 @@ $$
 
 $$ \label{eq:be-derivs-g}
 \begin{split}
-g^{\prime}(y)&=1/y-1/z, \; ,\\
-g^{\prime\prime}(y)&=-1/y^2-1/z^2, \; ,\\
+g^{\prime}(y)&=1/y-1/z \; ,\\
+g^{\prime\prime}(y)&=-1/y^2-1/z^2 \; ,\\
 g^{\prime\prime\prime}(y)&=2/y^3-2/z^3 \; ,
 \end{split}
 $$

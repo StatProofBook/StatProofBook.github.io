@@ -67,6 +67,6 @@ M_X(t) = \left( 1-\frac{t}{\frac{1}{2}} \right)^{-(n/2)} = (1-2t)^{-n/2} = M_Y(t
 t < \frac{1}{2}
 $$
 
-"If the moment-generating function exists for $t$ in an open interval containing zero, it uniquely determines the probability distribution." (Rice, 2007, p. 155) Both moment-generating functions \eqref{eq:gam-mgf} and \eqref{eq:chi2-mgf} satisfy this condition. With $b = 1/2$, the two functions are finite and equal on $(-\infty,1/2)$, an open interval containing zero.
+If the moment-generating function exists for $t$ in an open interval containing zero, [it uniquely determines the probability distribution](/P/mgf-uniq). Both moment-generating functions \eqref{eq:gam-mgf} and \eqref{eq:chi2-mgf} satisfy this condition. With $b = 1/2$, the two functions are finite and equal on $(-\infty,1/2)$, an open interval containing zero.
 
 By the [uniqueness of the moment-generating function](/P/mgf-uniq), the chi-squared distribution with $n$ degrees of freedom is equivalent to the gamma distribution with parameters $a = \frac{n}{2}$ and $b = \frac{1}{2}$ and support $[0,\infty)$. This completes the proof.

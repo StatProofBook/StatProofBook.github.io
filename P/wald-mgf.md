@@ -20,11 +20,12 @@ sources:
     in: "Random: Probability, Mathematical Statistics, Stochastic Processes"
     pages: "retrieved on 2020-09-13"
     url: "https://www.randomservices.org/random/special/Wald.html"
-  - authors: "National Institute of Standards and Technology"
-    year: 2020
-    title: "NIST Digital Library of Mathematical Functions"
-    pages: "retrieved on 2020-09-13"
-    url: "https://dlmf.nist.gov"
+  - authors: "Olver, F. W. J. and Maximon, L. C."
+    year: 2010
+    title: "Bessel Functions"
+    in: "NIST Digital Library of Mathematical Functions"
+    pages: "eqs. 10.25.1, 10.32.10, 10.39.2"
+    url: "https://dlmf.nist.gov/10"
 
 proof_id: "P168"
 shortcut: "wald-mgf"
@@ -66,19 +67,19 @@ M_X(t) &= \int_0^{\infty} e^{tx} \cdot \frac{\alpha}{\sqrt{2\pi x^3}}\cdot \exp\
 \end{split}
 $$
 
-To evaluate this integral, we will need two identities about [modified Bessel functions of the second kind](https://dlmf.nist.gov/10.25), denoted $K_{p}$. The function $K_{p}$ (for $p\in \mathbb{R}$) is one of the two linearly independent solutions of the differential equation
+To evaluate this integral, we will need two identities about modified Bessel functions of the second kind, denoted $K_{p}$. The function $K_{p}$ (for $p\in \mathbb{R}$) is one of the two linearly independent solutions of the differential equation
 
 $$ \label{eq:bessel-de}
 x^2\frac{d^2y}{dx^2} + x\frac{dy}{dx}-(x^2+p^2)y=0 \; .
 $$
 
-The [first of these identities](https://dlmf.nist.gov/10.39.2) gives an explicit solution for $K_{-1/2}$:
+The first of these identities gives an explicit solution for $K_{-1/2}$:
 
 $$ \label{eq:bessel-fact1}
 K_{-1/2}(x) = \sqrt{\frac{\pi}{2x}} e^{-x} \; .
 $$
 
-The [second of these identities](https://dlmf.nist.gov/10.32.10) gives an integral representation of $K_p$:
+The second of these identities gives an integral representation of $K_p$:
 
 $$ \label{eq:bessel-fact2}
 K_p(\sqrt{ab}) = \frac{1}{2}\left(\frac{a}{b}\right)^{p/2} \int_0^{\infty}x^{p-1}\cdot \exp\left[-\frac{1}{2}\left(ax + \frac{b}{x}\right)\right]dx \; .
