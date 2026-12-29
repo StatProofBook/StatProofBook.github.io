@@ -402,7 +402,7 @@ Templates: **[Proof](/P/-temp-)** – *[Definition](/D/-temp-)*
 - **[Mean](/P/bin-mean)**
 - **[Variance](/P/bin-var)**
 - **[Range of variance](/P/bin-varrange)**
-- **[Variance inequality for independent binomial sums](/P/bin-varsum)**
+- **[Variance inequality](/P/bin-varsum)**
 - **[Shannon entropy](/P/bin-ent)**
 - **[Approximate Shannon entropy](/P/bin-entapprox)**
 - **[Kullback-Leibler divergence](/P/bin-kl)**

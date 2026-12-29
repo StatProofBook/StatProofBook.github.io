@@ -17,6 +17,7 @@ title: "Proof by Topic"
 - [Additivity of the variance for independent random variables](/P/var-add)
 - [Akaike information criterion for multiple linear regression](/P/mlr-aic)
 - [Application of Cochran's theorem to two-way analysis of variance](/P/anova2-cochran)
+- [Approximate entropy of the binomial distribution](/P/bin-entapprox)
 - [Approximation of log family evidences based on log model evidences](/P/lfe-approx)
 
 ### B
@@ -639,6 +640,7 @@ title: "Proof by Topic"
 
 - [Value of the probability-generating function for argument one](/P/pgf-one)
 - [Value of the probability-generating function for argument zero](/P/pgf-zero)
+- [Variance inequality for a sum of independent binomial random variables](/P/bin-varsum)
 - [Variance of constant is zero](/P/var-const)
 - [Variance of parameter estimates for simple linear regression](/P/slr-olsvar)
 - [Variance of the Bernoulli distribution](/P/bern-var)

@@ -11,24 +11,24 @@ title: "Variance inequality for a sum of independent binomial random variables"
 chapter: "Probability Distributions"
 section: "Univariate discrete distributions"
 topic: "Binomial distribution"
-theorem: "Variance inequality for independent binomial sums"
+theorem: "Variance inequality"
 
 sources:
   - authors: "Wassily Hoeffding"
     year: 1956
     title: "On the Distribution of the Number of Successes in Independent Trials"
     in: "The Annals of Mathematical Statistics"
-    pages: "27(3), pp. 713-721, Theorem 3"
+    pages: "vol. 27, iss. 3, pp. 713-721, Theorem 3"
     doi: "10.1214/aoms/1177728178"
     url: "https://doi.org/10.1214/aoms/1177728178"
 
-proof_id: "P601"
+proof_id: "P599"
 shortcut: "bin-varsum"
 username: "apolmig"
 ---
 
 
-**Theorem:** Let $X_1,\ldots,X_m$ be [independent](/D/ind) [binomial](/D/bin) random variables with $X_i\sim\mathrm{Bin}(n_i,p_i)$. Write $S=\sum_{i = 1}^m X_i$ and assume that the total number of trials $N=\sum_{i = 1}^m n_i$ is positive. Let $Y\sim\mathrm{Bin}(N,\bar{p})$ have the trial-weighted success probability
+**Theorem:** Let $X_1,\ldots,X_m$ be [independent](/D/ind) [binomial](/D/bin) [random variables](/D/rvar) with $X_i\sim\mathrm{Bin}(n_i,p_i)$. Write their sum as $S=\sum_{i = 1}^m X_i$ and assume that the total number of trials $N=\sum_{i = 1}^m n_i$ is positive. Let $Y\sim\mathrm{Bin}(N,\bar{p})$ have the trial-weighted success probability
 
 $$ \label{eq:bin-varsum-weighted-probability}
 \bar{p}=\frac{1}{N}\sum_{i = 1}^m n_i p_i \; .
@@ -40,20 +40,22 @@ $$ \label{eq:bin-varsum}
 \mathrm{Var}(Y)-\mathrm{Var}(S)=\sum_{i = 1}^m n_i\left(p_i - \bar{p}\right)^2 \geq 0 \; .
 $$
 
-Equality holds exactly when all groups with at least one trial have the same success probability.
+Equality holds exactly when all $X_i$ with at least one trial have the same success probability.
 
 
-**Proof:** By linearity of expectation and the [binomial mean](/P/bin-mean),
+**Proof:** By [linearity of expectation](/P/mean-lin) and the [binomial mean](/P/bin-mean), we have
 
 $$ \label{eq:bin-varsum-means}
 \begin{split}
-\mathrm{E}(S)&=\sum_{i = 1}^{m}\mathrm{E}(X_i)
-=\sum_{i = 1}^{m}n_i p_i\\
-&=N\bar{p}=\mathrm{E}(Y) \; .
+  \mathrm{E}(S)
+&=\sum_{i = 1}^{m}\mathrm{E}(X_i)
+ =\sum_{i = 1}^{m}n_i p_i\\
+&=N\bar{p}
+ =\mathrm{E}(Y) \; .
 \end{split}
 $$
 
-By [variance additivity under independence](/P/var-add) and the [binomial variance formula](/P/bin-var), the difference in variances is
+By [additivity of the variance under independence](/P/var-add) and the [variance of the binomial distribution](/P/bin-var), the difference in variances is
 
 $$ \label{eq:bin-varsum-diff}
 \begin{split}
@@ -65,7 +67,7 @@ $$ \label{eq:bin-varsum-diff}
 \end{split}
 $$
 
-where the bracket vanishes by $\eqref{eq:bin-varsum-means}$. Expanding the weighted squares gives the same quantity,
+where the bracket disappears thanks to $\eqref{eq:bin-varsum-means}$. Expanding the weighted squares gives the same quantity,
 
 $$ \label{eq:bin-varsum-squares}
 \begin{split}

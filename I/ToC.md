@@ -504,10 +504,12 @@ title: "Table of Contents"
    &emsp;&ensp; 1.3.6. **[Mean](/P/bin-mean)** <br>
    &emsp;&ensp; 1.3.7. **[Variance](/P/bin-var)** <br>
    &emsp;&ensp; 1.3.8. **[Range of variance](/P/bin-varrange)** <br>
-   &emsp;&ensp; 1.3.9. **[Shannon entropy](/P/bin-ent)** <br>
-   &emsp;&ensp; 1.3.10. **[Kullback-Leibler divergence](/P/bin-kl)** <br>
-   &emsp;&ensp; 1.3.11. **[Conditional binomial](/P/bin-margcond)** <br>
-   &emsp;&ensp; 1.3.12. **[Normal approximation](/P/bin-norm)** <br>
+   &emsp;&ensp; 1.3.9. **[Variance inequality](/P/bin-varsum)** <br>
+   &emsp;&ensp; 1.3.10. **[Shannon entropy](/P/bin-ent)** <br>
+   &emsp;&ensp; 1.3.11. **[Approximate Shannon entropy](/P/bin-entapprox)** <br>
+   &emsp;&ensp; 1.3.12. **[Kullback-Leibler divergence](/P/bin-kl)** <br>
+   &emsp;&ensp; 1.3.13. **[Conditional binomial](/P/bin-margcond)** <br>
+   &emsp;&ensp; 1.3.14. **[Normal approximation](/P/bin-norm)** <br>
    
    <p id="Beta-binomial distribution"></p>
    1.4. Beta-binomial distribution <br>

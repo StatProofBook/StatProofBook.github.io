@@ -31,13 +31,15 @@ title: "Proof by Author"
 - [Leave-one-out posterior predictive density is harmonic mean of the likelihood](/P/cv-loo)
 - [Posterior predictive distribution is a marginal distribution of the joint likelihood](/P/postpred-jl)
 
-### apolmig (6 proofs)
+### apolmig (8 proofs)
 
+- [Approximate entropy of the binomial distribution](/P/bin-entapprox)
 - [Derivation of the Akaike information criterion](/P/aic-der)
 - [Expected number of draws to collect every coupon type](/P/coupon-mean)
 - [Prediction interval for a new response in simple linear regression](/P/slr-newpi)
 - [Probability of a shared birthday](/P/bday-prob)
 - [Uniqueness of the moment-generating function](/P/mgf-uniq)
+- [Variance inequality for a sum of independent binomial random variables](/P/bin-varsum)
 - [Wilks' theorem for nested regular models](/P/llr-wilks)
 
 ### AtticKnight (4 proofs)

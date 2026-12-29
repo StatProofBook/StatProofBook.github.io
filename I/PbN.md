@@ -603,3 +603,5 @@ title: "Proof by Number"
 | P595 | llr-wilks | [Wilks' theorem for nested regular models](/P/llr-wilks) | apolmig | 2026-11-30 |
 | P596 | slr-newpi | [Prediction interval for a new response in simple linear regression](/P/slr-newpi) | apolmig | 2026-11-30 |
 | P597 | mgf-uniq | [Uniqueness of the moment-generating function](/P/mgf-uniq) | apolmig | 2026-11-30 |
+| P598 | bin-entapprox | [Approximate entropy of the binomial distribution](/P/bin-entapprox) | apolmig | 2026-11-30 |
+| P599 | bin-varsum | [Variance inequality for a sum of independent binomial random variables](/P/bin-varsum) | apolmig | 2026-11-30 |
