@@ -605,3 +605,4 @@ title: "Proof by Number"
 | P597 | mgf-uniq | [Uniqueness of the moment-generating function](/P/mgf-uniq) | apolmig | 2026-11-30 |
 | P598 | bin-entapprox | [Approximate entropy of the binomial distribution](/P/bin-entapprox) | apolmig | 2026-11-30 |
 | P599 | bin-varsum | [Variance inequality for a sum of independent binomial random variables](/P/bin-varsum) | apolmig | 2026-11-30 |
+| P600 | mean-slln | [Strong law of large numbers](/P/mean-slln) | apolmig | 2026-11-30 |

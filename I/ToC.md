@@ -173,17 +173,18 @@ title: "Table of Contents"
    &emsp;&ensp; 1.14.11. **[Markov's inequality](/P/mark-ineq)** <br>
    &emsp;&ensp; 1.14.12. **[Chebyshev's inequality](/P/cheb-ineq)** <br>
    &emsp;&ensp; 1.14.13. **[Weak law of large numbers](/P/mean-wlln)** <br>
-   &emsp;&ensp; 1.14.14. **[Expected value minimizes squared error](/P/mean-mse)** <br>
-   &emsp;&ensp; 1.14.15. **[Finite-population order statistic](/P/mean-fpos)** <br>
-   &emsp;&ensp; 1.14.16. *[Sample mean](/D/mean-samp)* <br>
-   &emsp;&ensp; 1.14.17. **[Linearity of the sample mean](/P/meansamp-lin)** <br>
-   &emsp;&ensp; 1.14.18. *[Circular expected value](/D/mean-circ)* <br>
-   &emsp;&ensp; 1.14.19. **[Circular sample mean](/P/meancirc-samp)** <br>
-   &emsp;&ensp; 1.14.20. *[Expected value of a random vector](/D/mean-rvec)* <br>
-   &emsp;&ensp; 1.14.21. **[Expectation of a quadratic form](/P/mean-qf)** <br>
-   &emsp;&ensp; 1.14.22. **[Expectation of a bilinear form](/P/mean-blf)** <br>
-   &emsp;&ensp; 1.14.23. *[Expected value of a random matrix](/D/mean-rmat)* <br>
-   &emsp;&ensp; 1.14.24. **[Expectation of a trace](/P/mean-tr)** <br>
+   &emsp;&ensp; 1.14.14. **[Strong law of large numbers](/P/mean-slln)** <br>
+   &emsp;&ensp; 1.14.15. **[Expected value minimizes squared error](/P/mean-mse)** <br>
+   &emsp;&ensp; 1.14.16. **[Finite-population order statistic](/P/mean-fpos)** <br>
+   &emsp;&ensp; 1.14.17. *[Sample mean](/D/mean-samp)* <br>
+   &emsp;&ensp; 1.14.18. **[Linearity of the sample mean](/P/meansamp-lin)** <br>
+   &emsp;&ensp; 1.14.19. *[Circular expected value](/D/mean-circ)* <br>
+   &emsp;&ensp; 1.14.20. **[Circular sample mean](/P/meancirc-samp)** <br>
+   &emsp;&ensp; 1.14.21. *[Expected value of a random vector](/D/mean-rvec)* <br>
+   &emsp;&ensp; 1.14.22. **[Expectation of a quadratic form](/P/mean-qf)** <br>
+   &emsp;&ensp; 1.14.23. **[Expectation of a bilinear form](/P/mean-blf)** <br>
+   &emsp;&ensp; 1.14.24. *[Expected value of a random matrix](/D/mean-rmat)* <br>
+   &emsp;&ensp; 1.14.25. **[Expectation of a trace](/P/mean-tr)** <br>
    
    <p id="Variance"></p>
    1.15. Variance <br>
