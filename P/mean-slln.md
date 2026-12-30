@@ -28,7 +28,7 @@ username: "apolmig"
 ---
 
 
-**Theorem:** Let $X_1, X_2, \ldots$ be pairwise [independent, identically distributed](/D/iid) real [random variables](/D/rvar). Suppose that $\mathrm{E}(\lvert X_1\rvert)\lt \infty$ and write $\mu = \mathrm{E}(X_1)$ for their common [expected value](/D/mean). The [sample mean](/D/mean-samp) is defined as
+**Theorem:** Let $X_1, X_2, \ldots$ be [pairwise independent](/D/ind), [identically distributed](/D/dist) real [random variables](/D/rvar). Suppose that $\mathrm{E}(\lvert X_1\rvert)\lt \infty$ and write $\mu = \mathrm{E}(X_1)$ for their common [expected value](/D/mean). The [sample mean](/D/mean-samp) is defined as
 
 $$ \label{eq:slln-mean}
 \bar{X} = \frac{1}{n} \sum_{i = 1}^{n} X_i \; .
@@ -41,7 +41,7 @@ $$ \label{eq:mean-slln}
 $$
 
 
-**Proof:** First, suppose that $X_i \geq 0$. We will bound the observations to obtain [finite variances](/D/var), prove [convergence along a sequence of sample sizes](/D/conv-prob) and then fill the gaps using monotonicity of the partial sums.
+**Proof:** First, suppose that $X_i \geq 0$. We will bound the observations to obtain [finite variances](/D/var), prove [almost sure convergence](/D/almost-sure) along a sequence of [sample sizes](/D/samp-size) and then fill the gaps using monotonicity of the partial sums.
 
 Using the [indicator function](/D/ind-fct), define
 
@@ -94,7 +94,7 @@ $$ \label{eq:slln-geom}
 =\frac{4a^{-2k_i}}{1-a^{-2}} \leq \frac{4}{(1-a^{-2})i^2} \; .
 $$
 
-Each $Y_i$ is bounded and depends only on $X_i$. Thus, the $Y_i$ are [pairwise independent](/D/ind) and their [cross-covariances](/D/covmat-cross) disappear. We first add variances and bound them by second moments. We can then exchange the non-negative sums and apply $\eqref{eq:slln-geom}$:
+Each $Y_i$ is bounded and depends only on $X_i$. Thus, the $Y_i$ are [pairwise independent](/D/ind) and their [cross-covariances disappear](/D/cov-ind). We first add variances and bound them by second moments. We can then exchange the non-negative sums and apply $\eqref{eq:slln-geom}$:
 
 $$ \label{eq:slln-series}
 \begin{split}
@@ -118,7 +118,7 @@ $$ \label{eq:slln-integral}
 \end{split}
 $$
 
-Consequently, only a [first moment](/P/momcent-1st) is needed. Define $D_k = (T_{n_k}-\mathrm{E}(T_{n_k}))/n_k$. For $\epsilon > 0$, [Chebyshev's inequality](/P/cheb-ineq) then gives
+Consequently, only a [first moment](/P/momraw-1st) is needed. Define $D_k = (T_{n_k}-\mathrm{E}(T_{n_k}))/n_k$. For $\epsilon > 0$, [Chebyshev's inequality](/P/cheb-ineq) then gives
 
 $$ \label{eq:slln-cheb}
 \begin{split}

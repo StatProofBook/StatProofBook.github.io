@@ -39,7 +39,7 @@ $$ \label{eq:mean-samp}
 \bar{X} = \frac{1}{n} \sum_{i=1}^{n} X_i \; .
 $$
 
-Then, for any positive number $\epsilon > 0$, the probability that the absolute difference of the [sample mean](/D/mean-samp) from the [expected value](/D/mean) $\mu$ is smaller than $\epsilon$ will approach one, as [sample size](/D/samp-size) goes to infinity:
+Then, for any positive number $\epsilon > 0$, the probability that the absolute difference of the [sample mean](/D/mean-samp) from the [expected value](/D/mean) $\mu$ is smaller than $\epsilon$ will [approach one, as sample size goes to infinity](/D/conv-prob):
 
 $$ \label{eq:mean-wlln}
 \lim_{n \rightarrow \infty} \mathrm{Pr}\left( \left| \bar{X} - \mu \right| < \epsilon \right) = 1 \; .
