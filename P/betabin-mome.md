@@ -39,7 +39,7 @@ $$ \label{eq:binbeta}
 y_i \sim \mathrm{BetBin}(n, \alpha, \beta), \quad i = 1, \ldots, N \; .
 $$
 
-Then, the [method-of-moments estimates](/D/mome) for the parameters $\alpha$ and $\beta$ are given by
+When the moment equations identify a unique pair of finite positive parameters, the [method-of-moments estimates](/D/mome) for $\alpha$ and $\beta$ are given by
 
 $$ \label{eq:binbeta-mome}
 \begin{split}
@@ -58,12 +58,19 @@ m_2 &= \frac{1}{N} \sum_{i=1}^N y_i^2 \; .
 $$
 
 
+A unique solution with finite positive parameters exists exactly when $n\geq 2$, $0<m_1<n$ and
+
+$$ \label{eq:binbeta-mome-domain}
+m_1 + (1-1/n)m_1^2 < m_2 < n m_1 \; .
+$$
+
+
 **Proof:** The first two [raw moments of the beta-binomial distribution](/P/betabin-mom) in terms of the parameters $\alpha$ and $\beta$ are given by
 
 $$ \label{eq:binbeta-mu1-mu2}
 \begin{split}
 \mu_1 &= \frac{n \alpha}{\alpha + \beta} \\
-\mu_2 &= \frac{n \alpha (n \alpha + \beta + n)}{(\alpha + \beta)(n \alpha + \beta + 1)}
+\mu_2 &= \frac{n \alpha (n \alpha + \beta + n)}{(\alpha + \beta)(\alpha + \beta + 1)}
 \end{split}
 $$
 
@@ -72,7 +79,7 @@ Thus, [matching the moments](/D/mome) requires us to solve the following equatio
 $$ \label{eq:binbeta-m1-m2}
 \begin{split}
 m_1 &= \frac{n \alpha}{\alpha + \beta} \\
-m_2 &= \frac{n \alpha (n \alpha + \beta + n)}{(\alpha + \beta)(n \alpha + \beta + 1)} \; .
+m_2 &= \frac{n \alpha (n \alpha + \beta + n)}{(\alpha + \beta)(\alpha + \beta + 1)} \; .
 \end{split}
 $$
 
@@ -124,3 +131,11 @@ $$ \label{eq:binbeta-mome-beta}
 $$
 
 Together, \eqref{eq:binbeta-mome-alpha} and \eqref{eq:binbeta-mome-beta} constitute the method-of-moment estimates of $\alpha$ and $\beta$.
+
+To check existence and uniqueness, suppose $n\geq 2$ and put $s=\alpha+\beta$. The first moment forces $0<m_1<n$ and $\alpha/s=m_1/n$. Substituting this ratio into the second moment gives
+
+$$ \label{eq:binbeta-mome-range}
+m_2=m_1+(1-1/n)m_1^2+\frac{(n-1)m_1(1-m_1/n)}{s+1} \; .
+$$
+
+For fixed $m_1$ in this range the right-hand side is continuous and strictly decreasing in $s>0$. Its limits at zero and infinity are $n m_1$ and $m_1+(1-1/n)m_1^2$, respectively. Hence \eqref{eq:binbeta-mome-domain} determines a unique $s$, and the ratio then determines both positive parameters. For $n=0$ both moments vanish. For $n=1$ they both equal $\alpha/s$, so neither case identifies the pair.
